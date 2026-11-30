@@ -1,6 +1,6 @@
 {
   "domain": "usfanssheetdesk.com",
-  "source_commit": "032fe71e4a92929ead1d7a98004180e6597a1590",
+  "source_commit": "f531b5b5d91b7bd0cfa19eeb600a82dacea122a4",
   "archive_sha256": "249b453e1a49377114cde7624b61dd22dbfbf80f8f0ac14535bdbebc5897dbd6",
   "bytes": 35785436,
   "products": 4771,
@@ -2890,6 +2890,23 @@
           "path": "review-qc-continue-20261130/part-192.xz",
           "bytes": 325648,
           "sha256": "8ce823563a0348b86cf4038ec7b5d8105abf9db3a6dfea3f9b44c01f7aa384a3"
+        }
+      ]
+    },
+    {
+      "source_base": "032fe71e4a92929ead1d7a98004180e6597a1590",
+      "source_commit": "f531b5b5d91b7bd0cfa19eeb600a82dacea122a4",
+      "archive_sha256": "753fbcdf289adb01076156b7ce37a56ac1fab379ffad2ce44fe84f8642c29c2c",
+      "parts": [
+        {
+          "path": "review-compact-20261130/part-000.xz",
+          "bytes": 393216,
+          "sha256": "ade07a643e09d5f32e1926cd6eb0fd92ebc57ebf7365190625a16461639c5ee6"
+        },
+        {
+          "path": "review-compact-20261130/part-001.xz",
+          "bytes": 187464,
+          "sha256": "d7e75a031d75967b510ede01ca38c4f2062eafcb2e61104c5623b2c38fb7d1b9"
         }
       ]
     }
