@@ -1,6 +1,6 @@
 {
   "domain": "usfanssheetdesk.com",
-  "source_commit": "bf26f88ab69f7b47ce7abf72e4c4f935dab71537",
+  "source_commit": "c4c9cafc988a1e49bc40d667ce6caafaf0c31ee4",
   "archive_sha256": "249b453e1a49377114cde7624b61dd22dbfbf80f8f0ac14535bdbebc5897dbd6",
   "bytes": 35785436,
   "products": 4771,
@@ -942,11 +942,11 @@
     "policy": "approved_only",
     "user_authorized": true,
     "products": 4771,
-    "unique_approved_assets": 1218,
-    "approved_source_urls": 1231,
-    "displayed_photo_references": 1603,
-    "products_with_approved_photos": 416,
-    "products_using_review_placeholder": 4355,
+    "unique_approved_assets": 1449,
+    "approved_source_urls": 1471,
+    "displayed_photo_references": 1952,
+    "products_with_approved_photos": 498,
+    "products_using_review_placeholder": 4273,
     "original_photos_preserved_outside_public_dist": true,
     "all_other_product_photos_quarantined": true,
     "full_original_image_audit_complete": false
@@ -4314,6 +4314,873 @@
           "path": "review-all-three-20261130/part-279.xz",
           "bytes": 13836,
           "sha256": "f5da27fa18d722ac2b1e4c36d0844644c231b0bbe96e71ee3a89d19595b2501b"
+        }
+      ]
+    },
+    {
+      "source_base": "bf26f88ab69f7b47ce7abf72e4c4f935dab71537",
+      "source_commit": "c4c9cafc988a1e49bc40d667ce6caafaf0c31ee4",
+      "archive_sha256": "d0bc64f5d7c89dad302caad94a00dffa9c5623d0289522f00e79f322e06d68fc",
+      "parts": [
+        {
+          "path": "review-complete-roles-20261130/part-000.xz",
+          "bytes": 393216,
+          "sha256": "f1ea4051bd1139e21c37667d63b8150e0add20496dff9ea87f4874ca9050e6e8"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-001.xz",
+          "bytes": 393216,
+          "sha256": "7d6e23ac5db2605e29aa6c7eaa6c83c26bea2789357a0063ca9cd455c41d1f6b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-002.xz",
+          "bytes": 393216,
+          "sha256": "580ab80ca6f95e4767daed4a668f19055e21bf99196c62d747d65d5a6b6e15a5"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-003.xz",
+          "bytes": 393216,
+          "sha256": "924b9c4c8fa02888225a99ec7026304df927f1c4ab171a0f72b6dea7ab5772d9"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-004.xz",
+          "bytes": 393216,
+          "sha256": "7701f4c8d86ed83067aa15d87f32544a768b3a9b2ec8873561791910b194301a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-005.xz",
+          "bytes": 393216,
+          "sha256": "856fc8f16a93b0ad5c30e6b1bb421357d9855d0f146dbaa76544b45d85ce726a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-006.xz",
+          "bytes": 393216,
+          "sha256": "672674f20b0e36f405332b1999d7688d9e04fa487777d792fca771af4ba33124"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-007.xz",
+          "bytes": 393216,
+          "sha256": "8d645ac1c4650be7d481326b2e9442b7defee1486e56626ec1d2efd7952514f2"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-008.xz",
+          "bytes": 393216,
+          "sha256": "7c6ec493e6bdc7eb3d334f5d3cd661c9298c38b514a8056b302f85a7b4835edb"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-009.xz",
+          "bytes": 393216,
+          "sha256": "e12a62af17fe819327df9c6459186b58880fb85c8fa5c6a088310427f885b65a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-010.xz",
+          "bytes": 393216,
+          "sha256": "52a3b9657c50920db13b4d8fd988dac74e28acef90fab625ae864564ab33bd19"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-011.xz",
+          "bytes": 393216,
+          "sha256": "db1dd3cca3c36f43adeb35f827c86853320fd23d21ef4d1889041e4dac56cb51"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-012.xz",
+          "bytes": 393216,
+          "sha256": "fc68ce33075c8e2dcac221765fd99232b4bc33256fd484b37e4cdd2f0ed99b7e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-013.xz",
+          "bytes": 393216,
+          "sha256": "62d7480d6dc9c13fcea4cd2cb4fa4d4b88c75eb2dedb47b998364b339362c479"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-014.xz",
+          "bytes": 393216,
+          "sha256": "4c56b3611a8b5f52cabf3279397d09aca0d1a462cc756943c8be517b86fb3955"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-015.xz",
+          "bytes": 393216,
+          "sha256": "c91b54b39a587c49b8a5f584c0bbc337b4fc743bbc4ee6f601d5ca1f3dd9729e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-016.xz",
+          "bytes": 393216,
+          "sha256": "db3c6bfbdd22448614821425ce27000b51250cdc6bfd141d4470714374fdb6b8"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-017.xz",
+          "bytes": 393216,
+          "sha256": "96ea2fb0538a6b875c504f1777ebd309b11002dae9e7d5a1ca2cead5af28c824"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-018.xz",
+          "bytes": 393216,
+          "sha256": "5ea9dd60c2bad2c08d092a2f2696a5fea89f646492cfa1a9e79a7019a5fe7488"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-019.xz",
+          "bytes": 393216,
+          "sha256": "a71ac68066292c54f0037549c6ff1b1fee581965a6ebe037094e129367bf3bae"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-020.xz",
+          "bytes": 393216,
+          "sha256": "1ddd4603e1d8c183cebb4926998efa177ec3d0dae1932ca32d2e10e5e0ab4e80"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-021.xz",
+          "bytes": 393216,
+          "sha256": "ef4c37c47e691e95930a5a6f338a88e25c7568aacf55dcf34a899601947eed61"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-022.xz",
+          "bytes": 393216,
+          "sha256": "7c9852a5484cbf8aa47ebc0815187873be2312ee5e94300ec74c58d6a2c5ad6a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-023.xz",
+          "bytes": 393216,
+          "sha256": "e7d6491fa5b7142c4f9ae66410a71bd5dfe74b36f4896a17612fec18cd89553d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-024.xz",
+          "bytes": 393216,
+          "sha256": "96c38733631e1a771e3d279adfe3171162c45a8580217e1bced2015e8ed7bc35"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-025.xz",
+          "bytes": 393216,
+          "sha256": "27c7c7a9c632e516aefbf533d415e37f67cd81451890f2e57a275664305ae00e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-026.xz",
+          "bytes": 393216,
+          "sha256": "b173a1bb892c1c52e8fc66b3ae2832cd9d3aa336102881f50dda4d7363a2b58b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-027.xz",
+          "bytes": 393216,
+          "sha256": "fb191f03e41eadebd37828993a4b5d3aa546b3d7c0021478ca615eaeed2db00c"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-028.xz",
+          "bytes": 393216,
+          "sha256": "0659fa1358041a8086c708281eaad581aa344fec497371a3bb41ec5c3e9e9ad2"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-029.xz",
+          "bytes": 393216,
+          "sha256": "7d24e437c920a11b4dadf2f6d2e7e4458c3fde88501f803e0faa5b0660367caf"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-030.xz",
+          "bytes": 393216,
+          "sha256": "8a9476ddceb5207e48f03aa1e191251920b2d799b967fac4994fdfda58c44218"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-031.xz",
+          "bytes": 393216,
+          "sha256": "424105783f9e8e0ad6c7b9f6040afdb1d835bfe34078395be8ad7ad3c200900c"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-032.xz",
+          "bytes": 393216,
+          "sha256": "3bf88e02fc2019fe033947f2c0a1e5f698b666a80d0968007a7249a0ea87c224"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-033.xz",
+          "bytes": 393216,
+          "sha256": "ee1f3459d4b69f4cf9b0f5c4bd869a64b731eaa3076c8065a16d98dcce6c8d09"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-034.xz",
+          "bytes": 393216,
+          "sha256": "96197c7a81e8fa21f1d758f35192c6cd500cd9780f2210510b52194586d24c44"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-035.xz",
+          "bytes": 393216,
+          "sha256": "606c8668818ef7776df31bfed58582459695dd0404183bd62ec175baa690f70c"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-036.xz",
+          "bytes": 393216,
+          "sha256": "e025d7b1409b6fff3ab6d3060046e722ae3fe072ef0bf26531159d0d1a979096"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-037.xz",
+          "bytes": 393216,
+          "sha256": "c0f2e70f88e61618f36dff9ebe4ac6d6368f30273e0fcbffdb2971c64f7e896b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-038.xz",
+          "bytes": 393216,
+          "sha256": "b8a491db5fb79dbb6b1f0d9aaeee0802873da17c7c367d78cb28d732723af415"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-039.xz",
+          "bytes": 393216,
+          "sha256": "d9e8aae5326cb8cf9b8e3f5a28381351999567ec600f774101942a8ef94c2bfb"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-040.xz",
+          "bytes": 393216,
+          "sha256": "81b8a16a13a62520999f3b4cc4fc6c24ed8c2a3dbc2b672c629a33c07f3e7fdd"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-041.xz",
+          "bytes": 393216,
+          "sha256": "0fb0292e1cc4b9ad261c028a784879dbcf2187e83b83f20db481cff1928d84bf"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-042.xz",
+          "bytes": 393216,
+          "sha256": "e53786dd436f1db4ad946db834ba1cdbf2c0e7321f0e0509fa14f2ecc485f4ca"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-043.xz",
+          "bytes": 393216,
+          "sha256": "1fba340c19364e87d86703059c22a522b0057e72e1bc650c8777c9effa86152b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-044.xz",
+          "bytes": 393216,
+          "sha256": "9a0e5c286ca62854c878152554e073144c59d294ec58358a20aa59863a3fd206"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-045.xz",
+          "bytes": 393216,
+          "sha256": "f4865878961d63546acf3f7ba768032b26bee802b69eef05b85e88beea836820"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-046.xz",
+          "bytes": 393216,
+          "sha256": "c293ccdaa12ee037603e292e66f51d618a0f931e0e4f149b86f0008f6295a466"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-047.xz",
+          "bytes": 393216,
+          "sha256": "c35bfc6c5374809cfd5391fedf074c29aa51678ff5d0fe3bda4d06f59e3bb82a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-048.xz",
+          "bytes": 393216,
+          "sha256": "b01fa1588a2a9edfc7c85c5ea0b544fe25b5a83e123c6a78d249d147474ab660"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-049.xz",
+          "bytes": 393216,
+          "sha256": "a5ee6ce52556617ec8b8ef1d7cd9dc51ece3edb92e1a53dd766042f4294003ad"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-050.xz",
+          "bytes": 393216,
+          "sha256": "aeb1c43e57fef3e9c16a362fc9496d66a737d8f30a476725e3ff0ade8701d5f6"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-051.xz",
+          "bytes": 393216,
+          "sha256": "2ad41eff8bc46d4b62d0841ef4fb6d215c19c15c1b6067fc4391519e9b4e14bb"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-052.xz",
+          "bytes": 393216,
+          "sha256": "cc91ce2f7050b62cdfac289c123ed1633a06d0548c7523da9756aff7361ca74e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-053.xz",
+          "bytes": 393216,
+          "sha256": "39f13b140f9797be24992fbc706f5c1114d25c65ad762637cdaf7edc735fa263"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-054.xz",
+          "bytes": 393216,
+          "sha256": "49e713265dc2044c719fa3bd85a1f621d7733d4323d0c06c10be4881fb4e558a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-055.xz",
+          "bytes": 393216,
+          "sha256": "829bb1bd10560746dd43e6b095277161c90796ddfe752e0b6558ee371b92cd47"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-056.xz",
+          "bytes": 393216,
+          "sha256": "10bb91a64cfaca0b8643e0240dd082b267955dde3abd5bd0cf8e8b77b2fbe35a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-057.xz",
+          "bytes": 393216,
+          "sha256": "35de6900f1a10a3c116c87383dd002d2dbfa888cdaeb230c2dd6d57a068d89b6"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-058.xz",
+          "bytes": 393216,
+          "sha256": "b7baab72101b734f03104fc1f8019d06a8eaf9bf29e5be597b24cea56141cd37"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-059.xz",
+          "bytes": 393216,
+          "sha256": "38fbddf558b7268f6dff672d465ca5630e78beb61491623ed2b03dc91e14280d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-060.xz",
+          "bytes": 393216,
+          "sha256": "5a52a6fc8523d5208d46895009c718892151396bff730371961e51e5d75f36da"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-061.xz",
+          "bytes": 393216,
+          "sha256": "3514287632c2b405c4ef03aa25758a317c5520f7fecec5076c1a24cbd5278923"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-062.xz",
+          "bytes": 393216,
+          "sha256": "439c70871e9ccdc16b112e3ed022676d70ea9d538f98b415bde1a8b401ef8136"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-063.xz",
+          "bytes": 393216,
+          "sha256": "446c3184889cef5a7a4196207d105996732d45dbc1afe00542e3cec02171b82d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-064.xz",
+          "bytes": 393216,
+          "sha256": "c2bb8bc9750fed28203d3e9677896df7a380ee02bd061fbeeb368b1de286470e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-065.xz",
+          "bytes": 393216,
+          "sha256": "99cc64d12645502810dfceb10383b2e80ae3cbfcdbe0dc41a7aaff2e5e0e3ccf"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-066.xz",
+          "bytes": 393216,
+          "sha256": "3c3d76321aa55a6a5fe68de1dee867760629214d09b77defc6209d5371fd571c"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-067.xz",
+          "bytes": 393216,
+          "sha256": "d77d3b7faa4bb5ecef370c541a198053f13d6a1d549d1116fd5815db454dfb3e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-068.xz",
+          "bytes": 393216,
+          "sha256": "5fe41e06b93ba067e858fa6b10aeb07e97f0dfc78b606500b663833f8c71bcf3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-069.xz",
+          "bytes": 393216,
+          "sha256": "98e07054f5855c49df49af322e9a424091754d85a0e890e2376218eb2ab923a0"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-070.xz",
+          "bytes": 393216,
+          "sha256": "0b56d1c26871eb6cfefbb32707ebe2ef6da572e5835c8a794229641384a89349"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-071.xz",
+          "bytes": 393216,
+          "sha256": "bf2458122b4498bab6cbb6f006ab4bd17dde2d04e948c137d434fc0f468fa34b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-072.xz",
+          "bytes": 393216,
+          "sha256": "7600a246f33b8bbeaed7c5961f80577a1a337a590e2524df9dd4d440565103cc"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-073.xz",
+          "bytes": 393216,
+          "sha256": "641fae8f985f38bb4192330cce9159b546cd8253e6f02c6d1a1fe39840e6ed74"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-074.xz",
+          "bytes": 393216,
+          "sha256": "a4318a55dd1bb984b94314b04c829978e497cfefc73b81df2dd553899f750277"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-075.xz",
+          "bytes": 393216,
+          "sha256": "2eb9f114a7a4dd2e4999882a314fc3462ed944c811e4f39c4c43c4f2627f3437"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-076.xz",
+          "bytes": 393216,
+          "sha256": "adfeb87ffb4d2ae86db71465d6ce069ce3a04dbbf7f473c7a87e6f8ae3ca243e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-077.xz",
+          "bytes": 393216,
+          "sha256": "1cc9a09c8ba422f362436cb9e68089a55e5b4494c7385791ec61fcd2b9625d8a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-078.xz",
+          "bytes": 393216,
+          "sha256": "9e37078685ef01009c22801194919c32a289179f2b009e3f216e07a676f8fdf2"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-079.xz",
+          "bytes": 393216,
+          "sha256": "205979f14a17ad830ae418205c7af46e9574dbf1569594d9495223dc30d528ac"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-080.xz",
+          "bytes": 393216,
+          "sha256": "1381392c7ab118ef3c3b25fc9bbb775088b8337a7235d60ad4b3e7ab7bd5efa0"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-081.xz",
+          "bytes": 393216,
+          "sha256": "b6f03e3487a5b4471250ed73cbe07d87c760f01f4ce06a4101d1a032d9c78cdd"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-082.xz",
+          "bytes": 393216,
+          "sha256": "a5e093710fee9f0c42ddcb33a9fa40ac95abd30a35304e3826dc3984e049ac02"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-083.xz",
+          "bytes": 393216,
+          "sha256": "8e56cfb4d7e5984af62a31c82716315b20cbafa52baf9303c75a05874c7ce3d1"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-084.xz",
+          "bytes": 393216,
+          "sha256": "1d4ffdce99fccf19ec5de2becdd4bd8360997cf4ab333102657fd1361e12a82f"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-085.xz",
+          "bytes": 393216,
+          "sha256": "4ff0f8b66da6215f7ebbb529007ba771069dc389344a81293b4fba4005c6e4aa"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-086.xz",
+          "bytes": 393216,
+          "sha256": "4bfe3a05a7204d2192a38b733b1b0dd51df3e441d31247477df0780cfc851fbd"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-087.xz",
+          "bytes": 393216,
+          "sha256": "3775d189f0ed5f6a3d08b81cc6bc1d539feeab10f14c1f076cd296b55f40bc81"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-088.xz",
+          "bytes": 393216,
+          "sha256": "3438ea082046b00cf361e072245d04b9fe2d5485911260e3293c9a0c144f6ad5"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-089.xz",
+          "bytes": 393216,
+          "sha256": "ce02f80c39b5b26a5da7f57c7400b063c1697059ca443103233eecf0c8d1465d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-090.xz",
+          "bytes": 393216,
+          "sha256": "66b498f18dcc7bcca9b33984f04f15b8de584d64dfe72a926bc1dd2f0a267bda"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-091.xz",
+          "bytes": 393216,
+          "sha256": "f9f28b5a465a0bed62a6e5f949bab4cae9e7db7c46a646c43af84bcf801d0122"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-092.xz",
+          "bytes": 393216,
+          "sha256": "2934c212d4f05ace380700e164042597a3a3e28575f0a019d2a5438e581f599e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-093.xz",
+          "bytes": 393216,
+          "sha256": "3c7064561dd1b9e26bd073c88838d256c05e14bd4db5d74748fe5ee1c1053e56"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-094.xz",
+          "bytes": 393216,
+          "sha256": "dbdaac2bb40f404f2017691c349c57028a043f37e91c24cc97085016e50ac59e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-095.xz",
+          "bytes": 393216,
+          "sha256": "bc7cf50c2aa946a8fc8064b8cb64c5d5ccea51cf37e8d14e88d082e5915c1069"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-096.xz",
+          "bytes": 393216,
+          "sha256": "a905f33d610d467ff3247b2217d00960d7f90393dbc66719d5c31abfcc9da416"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-097.xz",
+          "bytes": 393216,
+          "sha256": "c7df2df85db02625f69fa63a700abed2f0794542dc097ae86980c93725ab5485"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-098.xz",
+          "bytes": 393216,
+          "sha256": "d95a342e23c182b4ee058e7f697d446b81e454f1af86f7da7204d08f9df16dc1"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-099.xz",
+          "bytes": 393216,
+          "sha256": "29b7d91e3860d7ea7d6da0430dc27037076743dbc40c66f3d2a7f2cd0effc300"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-100.xz",
+          "bytes": 393216,
+          "sha256": "e77abfe7602c8e2d784db923cc40638afca7d2bc7daf50f288fec0a5dd8dbb88"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-101.xz",
+          "bytes": 393216,
+          "sha256": "c3d411fa6f62742c8429124f03b572aacb6fc8f9fedbb2f110792fc843a86a1a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-102.xz",
+          "bytes": 393216,
+          "sha256": "a1f11ada4297a4b0625e0af3f5c8341a66b3df08fcbcad4bd1169362fc92ac1a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-103.xz",
+          "bytes": 393216,
+          "sha256": "cf39183b1698b481058fa017c70716e222c6c75cd42f05e41888ac9ad75ca80a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-104.xz",
+          "bytes": 393216,
+          "sha256": "e0ad36a30fb7708f72acf142242e81906c97ecc8f08ce350c35a5a93f40fb73a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-105.xz",
+          "bytes": 393216,
+          "sha256": "41980da6dcf0ba142691b0ab32bfcb68458ae3b3be7e0ffb9af2aed4e2f70de9"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-106.xz",
+          "bytes": 393216,
+          "sha256": "b2dbeb6ebd2d984ed935e0de76103712e358fa2cb297daf97e926c57a1f743d3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-107.xz",
+          "bytes": 393216,
+          "sha256": "2b720133bfde3cb16af79948d74332fb9fec51101906e2ff61716a92e00f083b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-108.xz",
+          "bytes": 393216,
+          "sha256": "7f652b73f242a0f508280e58f955f7a798cb7d6382bcc4ebf2fbecaf442f3f35"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-109.xz",
+          "bytes": 393216,
+          "sha256": "ddbc76c2ab485b0669569035331275a4c477eb4473cb37e1261cd608bd19b64d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-110.xz",
+          "bytes": 393216,
+          "sha256": "422307e52e629450cbab304da4bb9a0433441015c11b2dec8289cc06f71afc4d"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-111.xz",
+          "bytes": 393216,
+          "sha256": "a54008d4bf7aae849d30e8172b08e37bc3589501c2e66cdc1b5c44926a9dd1fa"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-112.xz",
+          "bytes": 393216,
+          "sha256": "0630d79d4c2fa37ba34781d627b83f0d85b1d5e1e8afe5058ec272201652dd3e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-113.xz",
+          "bytes": 393216,
+          "sha256": "790afc5207ea97f77a66b47cccd1f4ed41235d33075c8fc9e01185ffdefa111e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-114.xz",
+          "bytes": 393216,
+          "sha256": "de5431c70a140461d60a73fd809c82203476df4035eac9cb2768ed65d3e0ce20"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-115.xz",
+          "bytes": 393216,
+          "sha256": "ba2f7a26223fb028544be9598246fd0fe9c26f4b34e1adb800ac1349ea4b51df"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-116.xz",
+          "bytes": 393216,
+          "sha256": "dafdb8a2d2e7d65ef2e186c35cea79e69b9982222b49cc812fbfa6eb93174400"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-117.xz",
+          "bytes": 393216,
+          "sha256": "41e6f93f7fb7c38121570e828630ae285beacddaabddee82b5c4f5ace17bbe46"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-118.xz",
+          "bytes": 393216,
+          "sha256": "38badc637e40bbf7d60793b84d1024d7d021ae7ad3ccf3ae874bd7710fb1a5e9"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-119.xz",
+          "bytes": 393216,
+          "sha256": "7a0b75372163a3726193b24adb73e8016dcca2f331510f78678a67bbcf1d17d3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-120.xz",
+          "bytes": 393216,
+          "sha256": "39dc1e3d4853554cb4aa6331b11b4d5cf22155f294ff3e2be48893a2a88e493e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-121.xz",
+          "bytes": 393216,
+          "sha256": "a7b1defc06e87a2963c545d5f82faff619719ae642f6845960d7e477cff94351"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-122.xz",
+          "bytes": 393216,
+          "sha256": "1513b188dfa463022b4e5004525ef3f286570996f2c45d6879934555a9564f71"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-123.xz",
+          "bytes": 393216,
+          "sha256": "f956ab7222b6cd6b2d7ce84ca875e724331473d8f0e9e8e5c4543f40adedb746"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-124.xz",
+          "bytes": 393216,
+          "sha256": "7947f6d9d6d67273f5f818988f6835f824edf92d1f29e06e2020cd8588e80516"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-125.xz",
+          "bytes": 393216,
+          "sha256": "5fcc118c515d5e440a75b1f84ec3f3a5a0595a52d258ac7b354df5c705787cc1"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-126.xz",
+          "bytes": 393216,
+          "sha256": "b665b61e3eadbd02f9ea68951884c78b51a0601a315db65ef577a5bf2890b00e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-127.xz",
+          "bytes": 393216,
+          "sha256": "d77494bb1b699b9c67bc8f52ad122846a8f3eed6c702df62897db77cb3c492e3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-128.xz",
+          "bytes": 393216,
+          "sha256": "60cb188b75f96b6aea3863dcc32e26cc1843a37a9101434919cb29fb938c4b5f"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-129.xz",
+          "bytes": 393216,
+          "sha256": "90e097d4edc7262fa136509766ac18f588442bb884b12342c69aa1581ce6edf3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-130.xz",
+          "bytes": 393216,
+          "sha256": "7e23ccccccd56701fa6d22fce870b9c66f0be27e1f1222bea0b1c81acef6df03"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-131.xz",
+          "bytes": 393216,
+          "sha256": "364426bfefaaf752719d98827f5709ec3912b22be16ecfaafed4971d65e83c39"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-132.xz",
+          "bytes": 393216,
+          "sha256": "e6ec0af8a6f822ff972f320919617aabc2952705ca49be2163815770961a1f4f"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-133.xz",
+          "bytes": 393216,
+          "sha256": "07b85eb505e90a3f44b82919eccc0416bd056673b4326f167c9688bee644566b"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-134.xz",
+          "bytes": 393216,
+          "sha256": "3ca06a49c4b66edc8e6c3e612105bd8d2f9feb961d46b25a8c00483b83cb32ab"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-135.xz",
+          "bytes": 393216,
+          "sha256": "8c670945f3f248bbdf6b55aa55c1342c60ce331933a8588183a81b68762ebda2"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-136.xz",
+          "bytes": 393216,
+          "sha256": "827cca72477ffbfae6606d0ed7cbfee1704f2e2bd35841801088fe0c3f953fad"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-137.xz",
+          "bytes": 393216,
+          "sha256": "42b890121e0d06326d49af101639747010112e30a585dcf3a8f4ed2dcc41f851"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-138.xz",
+          "bytes": 393216,
+          "sha256": "1c0a61643e0e11f9b18c848bc9648c31d9d007743e9c09a2bc5608c8e25a7b85"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-139.xz",
+          "bytes": 393216,
+          "sha256": "836fd09e43f92e73ad1689bb9cdf4dfae5e7deac1c322b5be0d8fa583310b51a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-140.xz",
+          "bytes": 393216,
+          "sha256": "fe0fa8b5b6fef492b4c2c21bb4ccdff03b8c44c8d379749e624fbd237b94cf02"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-141.xz",
+          "bytes": 393216,
+          "sha256": "b589d17a7b395f74aef5b3f1b4998e9a670062832dc91cb4586e89ae036ae014"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-142.xz",
+          "bytes": 393216,
+          "sha256": "356816e1766553d683f9de2676d7f0525652ce504b93ea43e464391ddc6c0333"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-143.xz",
+          "bytes": 393216,
+          "sha256": "38321307c51555ce3b44084e2d88a5e380ccbcc9d1b2234e23096da17224cb62"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-144.xz",
+          "bytes": 393216,
+          "sha256": "c5055c7ae7a56f25402ff0a478ed1388fd9de18ade2ad475dda99ac53cecbc7a"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-145.xz",
+          "bytes": 393216,
+          "sha256": "14cff1b19d99908d854d556508348c49438968ea2bc6d82a390a2aeb7453d2dd"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-146.xz",
+          "bytes": 393216,
+          "sha256": "7248fda3b045b0c0019589e77d406032425d6f3ab24424ae416959ccc74ffe59"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-147.xz",
+          "bytes": 393216,
+          "sha256": "17d7033e06da19f91b1b4d9a6d4595ce719da3ada44a71291eb4ec696a09fcb8"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-148.xz",
+          "bytes": 393216,
+          "sha256": "6ecce31f0573b0571ece9bb76a6dbadef6deed48fed51a44a7acb8d3718e4704"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-149.xz",
+          "bytes": 393216,
+          "sha256": "d615c574c83656c08d3b9ec2dcf9d496ceb2c2490a69e846f1d26f2fd8ff4b7e"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-150.xz",
+          "bytes": 393216,
+          "sha256": "c559114b2eb53214b7652108b71424d19c91381c972c8fd2a7ae6a53af9a42eb"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-151.xz",
+          "bytes": 393216,
+          "sha256": "0cd625d112bf0c44e4126ae6a430d4bc02a690bee1f31b70c1ec2190d86a2bf6"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-152.xz",
+          "bytes": 393216,
+          "sha256": "9498bf02e4523f298acf161fee24e36e9152efd10ce0d710eb82fa2ce36960bd"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-153.xz",
+          "bytes": 393216,
+          "sha256": "775ba0d2a4af5833fbf4af420d205ae6a79617cd780a5f86ce41dbdcd5e8f070"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-154.xz",
+          "bytes": 393216,
+          "sha256": "51aea2a594821a1e5bbc9561f8d32b10bbdd355363857772ea378b8c82676ec8"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-155.xz",
+          "bytes": 393216,
+          "sha256": "ac214f5676331e3a42b9d9642a525c5a9d36898137887fc7b4fcbf09462a1412"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-156.xz",
+          "bytes": 393216,
+          "sha256": "b7d76e1edd8c9ec266c6837853d19020f342d9b70035c2b8c4a7eac15f299118"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-157.xz",
+          "bytes": 393216,
+          "sha256": "667fe4c675a8cf0a5116ea4208935d3afd0fbfa4d97b0b2f2ab690bdf8f8e2f3"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-158.xz",
+          "bytes": 393216,
+          "sha256": "e45e3e768c168933abf1a2ee8e12bf0cf81ffa285ea94c26b27c75bf539bfdef"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-159.xz",
+          "bytes": 393216,
+          "sha256": "d9816780a616ba7351a766b32959fd7daeb98b0dc6c25845adbdf494b08fe472"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-160.xz",
+          "bytes": 393216,
+          "sha256": "64bf83fd504619cbd89eb145f0c46202d997a44d219c4439c50a1fca99806737"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-161.xz",
+          "bytes": 393216,
+          "sha256": "8197d98ff8d4009a6aaad398b627c22fdb8d09938113488ab1deffe80a5ea0ac"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-162.xz",
+          "bytes": 393216,
+          "sha256": "4309530aea7699e96e2a9920633425df486a9dbbabf2caa0e23e6078a4a98419"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-163.xz",
+          "bytes": 393216,
+          "sha256": "032fba2face5dead0ff14b29cc23d8748309063d7497d600667c271f4576aa82"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-164.xz",
+          "bytes": 393216,
+          "sha256": "177c8682482a2e94ef74e29c57033abfdba73848a0a81f83048ae40985f8e092"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-165.xz",
+          "bytes": 393216,
+          "sha256": "77e0515a49f4d6ff9a06b4599f1689e63426398a9cd2f32a1733c9f5612d16e5"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-166.xz",
+          "bytes": 393216,
+          "sha256": "85473a607122e44ed6320b49d72d5898225c94e6cb747d382c9a72a0f28f8eeb"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-167.xz",
+          "bytes": 393216,
+          "sha256": "bd562538bcbe6f385f067e0f1119d816b0bf1b5784590453544ac1ed600b6d3f"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-168.xz",
+          "bytes": 393216,
+          "sha256": "da9b09e3eddf4969f982abb623747e8f1e30d15eaa6b3cdbc4d6f830e45dbb34"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-169.xz",
+          "bytes": 393216,
+          "sha256": "03507d3212af403592c99da289aeeaf572b31a57d4db37b3f8228f6ab14c3823"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-170.xz",
+          "bytes": 393216,
+          "sha256": "31a51d7b2b80416102bd465e2d1849ea4fea72e46645da9b965ddd1948aa3aa2"
+        },
+        {
+          "path": "review-complete-roles-20261130/part-171.xz",
+          "bytes": 205520,
+          "sha256": "bc3b05f457b8e44bde7c0da917b5f9ca6cf21831a9324fb8ebc9d10bfd06819d"
         }
       ]
     }
