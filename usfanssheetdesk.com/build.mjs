@@ -40,7 +40,8 @@ for(const p of c){
  const g=JSON.parse(fs.readFileSync('dist/data/galleries/'+p.id+'.json','utf8')),source=JSON.parse(fs.readFileSync('image-audit/source-data/galleries/'+p.id+'.json','utf8')),raw=originals.get(p.id);
  if(!raw||source.id!==p.id||g.id!==p.id||!p.photoAuditApplied||!g.photoAuditApplied)throw Error('Missing exact product source: '+p.id);
  const carousel=source.carousel.map(u=>displayUrl(u,p.id,'carousel')).filter(Boolean),styles=source.styles.map(v=>({...v,image:displayUrl(v.image,p.id,'style')})).filter(v=>v.image),qc=raw.qc.map(u=>displayUrl(u,p.id,'qc')).filter(Boolean),sourceCover=displayUrl(raw.image,p.id,'cover');
- const cover=carousel[0]||styles[0]?.image||(!qc.includes(sourceCover)&&sourceCover)||'/assets/photo-review.svg';
+ const referenceOnly=new Set(Object.values(reviews).filter(v=>['size_chart','reference_chart'].includes(v.content_kind)).map(v=>v.public_path));
+ const cover=[...carousel,...styles.map(v=>v.image),...(!qc.includes(sourceCover)&&sourceCover?[sourceCover]:[])].find(u=>!referenceOnly.has(u))||'/assets/photo-review.svg';
  if(JSON.stringify(g.carousel)!==JSON.stringify(carousel)||JSON.stringify(g.styles)!==JSON.stringify(styles)||JSON.stringify(p.qc)!==JSON.stringify(qc)||p.image!==cover||[p.image,...p.qc,...g.carousel,...g.styles.map(v=>v.image)].some(u=>excludedByProduct.get(p.id)?.has(u)))throw Error('Product photo source/role/policy mismatch: '+p.id);
 }
 
@@ -53,7 +54,7 @@ walk('dist');
 fs.writeFileSync('dist/404.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | USFans</title><body><main style="max-width:640px;margin:15vh auto;padding:24px;font:18px system-ui"><img src="/assets/usfans-logo.webp" alt="USFans" width="120"><h1>Page not found</h1><p>This page is unavailable. Browse the current catalogue to find your item.</p><a href="/spreadsheet/">Browse Spreadsheet</a></main></body></html>');
 // Canonical www redirects are managed by the zone's HTTP redirect rule.
 if(fs.existsSync('dist/_redirects'))fs.unlinkSync('dist/_redirects');
-fs.writeFileSync('dist/_headers','/*\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n/production-analytics.js\n  Cache-Control: no-store\n/catalog.json\n  Cache-Control: no-store\n/gallery-index.json\n  Cache-Control: no-store\n/data/galleries/*\n  Cache-Control: no-store\n');
+fs.writeFileSync('dist/_headers','/*\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n/production-analytics.js\n  Cache-Control: no-store\n/product/*\n  Cache-Control: no-store\n/data/products/*\n  Cache-Control: no-store\n/data/locales/*\n  Cache-Control: no-store\n/site-version.json\n  Cache-Control: no-store\n/catalog.json\n  Cache-Control: no-store\n/gallery-index.json\n  Cache-Control: no-store\n/data/galleries/*\n  Cache-Control: no-store\n');
 if(process.env.CF_PAGES_BRANCH&&process.env.CF_PAGES_BRANCH!=='main'){fs.appendFileSync('dist/_headers','/*\n  X-Robots-Tag: noindex, nofollow\n');fs.writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n')}
 if(fs.existsSync('verification'))fs.cpSync('verification','dist',{recursive:true});
 console.log(`Prepared ${c.length} products, ${manifest.galleries} verified galleries and production-only analytics.`);
