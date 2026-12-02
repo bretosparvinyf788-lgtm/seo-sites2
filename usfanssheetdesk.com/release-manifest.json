@@ -1,6 +1,6 @@
 {
   "domain": "usfanssheetdesk.com",
-  "source_commit": "f43746338d9cddc6aaf98f166dc6fc7a3a8adf1c",
+  "source_commit": "458dba08f184dd083733d2f9e30038f0f130d1a6",
   "archive_sha256": "249b453e1a49377114cde7624b61dd22dbfbf80f8f0ac14535bdbebc5897dbd6",
   "bytes": 35785436,
   "products": 4771,
@@ -942,9 +942,9 @@
     "policy": "approved_only",
     "user_authorized": true,
     "products": 4771,
-    "unique_approved_assets": 2656,
-    "approved_source_urls": 2684,
-    "displayed_photo_references": 3224,
+    "unique_approved_assets": 2787,
+    "approved_source_urls": 2818,
+    "displayed_photo_references": 3461,
     "products_with_approved_photos": 794,
     "products_using_review_placeholder": 3977,
     "original_photos_preserved_outside_public_dist": true,
@@ -8063,6 +8063,428 @@
           "path": "review-full-archive-20261130/part-574.xz",
           "bytes": 72360,
           "sha256": "4a3e2860fbef2d4e3e03185d5add5ae3b5e486dc410a8ac216e15bb1a9d1d7b4"
+        }
+      ]
+    },
+    {
+      "source_base": "f43746338d9cddc6aaf98f166dc6fc7a3a8adf1c",
+      "removed_public_assets": [
+        "dist/assets/reviewed/916812da798f4ae6c23416a8acefcd6bbe4c9176142d81c1c50f4bcc1004476a.jpg",
+        "dist/assets/reviewed/bf3ca023a5f5758dd514bffaba592126360508c39c6d33b80d31d5ef262a9466.jpg",
+        "dist/assets/reviewed/f62d9df2628b2a777b1f669c92bf3b647d947ae5a45b7d68e65cc56906e32669.jpg"
+      ],
+      "source_commit": "458dba08f184dd083733d2f9e30038f0f130d1a6",
+      "archive_sha256": "5e12679c1ae8f6e3f3c786e41512c18fe3974bbb961447488f137de9c5c16409",
+      "parts": [
+        {
+          "path": "review-gallery-sets-20261202/part-000.xz",
+          "bytes": 393216,
+          "sha256": "4ffb43edad068cf5c00e1b068cfa75782e8aae115729578a728709b8d8f9a04b"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-001.xz",
+          "bytes": 393216,
+          "sha256": "663f6331c07220663326339e2f6bf94b08bc08a3838394aa75e25f5de3314709"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-002.xz",
+          "bytes": 393216,
+          "sha256": "d462a77e88f890987a13abec270e9057c18d47f6366a25e4e6449b051f761859"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-003.xz",
+          "bytes": 393216,
+          "sha256": "563b84b9d4df79606cbbf6758b3e5c0ead74fa8046281e05931ae4a6cfd68246"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-004.xz",
+          "bytes": 393216,
+          "sha256": "4dec84941b747d64e9ce339c58a193df355b81239753bbe3946756302c492e4a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-005.xz",
+          "bytes": 393216,
+          "sha256": "28f5515960f266a17941e552caa96cadae21328fb0d83cd1ddba55b4f061d294"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-006.xz",
+          "bytes": 393216,
+          "sha256": "fa96830aaf9fda7b795bd0328c2069988efbcfd4a8c3749d0b79c31b53452d6a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-007.xz",
+          "bytes": 393216,
+          "sha256": "80526697c611caad88392755f4089d461d820542171cf292aead9c80b45c2651"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-008.xz",
+          "bytes": 393216,
+          "sha256": "b8327a8a8b15f9f21a41866ad34acc2f2fd5c3320173ee1ba448bbdf6e19ee99"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-009.xz",
+          "bytes": 393216,
+          "sha256": "6d036210ac4971fa551998f78b36a6847b30f87b846a807ce906b77ded205728"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-010.xz",
+          "bytes": 393216,
+          "sha256": "e1b9e7455965c70c18b88494d9c1dce71b716fa8d27e682132660f4d19168ee7"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-011.xz",
+          "bytes": 393216,
+          "sha256": "fd3c23685219e6ce90c889929d5ae2a0de66899065234b3c765977f1ff758f81"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-012.xz",
+          "bytes": 393216,
+          "sha256": "87e1ed963e30d4d03434291f279e923def8a95dfc5a378021350fb779d57897f"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-013.xz",
+          "bytes": 393216,
+          "sha256": "ef301aad4c4cebddc5bf351be1be4b10059092b42ffb58e3e92283d77ba8e8be"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-014.xz",
+          "bytes": 393216,
+          "sha256": "cdd77d157bf2ae4181f97fb57f9075f0e8f9eaf50810cdcea9256db4f288b38c"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-015.xz",
+          "bytes": 393216,
+          "sha256": "09e5a3deba64f44cade3723889ed1efcd1035bae7d9738f3ad0f0085b2a0165a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-016.xz",
+          "bytes": 393216,
+          "sha256": "b95c41b39293783893e181f115fdb4c1c5020efa4d3bdf05fb806f96e330e5cf"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-017.xz",
+          "bytes": 393216,
+          "sha256": "175e260b991774ab155e5b706b061386b0cd020cbaf66ec53461e72fe326fb90"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-018.xz",
+          "bytes": 393216,
+          "sha256": "394817d73ed03061cfb4a062f4c84b6973c21fe12bd9b2f1f9873fe767513baa"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-019.xz",
+          "bytes": 393216,
+          "sha256": "641cdd3c9cf5c8c5e47641ec385618604e216c225fae0fd506e415f499ed6a72"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-020.xz",
+          "bytes": 393216,
+          "sha256": "6593ae53a0c6a5785061f925f5f08e2eaf5615b5ba1a607ab7deee52db04c8e7"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-021.xz",
+          "bytes": 393216,
+          "sha256": "dc90c51d435df625ff28ed0b816358e20e9c5fc187906f0924514929ac5e93af"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-022.xz",
+          "bytes": 393216,
+          "sha256": "5be1032c554109bbb480861270967a25f4dc5304fe39a2ae1105c4e490f08114"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-023.xz",
+          "bytes": 393216,
+          "sha256": "61355521798d967ab78c75e9d1685405bf1ab41a32a912d064d0c722240d393a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-024.xz",
+          "bytes": 393216,
+          "sha256": "df28bf7b69520315227f0a1e7ece0b4bb0bc0edb15425a5a193809bd15fcac4e"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-025.xz",
+          "bytes": 393216,
+          "sha256": "98ac2d0c9818d5cc5a7f09765f6eb2175cc9031cea9d865489f3a58cd19d5374"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-026.xz",
+          "bytes": 393216,
+          "sha256": "078a2ee3b3186b5bdda907378e9b53c92e955bf4b6235903a4f461d75c6ded30"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-027.xz",
+          "bytes": 393216,
+          "sha256": "59019336045a927c04859ffeb89f94e3ace6b572ea6fb7cb734a054d3fbbb6a2"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-028.xz",
+          "bytes": 393216,
+          "sha256": "8a64af702e51ec707b8fcb73c3fa0a75b5b434728ed504ad8562837333c8e27c"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-029.xz",
+          "bytes": 393216,
+          "sha256": "e1f1f0845f3366226ef2545c89dbcb52dc25d13f6ae3ca2537ef73a34f64cf4a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-030.xz",
+          "bytes": 393216,
+          "sha256": "3b630241c6951e1bb71d4e9f245f76a9e0e87a75704fa9904e88e6eba2bc6bf8"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-031.xz",
+          "bytes": 393216,
+          "sha256": "1ed17bd36510e2c0d05117f178bf2326e2b86d152902e49e48b4910a4c212c75"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-032.xz",
+          "bytes": 393216,
+          "sha256": "1f20a616baf247b6f6c1af5c0f53791b4017a74ee7c6364960ebe1b162f928a1"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-033.xz",
+          "bytes": 393216,
+          "sha256": "a3c31771b1a12f947498878d612fb3a6fabdaece5379cbeaabd7dfa37b542993"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-034.xz",
+          "bytes": 393216,
+          "sha256": "ceee30de27ed988276331f1dcecf5df81f55a79335acced5f04560131799abdc"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-035.xz",
+          "bytes": 393216,
+          "sha256": "e3fcfbb9ac680b2cef03b6f00b668c0584b71a9bd85ec63c7336cea4d4804f5d"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-036.xz",
+          "bytes": 393216,
+          "sha256": "01ea3c42f26234f32f543694d3260ec7e445af9f35e9fba3821934bba33df9c5"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-037.xz",
+          "bytes": 393216,
+          "sha256": "2b4cb6eeeb55d2cdb4758c06d18768080a39439a4abfa4748680a5e4c6215638"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-038.xz",
+          "bytes": 393216,
+          "sha256": "176acaa7ef48f1ffe02f27243fb29c50d517f69a09182eaf80f4520e31fc221f"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-039.xz",
+          "bytes": 393216,
+          "sha256": "6921b63a2a8099d36255b06c074d0c1f5fdaa8294e6629c8fd49d5c5c8b32108"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-040.xz",
+          "bytes": 393216,
+          "sha256": "ef63eef4d322e02d6c7675defeb6a66bf82fbe0c064b60ef943b9e3a31c87ec6"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-041.xz",
+          "bytes": 393216,
+          "sha256": "baec7746a7a87d099f69f778a63f14bdf98b2021d4988ba175109a172f148c14"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-042.xz",
+          "bytes": 393216,
+          "sha256": "9fa098b91522ead26bfadf1e9fddfce63d74246dda7b3ce3510db91c0ed698d6"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-043.xz",
+          "bytes": 393216,
+          "sha256": "9727e89f84d5f8a79d079bad3568a24d9ebd407f767a570a3c0e42a07524cd59"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-044.xz",
+          "bytes": 393216,
+          "sha256": "6d9d6692a0462188305e0892000a5eeaccde10463e52e174c39dcc94c5261289"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-045.xz",
+          "bytes": 393216,
+          "sha256": "b0d12a662055d7b3d56f9011d722e00c8a0337c590c65f6309ccbcb02be3b524"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-046.xz",
+          "bytes": 393216,
+          "sha256": "4618ff35aa67b2b2f7cffdf63ea6b49f60546504d2705078fd7e738708504eef"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-047.xz",
+          "bytes": 393216,
+          "sha256": "6f502261dd43dbc09459426c1000bbf9fd802a1737c2be02e5c4da9175b87eb4"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-048.xz",
+          "bytes": 393216,
+          "sha256": "1846a5ed00df2b3ff53e62bdb64a97e8b58ca026bee5a5afadd156d3b02e79ae"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-049.xz",
+          "bytes": 393216,
+          "sha256": "07d335fe5c9d011576cd43c35225b5d2869831486dda9a3f4b87f814d6d6cf61"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-050.xz",
+          "bytes": 393216,
+          "sha256": "02fba016af64842ee53a5d4951621c28f20fd6aa20f7f6ccbf9c2791a6ba3d16"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-051.xz",
+          "bytes": 393216,
+          "sha256": "d272ccabd35a3a89310834a335eca75065c894441d6fdfa95e478339fc5a2441"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-052.xz",
+          "bytes": 393216,
+          "sha256": "23ff507066c36b6897656fd2440fc0d65d63a043d3c178f18108d48d91b301d7"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-053.xz",
+          "bytes": 393216,
+          "sha256": "49a9f496bc1b47974d88879d8d8ecefab168db1d6380f86e6fef121cd0362abd"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-054.xz",
+          "bytes": 393216,
+          "sha256": "2d0ff76a7d50a60be23f4f5a975b5298d178e08cc9058aabcc0d2af2caa28b4a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-055.xz",
+          "bytes": 393216,
+          "sha256": "4696fc619f7b4b2db25ff3314333730b4da1382ee821f4768472514cf1f00672"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-056.xz",
+          "bytes": 393216,
+          "sha256": "29ae7f6bbe706cc289559d503faceb9d206afb212a4f2bfa8b4ad0870b6dc626"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-057.xz",
+          "bytes": 393216,
+          "sha256": "6a88ee5e655e16c93c7bd7d2f828cc916d3a02aefb6dd955a7e2fba98b9ec32c"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-058.xz",
+          "bytes": 393216,
+          "sha256": "2e57bd5ae83cbb237301bf6d3aaa6b8a9262d6e05bc7abb1ac578ad55bd47e7f"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-059.xz",
+          "bytes": 393216,
+          "sha256": "86370e7b06135b23dd962b3c9ccaa976351d25c7e461c97233d481dace45267e"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-060.xz",
+          "bytes": 393216,
+          "sha256": "83fef79fae345668d28ddc6ae19914e77a56c120fe6597478b850fa71de7d228"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-061.xz",
+          "bytes": 393216,
+          "sha256": "26d1475cd18e7be085477cb98c8a7a0710cba9ce14654b20563e8a0e4ba83247"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-062.xz",
+          "bytes": 393216,
+          "sha256": "e4e4b01a262772483d8c7423bc1f53722da56d43897cf448327393216930d1d6"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-063.xz",
+          "bytes": 393216,
+          "sha256": "16a0b0e44bb871089bd354c33e1c97bad1076e050b13ab58a7d37bfd907a2dba"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-064.xz",
+          "bytes": 393216,
+          "sha256": "4cef90140a9cca0a417ba78bb24c3d0991bae9bc67b8ccf3b10e14b947b9fe69"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-065.xz",
+          "bytes": 393216,
+          "sha256": "d9091a96a837bacb5c5dfc3213416658e60c9a5d2c27124b0de9786d868493ab"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-066.xz",
+          "bytes": 393216,
+          "sha256": "5b922e7fc6bc6777d4428a2cafd3f367bbbf42a57b9c2f2211793b468d6f8779"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-067.xz",
+          "bytes": 393216,
+          "sha256": "04ec135da1c38828e86b51d3a385d5a1799a1c4f3212083d07bdb8b7b86a9984"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-068.xz",
+          "bytes": 393216,
+          "sha256": "4c65eee0ee60937a4f03647a21d9118cebcd9507bdb17723844d1eeffe1fa853"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-069.xz",
+          "bytes": 393216,
+          "sha256": "64fd1ec06464ff2bdca55c6a9eeef96ab0aefd9ee3290874580961e619f36a8a"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-070.xz",
+          "bytes": 393216,
+          "sha256": "3b2be1b9c544055997ffea55a763b5be04314fa06fe19d56aef4b914c08cde22"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-071.xz",
+          "bytes": 393216,
+          "sha256": "7d80b9fa3e5640c7e7446b14888769b58afc5b6e4e309619f83dc2b4baf8e925"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-072.xz",
+          "bytes": 393216,
+          "sha256": "6e63b981a45f0ea48e3233f546d905116ce54ba31ab9c13ea9805fc0a111cbaa"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-073.xz",
+          "bytes": 393216,
+          "sha256": "da1087123ba86873aa3e93b07768b53657623ab03dbfacfb650029d360846a2f"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-074.xz",
+          "bytes": 393216,
+          "sha256": "84f4be22306ceb501010f9e2012b85e493fe688e0e06ef7b2ec16f9097fb8668"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-075.xz",
+          "bytes": 393216,
+          "sha256": "1e224a5be601fbd2ce4ee30eeb7a6fbb4fb2e52bd77f3acbe40f498e8c1a958c"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-076.xz",
+          "bytes": 393216,
+          "sha256": "356c5f456e91c75fd9d5023d3d0b63ce56029691a4de07ddc03a66ca37ad1c1b"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-077.xz",
+          "bytes": 393216,
+          "sha256": "cb50cfe1a5bd9a55a203d565cfccd37d6713965a96d2b6ee2fd8344ea9eca2a1"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-078.xz",
+          "bytes": 393216,
+          "sha256": "547cc6d3a477391f86609f0502a248c5794bd868f55d156938dfb79bafcd7c88"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-079.xz",
+          "bytes": 393216,
+          "sha256": "3ba0263f8d95ddf96c54a8b8b800d64d5f323565498a3f52233b12ffc898ad94"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-080.xz",
+          "bytes": 393216,
+          "sha256": "555113a4f1f24a94202afd5996ce1f8a8adc4d8b229b1fbd9b5a9de7bd1917d1"
+        },
+        {
+          "path": "review-gallery-sets-20261202/part-081.xz",
+          "bytes": 272000,
+          "sha256": "e2a31ff93337fafa99e9ed27efed08bfd9c32faf871acc8a63d9ca323473e221"
         }
       ]
     }
