@@ -25,7 +25,23 @@ for(const path of (manifest.review_layers||[]).flatMap(layer=>layer.removed_publ
  fs.rmSync(path,{force:true});
 }
 // END PHOTO REMOVAL GUARD
-for(const p of c){const g=JSON.parse(fs.readFileSync('dist/data/galleries/'+p.id+'.json','utf8'));if(!p.photoAuditApplied||!g.photoAuditApplied||!approved.has(p.image)||p.qc.some(u=>!approved.has(u))||g.carousel.some(u=>!approved.has(u))||g.styles.some(v=>!approved.has(v.image))||[p.image,...p.qc,...g.carousel,...g.styles.map(v=>v.image)].some(u=>excludedByProduct.get(p.id)?.has(u)))throw Error('Unreviewed product photo blocked: '+p.id)}
+const imagePolicy=JSON.parse(fs.readFileSync('image-audit/policy.json','utf8'));
+if(!['approved_only','originals_visible_pending_review'].includes(imagePolicy.mode))throw Error('Unknown product image policy');
+const originals=new Map(JSON.parse(fs.readFileSync('image-audit/source-data/catalog.json','utf8')).map(p=>[p.id,p]));
+function displayUrl(url,id,role){
+ const key=hash(url),decision=reviews[key];
+ if(decision)return decision.status==='approved'&&!(decision.excluded_product_ids||[]).includes(id)?decision.public_path:null;
+ const u=new URL(url);
+ return imagePolicy.mode==='originals_visible_pending_review'&&['carousel','style'].includes(role)&&u.protocol==='https:'&&u.hostname==='si.geilicdn.com'&&!u.username&&!u.password&&(!u.port||u.port==='443')?url:null;
+}
+for(const p of c){
+ const g=JSON.parse(fs.readFileSync('dist/data/galleries/'+p.id+'.json','utf8')),source=JSON.parse(fs.readFileSync('image-audit/source-data/galleries/'+p.id+'.json','utf8')),raw=originals.get(p.id);
+ if(!raw||source.id!==p.id||g.id!==p.id||!p.photoAuditApplied||!g.photoAuditApplied)throw Error('Missing exact product source: '+p.id);
+ const carousel=source.carousel.map(u=>displayUrl(u,p.id,'carousel')).filter(Boolean),styles=source.styles.map(v=>({...v,image:displayUrl(v.image,p.id,'style')})).filter(v=>v.image),qc=raw.qc.map(u=>displayUrl(u,p.id,'qc')).filter(Boolean),sourceCover=displayUrl(raw.image,p.id,'cover');
+ const cover=carousel[0]||styles[0]?.image||(!qc.includes(sourceCover)&&sourceCover)||'/assets/photo-review.svg';
+ if(JSON.stringify(g.carousel)!==JSON.stringify(carousel)||JSON.stringify(g.styles)!==JSON.stringify(styles)||JSON.stringify(p.qc)!==JSON.stringify(qc)||p.image!==cover||p.qc.some(u=>!approved.has(u))||[p.image,...p.qc,...g.carousel,...g.styles.map(v=>v.image)].some(u=>excludedByProduct.get(p.id)?.has(u)))throw Error('Product photo source/role/policy mismatch: '+p.id);
+}
+
 const visual=JSON.parse(fs.readFileSync('dist/visual/index.json','utf8'));const locales=JSON.parse(fs.readFileSync('localization-coverage.json','utf8'));if(visual.count!==c.length||visual.items.length!==c.length||new Set(visual.items.map(p=>p.id)).size!==c.length||visual.items.some(p=>!c.some(x=>x.id===p.id))||fs.statSync('dist/visual/embeddings.i8').size!==c.length*512||!locales.complete_string_coverage||locales.languages!==24)throw Error('Incomplete image search or localization');
 fs.writeFileSync('dist/production-analytics.js',`(()=>{if(!['usfanssheetdesk.com','www.usfanssheetdesk.com'].includes(location.hostname)||new URLSearchParams(location.search).get('analytics')==='off')return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4K90H51CBJ');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4K90H51CBJ';document.head.appendChild(s)})();`);
 const analyticsFile='production-analytics-'+hash(fs.readFileSync('dist/production-analytics.js')).slice(0,12)+'.js';
