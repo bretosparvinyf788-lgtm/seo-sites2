@@ -11,3 +11,7 @@
 /* Keep source pixels intact; original-size viewing scrolls inside the dialog. */
 .guide-step a[data-lightbox]{display:block;cursor:zoom-in}.guide-step img{object-fit:contain}
 body.photo-open{overflow:hidden}.lightbox-viewer{position:absolute;inset:64px 12px 12px;overflow:auto;display:flex;direction:ltr;overscroll-behavior:contain}.lightbox-viewer img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;margin:auto;flex-shrink:0}.lightbox.actual-size .lightbox-viewer{display:block}.lightbox.actual-size img{width:auto;height:auto;max-width:none;max-height:none;margin:0}.lightbox #lightbox-size{right:68px;width:68px;font-size:15px}.lightbox button{z-index:1;background:#17241f}.lightbox-viewer:focus-visible{outline:2px solid white;outline-offset:-3px}
+
+/* Keep the opening section compact and preserve original product proportions. */
+.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero-note{display:none}.detail-image{aspect-ratio:auto}.detail-image img{height:auto;display:block}.control{font-size:14px;min-height:44px}.hero .desc{font-size:16px}
+@media(max-width:650px){.controls{gap:5px}.control{font-size:14px}.control[data-pop=language]{max-width:135px}.control[data-pop=language] span{white-space:normal}.register{font-size:13px}.hero .desc{font-size:16px}}

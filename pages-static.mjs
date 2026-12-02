@@ -60,6 +60,9 @@ export async function exportStatic(domain,out,source){
  pages.push(...productIds.map(id=>productBase+id+(desk?'/':'')));
  const htmlFile=p=>p==='/'?'index.html':p.endsWith('/')?p.slice(1)+'index.html':p.slice(1)+'.html';
  function inject(html){
+  // Keep the site's own language selection authoritative in the browser.
+  html=html.replace(/<html\b([^>]*)>/i,(tag,attrs)=>/\btranslate\s*=/.test(attrs)?tag:'<html'+attrs+' translate="no">');
+  if(!/<meta\s+[^>]*name=["']google["']/i.test(html))html=html.replace('</head>','<meta name="google" content="notranslate"></head>');
   html=html.replaceAll('"/favicon.ico"','"/favicon.ico?v='+revision+'"');
   html=html.replace(/(src|href)="\/(?:media|image)\?url=([^"]+)"/g,(m,a,u)=>{try{return a+'="'+decodeURIComponent(u.replaceAll('&amp;','&')).replaceAll('&','&amp;')+'"'}catch{return m}});
   const id=ga[domain],directAnalytics=id?`<script async src="https://www.googletagmanager.com/gtag/js?id=${id}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${id}');</script>`:'';
@@ -76,7 +79,7 @@ export async function exportStatic(domain,out,source){
   let next=0,completed=0;const work=async()=>{while(next<pages.length){const p=pages[next++];if(domain.startsWith('lolobuy')&&p.startsWith(productBase)){completed++;continue}const r=await get(p);if(!r.ok)throw Error('Static page failed '+p+': '+r.status);const html=await r.text();if(!html.includes('<html')||html.length<1000)throw Error('Incomplete static page '+p);write(out+'/'+htmlFile(p),inject(html));if(++completed%500===0)console.log('Exported '+completed+'/'+pages.length+' '+domain)}};
   await Promise.all(Array.from({length:css?4:1},work));
   // Per-language maps stay below the 50,000 URL limit, including all detail pages.
-  const origin='https://'+domain,escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
+  const origin='https://'+(superbuy?'www.':'')+domain,escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
   const publicPages=pages.filter(p=>!p.includes('saved')&&!p.includes('privacy'));
   const xml=(entries)=>'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+entries.map(loc=>'<url><loc>'+escape(loc)+'</loc><lastmod>'+data.updatedAt.slice(0,10)+'</lastmod></url>').join('')+'</urlset>';
   write(out+'/robots.txt','User-agent: *\nAllow: /\nDisallow: /saved\nDisallow: /api/\nSitemap: '+origin+'/sitemap.xml\n');
