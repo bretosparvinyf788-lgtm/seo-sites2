@@ -5,8 +5,8 @@ import assert from 'node:assert/strict';
 const code=fs.readFileSync(new URL('../pages-client.js',import.meta.url),'utf8').replace("import(asset('/static-data.mjs'))","loadModule()");
 function harness(){
  const requests=[];let fail=false;
- const context={URL,Request,Response,Promise,console,MutationObserver:class{observe(){}},location:new URL('https://superbuyfindsdesk.com/guide'),document:{querySelectorAll:()=>[],documentElement:{}},loadModule:async()=>({configureStatic(){},staticApi:async url=>new Response(JSON.stringify({url}))})};
- context.window={fetch:async input=>{requests.push(String(input));if(fail)throw Error('offline');return Response.json({items:[],rates:{USD:1}})}};
+ const context={URL,Request,Response,Promise,console,setTimeout,clearTimeout,MutationObserver:class{observe(){}disconnect(){}},location:new URL('https://superbuyfindsdesk.com/guide'),document:{querySelectorAll:()=>[],documentElement:{}},loadModule:async()=>({configureStatic(){},staticApi:async url=>new Response(JSON.stringify({url}))})};
+ context.window={addEventListener(){},removeEventListener(){},fetch:async input=>{requests.push(String(input));if(fail)throw Error('offline');return Response.json({items:[],rates:{USD:1}})}};
  vm.runInNewContext(code,context);
  return {requests,context,setOffline:v=>{fail=v}};
 }

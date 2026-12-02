@@ -24,7 +24,7 @@ export function patchWorker(source,domain){
  return source;
 }
 export async function exportStatic(domain,out,source){
- const revision=createHash('sha256').update(fs.readFileSync(path.join(root,'pages-client.js'))).update(fs.readFileSync(path.join(root,'static-data.mjs'))).update(fs.readFileSync(path.join(root,'common/catalogue.json'))).update(source||'').digest('hex').slice(0,12);
+ const revision=createHash('sha256').update(fs.readFileSync(path.join(root,'pages-client.js'))).update(fs.readFileSync(path.join(root,'static-data.mjs'))).update(fs.readFileSync(path.join(root,'product-photos.mjs'))).update(fs.readFileSync(path.join(root,'common/catalogue.json'))).update(source||'').digest('hex').slice(0,12);
  const write=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,v)};
  let languages=defaultLanguages;
  if(/^(kakobuy|sugargoo|ootdbuy|lolobuy)/.test(domain))languages=Object.keys(JSON.parse(fs.readFileSync('tools/content.json')));
@@ -89,7 +89,7 @@ export async function exportStatic(domain,out,source){
   const productPages=publicPages.filter(p=>p.startsWith(productBase));for(let i=0;i<productPages.length;i+=50)write(out+'/sitemaps/products-'+(i/50+1)+'.xml',xml(productPages.slice(i,i+50).map(p=>origin+p)));
   write(out+'/404.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found</title><body><h1>Page not found</h1><p>The requested page is unavailable.</p><a href="/">Return to the homepage</a></body></html>');
   if(!/^(ootdbuy|lolobuy)/.test(domain))for(const name of ['_worker.js','_routes.json'])fs.rmSync(out+'/'+name,{recursive:true,force:true});
-  write(out+'/static-data.mjs',fs.readFileSync(path.join(root,'static-data.mjs')));write(out+'/pages-client.js',fs.readFileSync(path.join(root,'pages-client.js')));write(out+'/catalogue.json',JSON.stringify(data));write(out+'/rates.json',JSON.stringify(fx));
+  write(out+'/product-photos.mjs',fs.readFileSync(path.join(root,'product-photos.mjs')));write(out+'/static-data.mjs',fs.readFileSync(path.join(root,'static-data.mjs')));write(out+'/pages-client.js',fs.readFileSync(path.join(root,'pages-client.js')));write(out+'/catalogue.json',JSON.stringify(data));write(out+'/rates.json',JSON.stringify(fx));
   write(out+'/_headers',(fs.existsSync(out+'/_headers')?fs.readFileSync(out+'/_headers','utf8')+'\n':'')+'/*.mjs\n  Content-Type: application/javascript; charset=utf-8\n/robots.txt\n  Content-Type: text/plain; charset=utf-8\n/sitemap*.xml\n  Content-Type: application/xml; charset=utf-8\n/api/qc-image/*\n  Content-Type: image/webp\n');
   console.log(JSON.stringify({domain,pages:pages.length,products:productIds.length,languages:languages.length,hosting:'Cloudflare Pages',functions:/^(ootdbuy|lolobuy)/.test(domain)?1:0}));
  }finally{close()}

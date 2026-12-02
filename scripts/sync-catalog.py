@@ -54,6 +54,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
 # Reuse genuine seller-gallery records already attached to the same Weidian ID.
 previous=json.loads((OUT/'catalogue.json').read_text()) if (OUT/'catalogue.json').exists() else {}
 seller=previous.get('seller',{});english={};aliases={}
+previous_by_id={str(p['id']):p for p in previous.get('items',[])}
 for f in (ROOT/'.seller-cache').glob('*.json'):
  cached=json.loads(f.read_text())
  if cached.get('images'):seller[f.stem]=cached
@@ -75,8 +76,13 @@ names=['Shoes & slippers','T-shirts','Clothing','Hoodies','Pants & shorts','Belt
 for p in allrows.values():
  p['english']=english.get(p['id']) or (p['title'] if not re.search(r'[\u3400-\u9fff]',p['title']) else names[p['cat']-2]+' · '+p['id'])
  if p.get('weidian') in seller:p['gallery']=seller[p['weidian']]['images']
+ prior=previous_by_id.get(str(p['id']),{})
+ # Preserve only the already published, same-item reviewed SKU assignments.
+ if p.get('weidian') and p['weidian']==prior.get('weidian'):p['styles']=prior.get('styles',[])
  p['updatedAt']=datetime.datetime.now(datetime.timezone.utc).isoformat()
 data={'updatedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'source':'https://kakobuymake.com','items':sorted(allrows.values(),key=lambda p:int(p['id']),reverse=True),'aliases':aliases,'seller':seller}
+for key in ['photosUpdatedAt','reviewedPhotoSource']:
+ if key in previous:data[key]=previous[key]
 samples=[p for p in data['items'] if p.get('weidian') and p.get('agentLinks')]
 patterns=collections.Counter(u.replace(p['weidian'],'{itemId}') for p in samples for u in p['agentLinks'])
 data['agentTemplates']=[u for u,n in patterns.items() if n>=max(1,len(samples)*.9)] or previous.get('agentTemplates',[])
