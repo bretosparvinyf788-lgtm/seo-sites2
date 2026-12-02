@@ -14,4 +14,4 @@ body.photo-open{overflow:hidden}.lightbox-viewer{position:absolute;inset:64px 12
 
 /* Keep the opening section compact and preserve original product proportions. */
 .hero{grid-template-columns:minmax(0,1fr);gap:0}.hero-note{display:none}.detail-image{aspect-ratio:auto}.detail-image img{height:auto;display:block}.control{font-size:14px;min-height:44px}.hero .desc{font-size:16px}
-@media(max-width:650px){.controls{gap:5px}.control{font-size:14px}.control[data-pop=language]{max-width:135px}.control[data-pop=language] span{white-space:normal}.register{font-size:13px}.hero .desc{font-size:16px}}
+@media(max-width:650px){.controls{gap:5px;flex-wrap:wrap}.mobile-menu{min-width:44px}.control{font-size:14px}.control[data-pop=language]{max-width:135px}.control[data-pop=language] span{white-space:normal}.register{font-size:13px}.hero .desc{font-size:16px}}
