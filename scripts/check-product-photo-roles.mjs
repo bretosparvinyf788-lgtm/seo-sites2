@@ -8,6 +8,7 @@ for(const p of [superProduct('42'),cssProduct('42'),oopProduct('42'),deskProduct
  assert.equal(p.styles[0].image,sku,'Every template must retain exact same-item SKU photos');
  assert.deepEqual(stylePhotos(p).map(x=>x.image),[sku]);
 }
+assert.deepEqual(cssProduct('42').images,[qc],'The seller cover must not be appended to the separate QC section');
 assert.deepEqual(superProduct('42').gallery,[seller]);assert.deepEqual(superProduct('42').qc,[qc]);
 assert.equal(findProduct('7896574735').id,'42');assert.equal(findProduct('unknown'),null);
 assert.deepEqual(stylePhotos({qc:[qc],gallery:[seller]}),[],'QC and seller galleries must not be fabricated into SKU photos');
