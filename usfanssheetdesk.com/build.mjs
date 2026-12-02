@@ -32,14 +32,16 @@ function displayUrl(url,id,role){
  const key=hash(url),decision=reviews[key];
  if(decision)return decision.status==='approved'&&!(decision.excluded_product_ids||[]).includes(id)?decision.public_path:null;
  const u=new URL(url);
- return imagePolicy.mode==='originals_visible_pending_review'&&['carousel','style'].includes(role)&&u.protocol==='https:'&&u.hostname==='si.geilicdn.com'&&!u.username&&!u.password&&(!u.port||u.port==='443')?url:null;
+ if(u.protocol!=='https:'||u.username||u.password||(u.port&&u.port!=='443'))return null;
+ if(imagePolicy.mode==='originals_visible_pending_review'&&['carousel','style'].includes(role)&&u.hostname==='si.geilicdn.com')return url;
+ return imagePolicy.qc_mode==='originals_visible_pending_review'&&role==='qc'&&((u.hostname==='kakobuymake.com'&&u.pathname.startsWith('/uploads/'))||(u.hostname==='kakobuy-publish-images-20261027.bretosparvinyf788.workers.dev'&&u.pathname.startsWith('/b20261027/')))?url:null;
 }
 for(const p of c){
  const g=JSON.parse(fs.readFileSync('dist/data/galleries/'+p.id+'.json','utf8')),source=JSON.parse(fs.readFileSync('image-audit/source-data/galleries/'+p.id+'.json','utf8')),raw=originals.get(p.id);
  if(!raw||source.id!==p.id||g.id!==p.id||!p.photoAuditApplied||!g.photoAuditApplied)throw Error('Missing exact product source: '+p.id);
  const carousel=source.carousel.map(u=>displayUrl(u,p.id,'carousel')).filter(Boolean),styles=source.styles.map(v=>({...v,image:displayUrl(v.image,p.id,'style')})).filter(v=>v.image),qc=raw.qc.map(u=>displayUrl(u,p.id,'qc')).filter(Boolean),sourceCover=displayUrl(raw.image,p.id,'cover');
  const cover=carousel[0]||styles[0]?.image||(!qc.includes(sourceCover)&&sourceCover)||'/assets/photo-review.svg';
- if(JSON.stringify(g.carousel)!==JSON.stringify(carousel)||JSON.stringify(g.styles)!==JSON.stringify(styles)||JSON.stringify(p.qc)!==JSON.stringify(qc)||p.image!==cover||p.qc.some(u=>!approved.has(u))||[p.image,...p.qc,...g.carousel,...g.styles.map(v=>v.image)].some(u=>excludedByProduct.get(p.id)?.has(u)))throw Error('Product photo source/role/policy mismatch: '+p.id);
+ if(JSON.stringify(g.carousel)!==JSON.stringify(carousel)||JSON.stringify(g.styles)!==JSON.stringify(styles)||JSON.stringify(p.qc)!==JSON.stringify(qc)||p.image!==cover||[p.image,...p.qc,...g.carousel,...g.styles.map(v=>v.image)].some(u=>excludedByProduct.get(p.id)?.has(u)))throw Error('Product photo source/role/policy mismatch: '+p.id);
 }
 
 const visual=JSON.parse(fs.readFileSync('dist/visual/index.json','utf8'));const locales=JSON.parse(fs.readFileSync('localization-coverage.json','utf8'));if(visual.count!==c.length||visual.items.length!==c.length||new Set(visual.items.map(p=>p.id)).size!==c.length||visual.items.some(p=>!c.some(x=>x.id===p.id))||fs.statSync('dist/visual/embeddings.i8').size!==c.length*512||!locales.complete_string_coverage||locales.languages!==24)throw Error('Incomplete image search or localization');
