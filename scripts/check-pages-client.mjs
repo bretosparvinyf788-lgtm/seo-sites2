@@ -12,6 +12,10 @@ function harness(){
 }
 const test=harness();
 assert.equal(test.requests.length,0,'Static guide must not download the catalogue during initialization');
+await test.context.window.fetch('/api/rates');
+assert.equal(test.requests.length,1,'A guide that needs only currency conversion downloads only rates');
+assert(test.requests[0].startsWith('/rates.json'));
+assert.equal((await test.context.window.fetch('/api/rate?currency=UNKNOWN')).status,400);
 await Promise.all([test.context.window.fetch('/api/product/4428'),test.context.window.fetch('/api/rates')]);
 assert.equal(test.requests.filter(p=>p.startsWith('/catalogue.json')).length,1,'Concurrent API calls share one catalogue request');
 assert.equal(test.requests.filter(p=>p.startsWith('/rates.json')).length,1);
