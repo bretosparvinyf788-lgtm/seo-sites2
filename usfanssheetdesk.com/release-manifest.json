@@ -1,6 +1,6 @@
 {
   "domain": "usfanssheetdesk.com",
-  "source_commit": "86ecb14b02ad37376b563d2ecc42d8579108fdb1",
+  "source_commit": "0f0149e6f2ddad1fbe9e075e29d31efdcb82070d",
   "archive_sha256": "249b453e1a49377114cde7624b61dd22dbfbf80f8f0ac14535bdbebc5897dbd6",
   "bytes": 35785436,
   "products": 4771,
@@ -942,8 +942,8 @@
     "policy": "originals_visible_pending_review",
     "user_authorized": true,
     "products": 4771,
-    "unique_approved_assets": 2905,
-    "approved_source_urls": 2937,
+    "unique_approved_assets": 2936,
+    "approved_source_urls": 2968,
     "displayed_photo_references": 179005,
     "products_with_display_photos": 4771,
     "products_with_approved_cover": 735,
@@ -10179,6 +10179,343 @@
           "path": "dist/assets/reviewed/cc582381788c567508278af7217dc845918c0eb25d080dd722c2a8f74616179f.jpg",
           "reason": "Earlier removal was superseded by the exact archive-backed approved QC restoration in source commit 5dc597220f65e30ebd9c60a2891232a0560018a3. Retain the current approved photo; preserve the build guard against deleting approved assets.",
           "approved_sha256": "cc582381788c567508278af7217dc845918c0eb25d080dd722c2a8f74616179f"
+        }
+      ]
+    },
+    {
+      "source_base": "86ecb14b02ad37376b563d2ecc42d8579108fdb1",
+      "source_commit": "0f0149e6f2ddad1fbe9e075e29d31efdcb82070d",
+      "archive_sha256": "fbc83f33c2d1d0e64ca19749375bfdfcdae79471ccc086570b71c2c8bcac272e",
+      "parts": [
+        {
+          "path": "review-polo-sharp-20261203/part-000.xz",
+          "bytes": 393216,
+          "sha256": "04c6682a8fadc484d495b8d60c81419ec57da204e4e90888d9b2359f101e6098"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-001.xz",
+          "bytes": 393216,
+          "sha256": "87eec1727cb8b36a210b5c6ff7dd1e737547d42314c7f4d42c7db9fc41b58433"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-002.xz",
+          "bytes": 393216,
+          "sha256": "60f8221acd5cb49a5fc094329be7fc3f8c486d807d087adad3775d68c27c9e63"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-003.xz",
+          "bytes": 393216,
+          "sha256": "bc4dadc82c7800ef51747957bf117371d03e5a4674ac9cba0d28357ecd4eea2b"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-004.xz",
+          "bytes": 393216,
+          "sha256": "6d51a8d0af5ee986a5809e6145c4266df47885e81733306e391c16aea4fa90fe"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-005.xz",
+          "bytes": 393216,
+          "sha256": "63a573a0ed28ae314c67d6c4ed73d93ae8dadb485ab1c68d273627fc5cbce3ea"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-006.xz",
+          "bytes": 393216,
+          "sha256": "56d0b278762d86c87d03b6f42dd50ef784a4ea36b632fcb1fed25f2d4805f9eb"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-007.xz",
+          "bytes": 393216,
+          "sha256": "c071888eb692f7b88eaa775d072437f4e7b4b18a593d18f8857d18320c9b570b"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-008.xz",
+          "bytes": 393216,
+          "sha256": "d01632b29b914d94e850c75759c0ead3872802a6a31f011ec97f8eb3bf2163a9"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-009.xz",
+          "bytes": 393216,
+          "sha256": "0624e3069c18421ac0d3b86de39312ef157d49327cffcf3fd6834c7360e8f799"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-010.xz",
+          "bytes": 393216,
+          "sha256": "b428f5e599584712c3f7ba7b852e69847c43c1d265e9fd154442fc67b8204503"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-011.xz",
+          "bytes": 393216,
+          "sha256": "22d9ea1a22e1d4b985748df3496789ea88ec2a4736a4018477739dcd4aa9e525"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-012.xz",
+          "bytes": 393216,
+          "sha256": "c9d59e5a23d6ee6ede94078b2659cb47ee46ea8af55036ac94b0a4aff8b27e31"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-013.xz",
+          "bytes": 393216,
+          "sha256": "9444cc91b8114d9c99f0dac5e5a1ec410c3b2cbb73f41e99b169ce8ea7badfed"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-014.xz",
+          "bytes": 393216,
+          "sha256": "99da529f0f03fa9efadb557b4e5efe8ce85512087c02928238017189952464bf"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-015.xz",
+          "bytes": 393216,
+          "sha256": "2c810ae1d5c5dfecde42f0676c45d948b7b3c27070c877845b2915940b501224"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-016.xz",
+          "bytes": 393216,
+          "sha256": "a225507b2afa2686ca8bdf286b44208e1e2e98e97ed5f465de76baadfac13e37"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-017.xz",
+          "bytes": 393216,
+          "sha256": "ec00da908fe6fbf03afc52995094f47a6c5187f2023507b3be31cb5340fb79cf"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-018.xz",
+          "bytes": 393216,
+          "sha256": "0e420e98f6e1d3bc882533c1a6e140cb6b6509daa6528059c194e171874570f2"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-019.xz",
+          "bytes": 393216,
+          "sha256": "7a98a58075aac4c0f0a201a1ebbfe4fe93890ba3482b31ea50635dd1e8c20ee7"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-020.xz",
+          "bytes": 393216,
+          "sha256": "3b849a687f68d46b909bc271faca60ca96383267541442ef9fb62ffeef7862eb"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-021.xz",
+          "bytes": 393216,
+          "sha256": "d34f83a5945c1010eb4ba048287dd6e0fb7af7f0f1e168023feab047622d9d01"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-022.xz",
+          "bytes": 393216,
+          "sha256": "de8df1b14b8a5b2c223a1dd72d7032ce36187a36cebf26c197da75e71ecaa3cf"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-023.xz",
+          "bytes": 393216,
+          "sha256": "3a255d42c44882a871a8d318e0831522eaddb87f4884012991e87662b420658e"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-024.xz",
+          "bytes": 393216,
+          "sha256": "9a197ca199c4ee3855a1edfda180c794e34c411a4211ef589a1a0ebcb3c59956"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-025.xz",
+          "bytes": 393216,
+          "sha256": "6e4e095d3489c02b0d3644a813d5446e213e847dfdb4112abed804875b629289"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-026.xz",
+          "bytes": 393216,
+          "sha256": "32b5544be198249c3552f58128be08aab1f38c5e508ec0f1b86642b8c97bf057"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-027.xz",
+          "bytes": 393216,
+          "sha256": "510f45697e17fceec3dafb5a1242286a6ec314d59c8763d91252f89952b17162"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-028.xz",
+          "bytes": 393216,
+          "sha256": "a484844cb57ef9ed0c189bffcd71bd861d195dd32ee8712520acc8c9ede740ff"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-029.xz",
+          "bytes": 393216,
+          "sha256": "22f0b3c6a912eae471d0cbf911dec70c7531d9d155fd2c9741ebd619ef9230c2"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-030.xz",
+          "bytes": 393216,
+          "sha256": "6cffee5bdac9622f73157e61c82db4139d0df4ee173a142052253dccf690f785"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-031.xz",
+          "bytes": 393216,
+          "sha256": "c14ca4b6c85281e7f607d88b294aa5bac9bb31c80d5696e91de06c1fdb74bb5b"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-032.xz",
+          "bytes": 393216,
+          "sha256": "30ce862d8c2b2dfecfb2e76953fa9fcb33d1c1ea279d79222665dfa700158b6b"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-033.xz",
+          "bytes": 393216,
+          "sha256": "f60ae4f86e9ea7e9d359114c7a03cb0cc9fb6d2834099ecfdd6070782e6f3ff6"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-034.xz",
+          "bytes": 393216,
+          "sha256": "f3694e4d83844cb457b0071c6bfb1d6133fb3f7e4b1a1f47e5ecfea519e0d2f4"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-035.xz",
+          "bytes": 393216,
+          "sha256": "3aa998ae6a457af9b6c08d0c0bb0dee4e6d6f508a143b190ef937cdcf56d09bb"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-036.xz",
+          "bytes": 393216,
+          "sha256": "85a01db5a917dc5d77ae527d6d9bc3d8be0fea0bf2cce18bff5268d5bf64bd8a"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-037.xz",
+          "bytes": 393216,
+          "sha256": "220013884b62fea5d71779258cb97f3c06d3b6d9456056d510bd5763a1ca3bd2"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-038.xz",
+          "bytes": 393216,
+          "sha256": "796251a8183527ab894e26a62cc8ac402da1e15519d746cb8785e607057ee991"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-039.xz",
+          "bytes": 393216,
+          "sha256": "4cde0b23549271b555f9fc0f13cdcd5b9a50637a492151c671e9298e51088de1"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-040.xz",
+          "bytes": 393216,
+          "sha256": "2e828ba27df522acdcfb9a47dcb4d338ffaa35d97021f46385e9e0b960841bbc"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-041.xz",
+          "bytes": 393216,
+          "sha256": "c07c2be81248a953b668576c723d90e640c034c69be5198d9ad680201f25b5a1"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-042.xz",
+          "bytes": 393216,
+          "sha256": "7e16d69785be703c15e6da43d7d635e345ef5c305ad59d120d952ba73485771d"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-043.xz",
+          "bytes": 393216,
+          "sha256": "d3f5ca02ce5d0ce52a7114b790f9a528f27bf483f0e6aa55cdc1bcaa1345e15d"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-044.xz",
+          "bytes": 393216,
+          "sha256": "297aad43d3746f755c58e06078f362719a78814a32248848f87333bcc140dbce"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-045.xz",
+          "bytes": 393216,
+          "sha256": "10ffbda724fd9a13bf6cb45f3e8631b61a05e7a77bdfc7817bdc1d92f2d40ca0"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-046.xz",
+          "bytes": 393216,
+          "sha256": "a201d0b277dc7f6fd285154f281c438968944025f2f8da2122d5094878eecd65"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-047.xz",
+          "bytes": 393216,
+          "sha256": "8dc3c22c5308c1b129946132a06249e4503ec8dd46a7978aaa7e2b8739e8df1c"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-048.xz",
+          "bytes": 393216,
+          "sha256": "83674898097e02da716e702df5b5ca95f7bce3a57a3aab1af9a74043952fb626"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-049.xz",
+          "bytes": 393216,
+          "sha256": "8af4dcb12ee84b2381ab4598738a5e9a8f125b7082e83e28e738207d4d52561d"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-050.xz",
+          "bytes": 393216,
+          "sha256": "8f3b1f752b9239dd2acdd12a80f9080bc58bf36fdc8d8c37eeb9514271667270"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-051.xz",
+          "bytes": 393216,
+          "sha256": "bf28c8b86f4eecf64a00af052de83428e5a9a6bb62dddb342b4dd714e48b083c"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-052.xz",
+          "bytes": 393216,
+          "sha256": "c52b8ba0d163ad4f4886391d696a37777cb3b89a678cc429de9a9d4d56ed5d17"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-053.xz",
+          "bytes": 393216,
+          "sha256": "0ca9a139b5ab0f732a366508198e3f29574700d8d35704a7e06fb1c47077c83b"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-054.xz",
+          "bytes": 393216,
+          "sha256": "bd97b8e0b047754c2cf0d5c8e142284c5d9b6876ce189d4211da6305fa62b6cb"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-055.xz",
+          "bytes": 393216,
+          "sha256": "dd247bb051626588c5ae8e825247c4140d5f6e54296edb9005629fc4c048c689"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-056.xz",
+          "bytes": 393216,
+          "sha256": "fa20131fd5007840eab9bf5d0fdf49dc734bea371e88d75058708ce0cae3afb2"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-057.xz",
+          "bytes": 393216,
+          "sha256": "097fe7dc162c9ff460e47d12e566a5e2a9edcc56dcaa2b80ece65bba8f5f5d7c"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-058.xz",
+          "bytes": 393216,
+          "sha256": "931d9c42dddfe30d9da047fc333968f298af66bb4626165773c210e81ab06801"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-059.xz",
+          "bytes": 393216,
+          "sha256": "def16a7e008b2d588edd449bbf7bcb90664c7114c742d39179ee92a9e917a4da"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-060.xz",
+          "bytes": 393216,
+          "sha256": "2a5c60677802f794d00bedbad9b6a0e4ad7db20dda322571842ad8a6b33c5b6c"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-061.xz",
+          "bytes": 393216,
+          "sha256": "6a0d3d3c5bb85aad6efb9df163f2a420209af03551bbe7c26cb9100736bab0ce"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-062.xz",
+          "bytes": 393216,
+          "sha256": "3e82787469b111a9466877ab5818f99308ed8ef787407630d3a11da50f13d99a"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-063.xz",
+          "bytes": 393216,
+          "sha256": "c7ecebd56de10b14b9afe4bbce40cd39e999383e8a13973157b322cc69c07470"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-064.xz",
+          "bytes": 393216,
+          "sha256": "2a95062ac9be6ba5b03318c0d802e1e0a4886c0c92e3077c531ece714ca25ceb"
+        },
+        {
+          "path": "review-polo-sharp-20261203/part-065.xz",
+          "bytes": 99392,
+          "sha256": "29f37b753f93d36baae2db867ee9f51ab9f80e480de96200323ed13e7352bae4"
         }
       ]
     }

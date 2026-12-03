@@ -31,6 +31,7 @@ if(!['approved_only','originals_visible_pending_review'].includes(imagePolicy.mo
 const originals=new Map(JSON.parse(fs.readFileSync('image-audit/source-data/catalog.json','utf8')).map(p=>[p.id,p]));
 function displayUrl(url,id,role){
  const key=hash(url),decision=reviews[key];
+ if(id==='7916152524'&&decision?.edit?.method==='background-only Gaussian blur')throw Error('Polo seller photos must not restore whole-background blur');
  if(decision)return decision.status==='approved'&&!(decision.excluded_product_ids||[]).includes(id)?decision.public_path:null;
  const u=new URL(url);
  if(u.protocol!=='https:'||u.username||u.password||(u.port&&u.port!=='443'))return null;
