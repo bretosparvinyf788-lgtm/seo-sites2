@@ -1,6 +1,6 @@
 {
   "domain": "usfanssheetdesk.com",
-  "source_commit": "0f0149e6f2ddad1fbe9e075e29d31efdcb82070d",
+  "source_commit": "b8d2409be45576916779e1c800c334285d714855",
   "archive_sha256": "249b453e1a49377114cde7624b61dd22dbfbf80f8f0ac14535bdbebc5897dbd6",
   "bytes": 35785436,
   "products": 4771,
@@ -10516,6 +10516,113 @@
           "path": "review-polo-sharp-20261203/part-065.xz",
           "bytes": 99392,
           "sha256": "29f37b753f93d36baae2db867ee9f51ab9f80e480de96200323ed13e7352bae4"
+        }
+      ]
+    },
+    {
+      "source_base": "0f0149e6f2ddad1fbe9e075e29d31efdcb82070d",
+      "source_commit": "b8d2409be45576916779e1c800c334285d714855",
+      "archive_sha256": "d22941c494be8e025122ed02c1a86821a124f5894b1929781f164613b00fb032",
+      "parts": [
+        {
+          "path": "review-category-wrap-20261203/part-000.xz",
+          "bytes": 393216,
+          "sha256": "2231d0e789dc3005088853c6aeb0fb4c7d12a9d9761a42bdac0ba4af4c8c6650"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-001.xz",
+          "bytes": 393216,
+          "sha256": "a9e55bacb87c03d9a88ca59b9df1e5b9f4599dcad962bc23c5c1c31b19f91091"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-002.xz",
+          "bytes": 393216,
+          "sha256": "439342442b3f92ed5dc8c4b724656761e3ce91cce71b89ebc79dffb142fd6a29"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-003.xz",
+          "bytes": 393216,
+          "sha256": "44f2f17342d2c7523bf612a61c952c0dfe944e7370726af6a971dce469d7abf4"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-004.xz",
+          "bytes": 393216,
+          "sha256": "31c529e5bdc4892ffaa991c4c03fbf72adddde6a812b6de6c691dc9de35bfbd5"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-005.xz",
+          "bytes": 393216,
+          "sha256": "531d81f22b2c50a1853aa86dfb9aed45c061533fd7e5a6582ad74cd162a55811"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-006.xz",
+          "bytes": 393216,
+          "sha256": "31fe2d5b93f8c4238f9c054629bb6a6725b8baf31e8deef157cb588a67b57c48"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-007.xz",
+          "bytes": 393216,
+          "sha256": "14c239cd26e6701d1277663a9b9bec6c22cbfe5bc5a026caaad4e150871b63f1"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-008.xz",
+          "bytes": 393216,
+          "sha256": "ece85a5d14dc89636839fc00a91d5a0b59ca27e39cafa56877bb5edf1c209386"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-009.xz",
+          "bytes": 393216,
+          "sha256": "dcbc0cd3b7edb032a51b98ddbfc794a3b1f3752c72c8d8f44db97509d0bee48a"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-010.xz",
+          "bytes": 393216,
+          "sha256": "56eaaba0e4604864cdf92f940f0626f918149dcfc47b658938686ae1e01853ea"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-011.xz",
+          "bytes": 393216,
+          "sha256": "9fc7a443a939e05dafa521c6dccc97c1e20942f86b2f3766e920914a759f4755"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-012.xz",
+          "bytes": 393216,
+          "sha256": "b1a267a54e36494959fad41330aeec5d71c97708a56ce4a83517f3d248dce6f8"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-013.xz",
+          "bytes": 393216,
+          "sha256": "75e9a0f43ccfafd16c4bb95bcaf441c825762049f71dbf2ccdec714365c312e2"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-014.xz",
+          "bytes": 393216,
+          "sha256": "167b306070b7e167bfc971b10dc0966d554897048b6ad4d3a696579fce879794"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-015.xz",
+          "bytes": 393216,
+          "sha256": "bd150bfcb58c4d35410d5b6120bb4a30963c2105583959afe1fe799bd09aaacf"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-016.xz",
+          "bytes": 393216,
+          "sha256": "ea9c196745255ddf5150711731d346a4f0281bb3523adb8e1dab2e466dbfaa66"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-017.xz",
+          "bytes": 393216,
+          "sha256": "26e979681186550f0d89900a99f2181b4b93fbd0c87211ccb6084f485e1f0c1c"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-018.xz",
+          "bytes": 393216,
+          "sha256": "b5869992204cde2b4d26cc79b02b4501f97e1e86e29ffb077c1b13f78b44b374"
+        },
+        {
+          "path": "review-category-wrap-20261203/part-019.xz",
+          "bytes": 304736,
+          "sha256": "d10c8044b03e3b8440299661041cd5601938ce4aadc255c4369a6599c98d43f4"
         }
       ]
     }
