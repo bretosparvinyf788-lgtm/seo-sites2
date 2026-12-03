@@ -8531,7 +8531,6 @@
         "dist/assets/reviewed/b487f7cb495614583272bb053d01427ed16ab28721d15aed865791dc3ae9b72b.jpg",
         "dist/assets/reviewed/b7c05a3063f95120e09b3eb47598f1d607eb387d8dde17372d36e40656eb08ac.jpg",
         "dist/assets/reviewed/c4b53a2ee07e90f53b971c475eb8274ec61c424ae189515b6a85a95fbeca14b9.jpg",
-        "dist/assets/reviewed/cc582381788c567508278af7217dc845918c0eb25d080dd722c2a8f74616179f.jpg",
         "dist/assets/reviewed/cf0a192dae05166ed3c309bf43c4faa3757fabc77e5a111ce37211e654723e13.jpg",
         "dist/assets/reviewed/d8d495132934d471af08a825c7d2b07a82737ab35e8cadd89194688236f0414e.jpg",
         "dist/assets/reviewed/dd4c5d8600d6b14d3ace82a228657a8c79ef64d3faba8bcd9a58276c741ac800.jpg",
@@ -10173,6 +10172,13 @@
           "path": "review-qc-full-frame-20261203/part-035.xz",
           "bytes": 65616,
           "sha256": "32b3665fcd6dd91ad8730a92ee4bd5630f207a6dff715ef3f6fab0dd4359ac5d"
+        }
+      ],
+      "superseded_removals": [
+        {
+          "path": "dist/assets/reviewed/cc582381788c567508278af7217dc845918c0eb25d080dd722c2a8f74616179f.jpg",
+          "reason": "Earlier removal was superseded by the exact archive-backed approved QC restoration in source commit 5dc597220f65e30ebd9c60a2891232a0560018a3. Retain the current approved photo; preserve the build guard against deleting approved assets.",
+          "approved_sha256": "cc582381788c567508278af7217dc845918c0eb25d080dd722c2a8f74616179f"
         }
       ]
     }
