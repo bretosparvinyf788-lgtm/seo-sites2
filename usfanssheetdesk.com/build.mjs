@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
+import {prepareLanguageSitemaps} from './language-sitemaps.mjs';
 const manifest=JSON.parse(fs.readFileSync('release-manifest.json','utf8'));
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const parts=manifest.parts.map(p=>{const b=fs.readFileSync(p.path);if(hash(b)!==p.sha256)throw Error('Release part checksum mismatch: '+p.path);return b});
@@ -46,6 +47,7 @@ for(const p of c){
 }
 
 const visual=JSON.parse(fs.readFileSync('dist/visual/index.json','utf8'));const locales=JSON.parse(fs.readFileSync('localization-coverage.json','utf8'));if(visual.count!==c.length||visual.items.length!==c.length||new Set(visual.items.map(p=>p.id)).size!==c.length||visual.items.some(p=>!c.some(x=>x.id===p.id))||fs.statSync('dist/visual/embeddings.i8').size!==c.length*512||!locales.complete_string_coverage||locales.languages!==24)throw Error('Incomplete image search or localization');
+prepareLanguageSitemaps('dist');
 fs.writeFileSync('dist/production-analytics.js',`(()=>{if(!['usfanssheetdesk.com','www.usfanssheetdesk.com'].includes(location.hostname)||new URLSearchParams(location.search).get('analytics')==='off')return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4K90H51CBJ');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4K90H51CBJ';document.head.appendChild(s)})();`);
 const analyticsFile='production-analytics-'+hash(fs.readFileSync('dist/production-analytics.js')).slice(0,12)+'.js';
 fs.copyFileSync('dist/production-analytics.js','dist/'+analyticsFile);
