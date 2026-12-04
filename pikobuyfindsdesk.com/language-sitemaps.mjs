@@ -18,6 +18,7 @@ export function languageMap(xml,lang){
 // Keep locale addresses crawlable without changing product/photo data or the translation dictionaries.
 const runtime=`
 function syncLanguageUrl(){
+ writePreference('localStorage','lang',lang);
  const page=new URL(location.href);if(lang==='en')page.searchParams.delete('lang');else page.searchParams.set('lang',lang);
  if(page.href!==location.href)history.replaceState(history.state,'',page.pathname+page.search+page.hash);
  const canonical=new URL(page.href);canonical.hash='';canonical.searchParams.delete('analytics');
