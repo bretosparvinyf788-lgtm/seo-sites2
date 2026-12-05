@@ -1,0 +1,1924 @@
+{
+  "steps": [
+    {
+      "title": "Register and verify your email",
+      "zh": "注册并验证邮箱",
+      "desktop": [
+        "Open the registration page. Enter your email and password, then enter the password again if the confirmation field is shown.",
+        "Complete the verification shown on that page. If you see Send Code, request the email code and enter the most recent one. If you see a security check, follow its prompt.",
+        "Check referral code 301109190 if the form shows it. Review the terms, select the agreement checkbox if required, register, then log in."
+      ],
+      "desktopZh": [
+        "打开注册页，填写可收信的邮箱和密码。如果有确认密码栏，再输入一次。",
+        "按当前页面要求验证。看到 Send Code（发送代码）时，获取并填写最新的邮件验证码；页面显示安全验证时，按提示完成。",
+        "有邀请码栏时核对 301109190。阅读条款，按页面要求勾选同意，点击注册，再用该账号登录。"
+      ],
+      "mobile": [
+        "Open the registration link in your phone browser. Enter your email, password and password confirmation. Check that the referral field shows 301109190.",
+        "Tap Send Code. Enter the latest email code, complete the security check shown and review the terms before tapping Register.",
+        "Open the Joyagoo app, tap Account in the bottom bar and sign in with the same account."
+      ],
+      "mobileZh": [
+        "用手机浏览器打开注册链接，填写邮箱、密码和确认密码，核对邀请码栏显示 301109190。",
+        "点发送代码，填写最新邮件验证码，按页面提示完成安全验证，阅读并按要求同意条款后点注册。",
+        "打开 Joyagoo App，在底栏点 Account，用同一账号登录。"
+      ],
+      "route": "Joyagoo website → Register → Log in",
+      "routeZh": "Joyagoo 官网 → 注册 → 登录",
+      "done": "The account page shows you are signed in. If the email code is missing, check the email address and spam folder.",
+      "doneZh": "账号页显示已登录。收不到验证码时，先核对邮箱地址并检查垃圾邮件。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/register-desktop.webp",
+            "alt": "Joyagoo Sheet Guide header with the registration button",
+            "altZh": "本站页头及注册按钮",
+            "en": "Click the yellow Join Joyagoo Sheet Guide button at the far right to open the Joyagoo registration page. Enter your email on the Joyagoo page.",
+            "zh": "点击本站顶栏最右边的黄色 Join Joyagoo Sheet Guide，打开 Joyagoo 注册页，再填写邮箱。",
+            "credit": "Joyagoo Sheet Guide · current site",
+            "creditZh": "Joyagoo Sheet Guide · 当前站内界面",
+            "phone": false,
+            "width": 1310,
+            "height": 380
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/register-mobile.webp",
+            "alt": "Mobile menu containing the registration button",
+            "altZh": "手机菜单里的注册按钮",
+            "en": "Tap the menu at the top right, then tap Join Joyagoo Sheet Guide beside the currency control. The registration form opens on Joyagoo.",
+            "zh": "点右上角菜单，再点币种旁边的 Join Joyagoo Sheet Guide。注册表会在 Joyagoo 打开。",
+            "credit": "Joyagoo Sheet Guide · current site",
+            "creditZh": "Joyagoo Sheet Guide · 当前站内界面",
+            "phone": true,
+            "width": 390,
+            "height": 315
+          },
+          {
+            "src": "/assets/guide/live-mobile-register.webp",
+            "alt": "Current Joyagoo mobile-web registration form with referral code and email code fields",
+            "altZh": "当前 Joyagoo 手机网页注册表，含邀请码和邮箱验证码",
+            "en": "The mobile website shows the email, password, password confirmation and six-digit email verification code fields. Check that the referral field is 301109190.",
+            "zh": "手机网页可见邮箱、密码、确认密码和六位邮箱验证码字段，同时核对邀请码为 301109190。",
+            "credit": "Joyagoo mobile website · browser capture",
+            "creditZh": "Joyagoo 手机网页 · 实际浏览器截图",
+            "phone": true,
+            "controls": [
+              "邀请码",
+              "发送代码",
+              "注册"
+            ],
+            "detailSrc": "/assets/guide/detail-live-mobile-register.webp",
+            "width": 235,
+            "height": 549
+          },
+          {
+            "src": "/assets/guide/official-app-home.webp",
+            "detailSrc": "/assets/guide/detail-app-bottom-navigation.webp",
+            "alt": "Joyagoo app bottom navigation with Cart and Account",
+            "altZh": "Joyagoo App 底部导航，显示 Cart 和 Account",
+            "en": "Cart and Account are separate tabs in the official App Store preview.",
+            "zh": "官方 App Store 预览中，Cart 和 Account 是两个独立的底栏入口。",
+            "credit": "Joyagoo App Store listing · official app preview",
+            "creditZh": "Joyagoo App Store · 官方 App 预览",
+            "reference": "https://apps.apple.com/us/app/joyagoo/id6742399785",
+            "phone": true,
+            "width": 374,
+            "height": 66
+          }
+        ]
+      },
+      "link": {
+        "url": "https://joyagoo.com/register?ref=301109190",
+        "en": "Open Joyagoo registration",
+        "zh": "打开 Joyagoo 注册页"
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-signup.webp",
+          "alt": "Joyagoo registration tab and form",
+          "altZh": "Joyagoo 注册标签及实际表单",
+          "en": "Choose Register. Enter your email and password in the form. Complete the verification shown by Joyagoo before submitting.",
+          "zh": "在弹窗顶部选 Register，填写邮箱和密码，按 Joyagoo 页面提示完成验证，再提交注册。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 26,
+          "controls": [
+            "Register",
+            "Username or email address",
+            "Enter password"
+          ],
+          "detailSrc": "/assets/guide/detail-signup.webp",
+          "width": 607,
+          "height": 525
+        }
+      ],
+      "practice": {
+        "start": [
+          "Registration form",
+          "注册表单"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Use sample registration details",
+              "填入示例注册资料"
+            ],
+            "result": [
+              "Email and password entered. Referral code 301109190 is present.",
+              "已填入示例邮箱与密码，邀请码为 301109190。"
+            ]
+          },
+          {
+            "label": [
+              "Complete the sample registration",
+              "完成示例注册"
+            ],
+            "result": [
+              "Sample verification is complete. Return to Log in or use Account in the app.",
+              "示例验证完成。可返回 Log in，也可在 App 的 Account 登录。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "Phone browser → Joyagoo Register → App Account",
+        "手机浏览器 → Joyagoo 注册 → App 的 Account"
+      ],
+      "officialSource": "https://joyagoo.com/register?ref=301109190"
+    },
+    {
+      "title": "Find the same Weidian item",
+      "zh": "找到同一个微店商品",
+      "desktop": [
+        "Copy the full Weidian listing link. Paste it into the Joyagoo website search field. You can also open the example on this site and choose Buy on Joyagoo.",
+        "Open the matching page and compare its images and item ID. The guide example has item ID 7917334249.",
+        "If Joyagoo cannot import a supported seller link, open DIY Orders where available, add the original link and requested options, then review the entry. Follow any shipping or purchase restrictions displayed."
+      ],
+      "desktopZh": [
+        "复制完整微店链接，粘贴到 Joyagoo 官网搜索框。也可从本站示例页点 Buy on Joyagoo。",
+        "打开匹配页面，核对商品图片与 ID。本指南示例商品 ID 为 7917334249。",
+        "若平台无法导入可支持的卖家链接，可在有 DIY Orders 入口时填写卖家原链接和需要的规格，再核对表单。购买及发货限制以页面提示为准。"
+      ],
+      "mobile": [
+        "Tap Home and paste the complete Weidian link in the product name/link field.",
+        "Open the matching result and compare the pictures, seller and item ID 7917334249 for the guide example.",
+        "If the link cannot be imported, look for DIY Order on Home. If Joyagoo shows a purchase restriction or disables the button, use another eligible listing for the next steps."
+      ],
+      "mobileZh": [
+        "在 App 点 Home，把完整微店链接粘贴到商品名称／链接输入框。",
+        "打开匹配结果，核对图片、卖家和示例商品 ID 7917334249。",
+        "链接无法导入时，在 Home 查找 DIY Order。若 Joyagoo 提示购买受限或按钮不可用，换一个可购买的商品再继续。"
+      ],
+      "route": "Website search → paste the original seller link → product page",
+      "routeZh": "网页搜索 → 粘贴卖家原链接 → 商品页",
+      "done": "The result matches the original listing. The example ID is for finding the listing, and availability can change.",
+      "doneZh": "确认商品与卖家原链接一致。示例 ID 用于查找商品，实际可购状态以页面为准。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/spreadsheet-item-desktop.webp",
+            "alt": "Example item 7917334249 with the Buy on Joyagoo button",
+            "altZh": "示例商品 7917334249 和 Buy on Joyagoo 按钮",
+            "en": "Open item 7917334249 and click the yellow Buy on Joyagoo button below the item price. Check that the Joyagoo listing shows the same product.",
+            "zh": "打开 7917334249，点价格下方黄色 Buy on Joyagoo，在 Joyagoo 页面确认是同一件商品。",
+            "credit": "Joyagoo Sheet Guide · current site",
+            "creditZh": "Joyagoo Sheet Guide · 当前站内界面",
+            "phone": false,
+            "width": 1260,
+            "height": 565
+          },
+          {
+            "src": "/assets/guide/official-search.webp",
+            "alt": "Joyagoo product link field and Submit button",
+            "altZh": "Joyagoo 商品链接输入框及 Submit 按钮",
+            "en": "On the Joyagoo home page paste the full seller URL into the wide search field and click Submit at its right. The result should open the matching seller listing.",
+            "zh": "在 Joyagoo 首页的宽搜索框粘贴完整卖家链接，点右侧 Submit，打开后核对是不是同一个卖家商品。",
+            "credit": "Joyagoo Shopping Guidance · official 2025 reference",
+            "creditZh": "Joyagoo 官方购买指南 · 2025 年参考图",
+            "phone": false,
+            "controls": [
+              "Product link",
+              "Submit"
+            ],
+            "width": 1024,
+            "height": 386
+          },
+          {
+            "src": "/assets/guide/official-diy.webp",
+            "alt": "Joyagoo manual order form with product detail fields",
+            "altZh": "Joyagoo 手动下单的商品详情表单",
+            "en": "If the product link does not load, open DIY Orders when available. Fill in the seller URL and precise product details, then review the resulting order line.",
+            "zh": "链接识别失败时，如页面提供 DIY Orders，打开后填写卖家网址和准确商品信息，在下一页核对订单行。",
+            "credit": "Joyagoo Shopping Guidance · official 2025 reference",
+            "creditZh": "Joyagoo 官方购买指南 · 2025 年参考图",
+            "phone": false,
+            "width": 1024,
+            "height": 500
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/spreadsheet-item-mobile.webp",
+            "alt": "Mobile product detail with the Joyagoo purchase button",
+            "altZh": "手机商品详情的 Joyagoo 购买按钮",
+            "en": "On the example item page scroll past the gallery, then tap Buy on Joyagoo under the price. Match the next screen against the spreadsheet item.",
+            "zh": "在示例详情向下滑过图片浏览区，点价格下方的 Buy on Joyagoo。打开后和本站商品核对。",
+            "credit": "Joyagoo Sheet Guide · current site",
+            "creditZh": "Joyagoo Sheet Guide · 当前站内界面",
+            "phone": true,
+            "width": 390,
+            "height": 844
+          },
+          {
+            "src": "/assets/guide/official-app-home.webp",
+            "alt": "Joyagoo mobile app Home screen showing the search bar",
+            "altZh": "Joyagoo App 首页顶部的搜索框",
+            "en": "In the app use the search bar at the top of Home. Paste the full Weidian URL, including itemID=7917334249.",
+            "zh": "在 App 的 Home 顶部搜索框粘贴完整微店链接，确保包含 itemID=7917334249。",
+            "credit": "Joyagoo App Store listing · official app preview",
+            "creditZh": "Joyagoo App Store · 官方应用界面预览",
+            "phone": true,
+            "width": 600,
+            "height": 1300
+          },
+          {
+            "src": "/assets/guide/official-app-results.webp",
+            "alt": "Joyagoo mobile app product search results",
+            "altZh": "Joyagoo App 商品列表示例",
+            "en": "If the app returns a result list, compare its title and photos before tapping the listing. This example shows where the results list appears.",
+            "zh": "如果 App 返回列表，先比对标题和图片再点进商品。此图只展示结果列表的位置。",
+            "credit": "Joyagoo App Store listing · official app preview",
+            "creditZh": "Joyagoo App Store · 官方应用界面预览",
+            "phone": true,
+            "width": 600,
+            "height": 1300
+          }
+        ]
+      },
+      "link": {
+        "url": "/product/7917334249/",
+        "en": "Open the example product",
+        "zh": "打开站内示例商品"
+      },
+      "copy": "https://weidian.com/item.html?itemID=7917334249",
+      "captureNote": {
+        "en": "Item links are used here to demonstrate navigation. If Joyagoo shows a shipping restriction or disables checkout, choose an available listing before ordering.",
+        "zh": "本步用示例商品演示跳转。如果 Joyagoo 提示无法发货或购买按钮不可用，请在下单前改选可购买的商品。"
+      },
+      "mobileCaptureNote": {
+        "en": "Item links are used here to demonstrate navigation. If Joyagoo shows a shipping restriction or disables checkout, choose an available listing before ordering.",
+        "zh": "本步用示例商品演示跳转。如果 Joyagoo 提示无法发货或购买按钮不可用，请在下单前改选可购买的商品。"
+      },
+      "practice": {
+        "start": [
+          "Joyagoo home search",
+          "Joyagoo 首页搜索"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Paste the example Weidian link",
+              "粘贴示例微店链接"
+            ],
+            "result": [
+              "Search query contains the complete link and item ID 7917334249.",
+              "搜索框内已有完整链接，含商品 ID 7917334249。"
+            ]
+          },
+          {
+            "label": [
+              "Open the matching result",
+              "打开匹配的搜索结果"
+            ],
+            "result": [
+              "Match the photos and product ID. If the site blocks purchases, choose another listing.",
+              "核对图片与商品 ID。若 Joyagoo 限制购买，请改选可购买的商品。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App Home → product name/link field → product result",
+        "App 的 Home → 商品名称／链接输入框 → 商品结果"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/"
+    },
+    {
+      "title": "Select the colour, size and quantity",
+      "zh": "选择颜色、尺码和数量",
+      "desktop": [
+        "Choose the colour or style and the size if offered. Use the seller’s size chart.",
+        "Set Quantity and verify the selected variant, unit price and quantity. Add a seller note only if needed.",
+        "Use Add to Cart to review it later, or Buy Now to go directly to order review."
+      ],
+      "desktopZh": [
+        "选择颜色或款式，有尺码时按卖家尺码表选择。",
+        "设置数量，核对已选款式、单价和数量。只有确有需要时才填写卖家备注。",
+        "点 Add to Cart 后到购物车核对，或点 Buy Now 直接进入订单确认页。"
+      ],
+      "mobile": [
+        "Scroll to the variant controls on the product result. Choose the available colour or style and size, then set the quantity.",
+        "Tap Add to Cart, then tap Cart in the bottom bar to check the item. If you use Buy Now, check the same choices on the order review page.",
+        "If the item shows a shipping restriction or Buy Now is disabled, return to Search and choose an available item. The linked example can be used to identify that blocker."
+      ],
+      "mobileZh": [
+        "在商品结果页滑到规格区，选择可用颜色或款式、尺码并设置数量。",
+        "点 Add to Cart 后，在底栏点 Cart 检查商品。如果点 Buy Now，在订单确认页核对相同规格。",
+        "如果商品显示物流限制，或「立即购买」按钮为灰色，请返回搜索，换一个可购买的商品。示例链接可以用来识别这个拦截提示。"
+      ],
+      "route": "Product page → options and quantity → Add to Cart / Buy Now",
+      "routeZh": "商品页 → 规格与数量 → 加购物车／立即购买",
+      "done": "The item row shows the intended variant and quantity. If the selected variant changes the price, check the new subtotal.",
+      "doneZh": "商品行显示正确规格和数量。如果更换规格导致价格变化，核对新的小计。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/official-product-options.webp",
+            "detailSrc": "/assets/guide/detail-official-product-options.webp",
+            "alt": "Joyagoo product page showing shoe size, colour, quantity, Buy Now and Add to Cart",
+            "altZh": "Joyagoo 商品页的鞋码、颜色、数量、立即购买和加购物车",
+            "en": "Choose a size, colour and quantity. Check the selected values, then use Buy Now or Add to Cart.",
+            "zh": "选择鞋码、颜色和数量。核对页面显示的已选规格，再点立即购买或加购物车。",
+            "credit": "Joyagoo Help Center · desktop screenshot",
+            "creditZh": "Joyagoo 官方帮助中心 · 电脑网页实拍",
+            "reference": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/",
+            "controls": [
+              "Shoe Size",
+              "Color Classification",
+              "Quantity",
+              "Buy Now",
+              "Add to Cart"
+            ],
+            "phone": false,
+            "width": 634,
+            "height": 499
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/official-product-options.webp",
+            "detailSrc": "/assets/guide/detail-official-product-options.webp",
+            "alt": "Joyagoo product page showing shoe size, colour, quantity, Buy Now and Add to Cart",
+            "altZh": "Joyagoo 商品页的鞋码、颜色、数量、立即购买和加购物车",
+            "en": "Choose a size, colour and quantity. Check the selected values, then use Buy Now or Add to Cart.",
+            "zh": "选择鞋码、颜色和数量。核对页面显示的已选规格，再点立即购买或加购物车。",
+            "credit": "Joyagoo Help Center · desktop screenshot",
+            "creditZh": "Joyagoo 官方帮助中心 · 电脑网页实拍",
+            "reference": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/",
+            "controls": [
+              "Shoe Size",
+              "Color Classification",
+              "Quantity",
+              "Buy Now",
+              "Add to Cart"
+            ],
+            "phone": false,
+            "width": 634,
+            "height": 499,
+            "mobileReference": true
+          }
+        ]
+      },
+      "link": {
+        "url": "https://joyagoo.com/product/?shop_type=weidian&id=7917334249&ref=300189539",
+        "en": "Open the Joyagoo example listing",
+        "zh": "打开 Joyagoo 示例商品"
+      },
+      "walkthrough": [],
+      "mobileCaptureNote": {
+        "en": "If checkout is disabled, use the official controls shown below as a reference for another available listing.",
+        "zh": "遇到无法下单的商品时，换一个可购买的商品，再参照下方标注的官方规格选项。"
+      },
+      "practice": {
+        "start": [
+          "Product options · sample item",
+          "商品规格 · 示例商品"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Select black · size M · 1 item",
+              "选黑色 · M 码 · 1 件"
+            ],
+            "result": [
+              "The product selection now shows Black / M × 1.",
+              "商品规格显示黑色 / M 码 × 1。"
+            ]
+          },
+          {
+            "label": [
+              "Add to cart and check the line",
+              "加入购物车并核对商品行"
+            ],
+            "result": [
+              "The cart line shows Black / M × 1. Change the options on the product page if they are wrong.",
+              "购物车行显示黑色 / M 码 × 1。规格不对时返回商品页修改。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App product result → options and quantity → Add to Cart / Buy Now",
+        "App 商品结果 → 规格与数量 → 加购物车／立即购买"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/"
+    },
+    {
+      "title": "Review and pay for the item order",
+      "zh": "核对并支付商品订单",
+      "desktop": [
+        "In Cart, select only the items you intend to order and proceed to review. Buy Now opens order review directly.",
+        "Confirm options, quantity, item cost, seller-to-warehouse freight and the total. Choose an available method on the payment screen, then follow the payment prompts.",
+        "Open the matching order using My Orders or the account order list. Check the payment result before making another attempt."
+      ],
+      "desktopZh": [
+        "在购物车只勾选要购买的商品，再进入订单确认。Buy Now 会直接进入该页。",
+        "核对规格、数量、商品费用、卖家寄至仓库的国内运费与总额。在支付页选可用方式，按提示完成。",
+        "从 My Orders 或账户订单列表打开该笔订单。再次尝试付款前先核对结果。"
+      ],
+      "mobile": [
+        "Tap Cart in the bottom bar and select the intended items, or continue from the Buy Now review page.",
+        "Review the variant, quantity, item total and domestic freight. Select a payment method and follow the on-screen instructions.",
+        "Return to Account, open the purchase order list and check the matching item order and payment result."
+      ],
+      "mobileZh": [
+        "点底栏 Cart，勾选要买的商品；如果刚点了 Buy Now，就从已打开的订单确认页继续。",
+        "核对规格、数量、商品总价和国内运费，选择付款方式并按页面提示操作。",
+        "回到 Account，打开采购订单列表，按商品与订单号核对付款结果。"
+      ],
+      "route": "Cart or Buy Now → item review → pay → Orders",
+      "routeZh": "购物车或立即购买 → 商品确认 → 支付 → 采购订单",
+      "done": "The item payment is confirmed for the matching order. International shipping is paid later in the parcel flow.",
+      "doneZh": "确认对应采购订单已支付商品费用。国际运费后续在包裹流程支付。",
+      "images": {
+        "desktop": [],
+        "mobile": [
+          {
+            "src": "/assets/guide/official-app-home.webp",
+            "detailSrc": "/assets/guide/detail-app-bottom-navigation.webp",
+            "alt": "Joyagoo app bottom navigation with Cart and Account",
+            "altZh": "Joyagoo App 底部导航，显示 Cart 和 Account",
+            "en": "Cart and Account are separate tabs in the official App Store preview.",
+            "zh": "官方 App Store 预览中，Cart 和 Account 是两个独立的底栏入口。",
+            "credit": "Joyagoo App Store listing · official app preview",
+            "creditZh": "Joyagoo App Store · 官方 App 预览",
+            "reference": "https://apps.apple.com/us/app/joyagoo/id6742399785",
+            "phone": true,
+            "width": 374,
+            "height": 66
+          },
+          {
+            "src": "/assets/guide/walkthrough-review.webp",
+            "alt": "Product order review with the selected item and subtotal",
+            "altZh": "Joyagoo 商品订单确认页与实物、数量和小计",
+            "en": "Check the item row, quantity and domestic shipping in order review. Continue with Buy Now once the selected item matches your intended purchase.",
+            "zh": "在订单确认页逐项核对商品行、数量和境内运费，确认无误后使用 Buy Now 进入付款。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 56,
+            "controls": [
+              "Confirm Product Information",
+              "Domestic Shipping",
+              "Buy Now"
+            ],
+            "detailSrc": "/assets/guide/detail-review.webp",
+            "width": 1176,
+            "height": 498,
+            "mobileReference": true
+          },
+          {
+            "src": "/assets/guide/walkthrough-item-pay.webp",
+            "alt": "Product checkout payment-method screen",
+            "altZh": "商品结账时的支付方式界面",
+            "en": "Select an available payment method. Check Actual Payable and the breakdown at the bottom before using Pay for Order.",
+            "zh": "选可用的支付方式，先看底部 Actual Payable 和费用明细，再点 Pay for Order。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 58,
+            "controls": [
+              "Actual Payable",
+              "Pay for Order"
+            ],
+            "detailSrc": "/assets/guide/detail-item-pay.webp",
+            "width": 1190,
+            "height": 399,
+            "mobileReference": true
+          }
+        ]
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-review.webp",
+          "alt": "Product order review with the selected item and subtotal",
+          "altZh": "Joyagoo 商品订单确认页与实物、数量和小计",
+          "en": "Check the item row, quantity and domestic shipping in order review. Continue with Buy Now once the selected item matches your intended purchase.",
+          "zh": "在订单确认页逐项核对商品行、数量和境内运费，确认无误后使用 Buy Now 进入付款。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 56,
+          "controls": [
+            "Confirm Product Information",
+            "Domestic Shipping",
+            "Buy Now"
+          ],
+          "detailSrc": "/assets/guide/detail-review.webp",
+          "width": 1176,
+          "height": 498
+        },
+        {
+          "src": "/assets/guide/walkthrough-item-pay.webp",
+          "alt": "Product checkout payment-method screen",
+          "altZh": "商品结账时的支付方式界面",
+          "en": "Select an available payment method. Check Actual Payable and the breakdown at the bottom before using Pay for Order.",
+          "zh": "选可用的支付方式，先看底部 Actual Payable 和费用明细，再点 Pay for Order。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 58,
+          "controls": [
+            "Actual Payable",
+            "Pay for Order"
+          ],
+          "detailSrc": "/assets/guide/detail-item-pay.webp",
+          "width": 1190,
+          "height": 399
+        },
+        {
+          "src": "/assets/guide/walkthrough-item-paid.webp",
+          "alt": "Payment Completed with a My Orders button",
+          "altZh": "商品付款完成页及 My Orders 按钮",
+          "en": "After Payment Completed appears, open My Orders to retrieve the matching purchase. This is the goods payment.",
+          "zh": "出现 Payment Completed 后点 My Orders，找到对应购买记录。这次支付的是商品采购订单。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 62,
+          "controls": [
+            "Payment Completed",
+            "My Orders"
+          ],
+          "detailSrc": "/assets/guide/detail-item-paid.webp",
+          "width": 365,
+          "height": 309
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "The checkout frames show Joyagoo’s official website. In the app, review the items and total before paying.",
+        "zh": "结账图来自 Joyagoo 官方网页。在 App 内付款前先核对商品和合计。"
+      },
+      "practice": {
+        "start": [
+          "Cart · one item selected",
+          "购物车 · 已选 1 件"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open checkout and view the breakdown",
+              "进入结算并查看费用明细"
+            ],
+            "result": [
+              "Checkout shows the item and the seller-to-warehouse shipping charge.",
+              "结算页显示商品费用及卖家发往仓库的运费。"
+            ]
+          },
+          {
+            "label": [
+              "Confirm the sample item payment",
+              "确认示例商品付款"
+            ],
+            "result": [
+              "Check the matching purchase order in the account area. This stage covers the goods and domestic freight.",
+              "在账户区核对对应采购订单。这笔付款对应商品和卖家寄到仓库的国内运费。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App bottom bar Cart or Buy Now → item review → payment → Account",
+        "App 底栏 Cart 或立即购买 → 商品确认 → 支付 → Account"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/"
+    },
+    {
+      "title": "Check purchasing and seller dispatch",
+      "zh": "查看采购和卖家发货状态",
+      "desktop": [
+        "Open the purchase order list and find the order number. Check the item, chosen variant and any buyer messages.",
+        "Read the status. Payment Pending means payment is due. Order Processing means the agent is handling the order. Purchased means the agent bought it. Seller Sent means the seller dispatched it to the warehouse.",
+        "If the status is Confirmation Pending or an agent asks about a substitution, open the message or use the contact button on that order."
+      ],
+      "desktopZh": [
+        "打开采购订单列表，按订单号找到记录，核对商品、所选规格和代购员留言。",
+        "查看状态。Payment Pending 是待支付，Order Processing 是办理中，Purchased 是已采购，Seller Sent 是卖家已发往仓库。",
+        "如果显示 Confirmation Pending，或代购员询问是否接受替代规格，在该笔订单打开留言或点联系按钮。"
+      ],
+      "mobile": [
+        "Tap Account, open your purchase orders and find the correct order number. Open it to read its status and messages.",
+        "Check the progression from Order Processing to Purchased and then Seller Sent. Reply in the same order if Joyagoo asks you to confirm a change."
+      ],
+      "mobileZh": [
+        "点 Account，进入采购订单，打开对应订单号，查看状态和留言。",
+        "依次留意 Order Processing、Purchased 和 Seller Sent。Joyagoo 要求确认变更时，在同一笔采购订单内回复。"
+      ],
+      "route": "User Center → Orders → open the matching order",
+      "routeZh": "用户中心 → Orders → 打开对应采购订单",
+      "done": "Seller Sent confirms dispatch toward the warehouse. After arrival, wait for QC Completed before checking the QC photos.",
+      "doneZh": "Seller Sent 表示卖家已发往仓库。到仓后等到 QC Completed，再检查仓库验货图。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/order-status-desktop.webp",
+            "phone": false,
+            "alt": "Joyagoo order detail with Payment Pending in the status area",
+            "altZh": "Joyagoo 真实订单详情，状态位置显示 Payment Pending",
+            "en": "This actual order detail shows the status location. Payment Pending means payment is due. Reopen the same order to check later purchase and dispatch updates.",
+            "zh": "真实订单详情显示状态的位置。Payment Pending 表示待支付。后续返回同一笔订单，查看采购和卖家发货进度。",
+            "credit": "InstantHowTo · Joyagoo desktop order detail · 00:21",
+            "creditZh": "InstantHowTo · Joyagoo 电脑端订单详情 · 00:21",
+            "source": "https://www.youtube.com/watch?v=ZR-O8Y4eS6o&t=21s",
+            "controls": [
+              "Orders",
+              "Payment Pending",
+              "Order Detail"
+            ],
+            "width": 1242,
+            "height": 699
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/walkthrough-item-paid.webp",
+            "alt": "My Orders entry after the product payment",
+            "altZh": "商品支付成功后的 My Orders 入口",
+            "en": "Click My Orders after item payment. Match the product and look for Order Processing, Purchased or Seller Sent in the actual order record.",
+            "zh": "商品付款后点 My Orders。进入对应订单核对商品，按实际记录查看 Order Processing、Purchased 或 Seller Sent。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 62,
+            "controls": [
+              "Payment Completed",
+              "My Orders"
+            ],
+            "detailSrc": "/assets/guide/detail-item-paid.webp",
+            "width": 365,
+            "height": 309,
+            "mobileReference": true
+          },
+          {
+            "src": "/assets/guide/mobile-help-order-status.webp",
+            "alt": "Official Joyagoo status guide showing Processing, Purchased and Seller Sent",
+            "altZh": "Joyagoo 官方状态说明中的处理中、已购买和卖家已发货",
+            "en": "Open the matching order and compare its status. Purchased means the item is awaiting seller dispatch. Seller Sent means it is on the way to the warehouse.",
+            "zh": "打开对应订单并核对状态。已购买表示仍在等卖家发货，卖家已发货表示商品正在发往仓库。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/status-of-the-shopping-agent-orders/",
+            "phone": true,
+            "width": 376,
+            "height": 144,
+            "controls": [
+              "Processing",
+              "Purchased",
+              "Seller Sent"
+            ]
+          }
+        ]
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-item-paid.webp",
+          "alt": "My Orders entry after the product payment",
+          "altZh": "商品支付成功后的 My Orders 入口",
+          "en": "Click My Orders after item payment. Match the product and look for Order Processing, Purchased or Seller Sent in the actual order record.",
+          "zh": "商品付款后点 My Orders。进入对应订单核对商品，按实际记录查看 Order Processing、Purchased 或 Seller Sent。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 62,
+          "controls": [
+            "Payment Completed",
+            "My Orders"
+          ],
+          "detailSrc": "/assets/guide/detail-item-paid.webp",
+          "width": 365,
+          "height": 309
+        }
+      ],
+      "captureNote": {
+        "en": "The illustrated order is pending payment. Check your own order for the subsequent seller dispatch status.",
+        "zh": "图中订单为待付款状态，后续卖家发货状态以你自己的订单记录为准。"
+      },
+      "mobileCaptureNote": {
+        "en": "Match the order number before using the status descriptions to decide what to do next.",
+        "zh": "先核对订单号，再根据对应状态决定下一步。"
+      },
+      "practice": {
+        "start": [
+          "Account · purchase orders",
+          "账号 · 采购订单"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open the sample order",
+              "打开示例订单"
+            ],
+            "result": [
+              "Purchased shows that the agent bought the item. Check this order again for dispatch.",
+              "Purchased 表示代购员已采购，可在这笔订单里继续查看发货进度。"
+            ]
+          },
+          {
+            "label": [
+              "Check Seller Sent",
+              "查看 Seller Sent 状态"
+            ],
+            "result": [
+              "Seller Sent means the item is on its way to the warehouse. Wait for the warehouse and QC update.",
+              "Seller Sent 表示卖家已发往仓库，等待入库和验货更新。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App Account → purchase orders → matching order",
+        "App 的 Account → 采购订单 → 对应订单"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/status-of-the-shopping-agent-orders/"
+    },
+    {
+      "title": "Open and check the warehouse QC photos",
+      "zh": "打开并检查仓库验货图",
+      "desktop": [
+        "Open the matching order once it reaches QC Completed and open its QC photos. The warehouse table in the desktop walkthrough also shows a QC Images column for the stored item.",
+        "Open the original photos and compare colour, stitching, condition and the actual size tag with the order. For the shoe example, also inspect both soles and compare the box label.",
+        "For a missing angle, request an extra photo where offered. If the item is wrong or damaged, check Return/Exchange and the deadline on that purchase order before shipping."
+      ],
+      "desktopZh": [
+        "订单到 QC Completed 后，打开对应订单的验货照片。电脑录屏中的仓库列表，也能在已入库商品行看到 QC Images 栏。",
+        "打开原图，对照订单核对颜色、走线、品相和实物尺码标。鞋款示例还要核对左右鞋底与鞋盒标签。",
+        "缺少角度时，在有入口的情况下申请补拍。尺寸错误或有破损时，在发货前查看该采购订单的 Return/Exchange 入口与期限。"
+      ],
+      "mobile": [
+        "In Account, open the matching purchase order after QC Completed and open its inspection photos.",
+        "Zoom in and compare colour, stitching, soles or size tag with the selected order variant. Inspect both the overall view and the detail views.",
+        "Use the photo request or Return/Exchange entry on that purchase order if available when an angle is missing or the item is wrong."
+      ],
+      "mobileZh": [
+        "在 Account 打开对应采购订单。看到 QC Completed 后，打开验货照片。",
+        "放大验货图，对照已购规格检查颜色、走线、鞋底或尺码标，同时检查全貌和细节。",
+        "缺少角度或实物不符时，查看该采购订单上的补拍或 Return/Exchange 入口。"
+      ],
+      "route": "Orders → QC Completed → QC photos / QC Images",
+      "routeZh": "采购订单 → 验货完成 → 验货照片／QC Images",
+      "done": "Review your own order’s QC before adding the item to a parcel. The guide photos demonstrate what to inspect.",
+      "doneZh": "把自己订单里的 QC 照片与已选规格对上，再放入包裹。指南中的仓库原图用来演示检查方法。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/warehouse-qc-side.jpg",
+            "alt": "Warehouse QC of both shoe side profiles on a measurement mat",
+            "altZh": "仓库验货实拍，两只鞋并排放在测量垫上",
+            "en": "Compare the side profiles, colour, and visible stitching on both shoes.",
+            "zh": "对比两只鞋的侧面、颜色和可见走线。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          },
+          {
+            "src": "/assets/guide/warehouse-qc-soles.jpg",
+            "alt": "Warehouse QC of both outsoles on a measurement mat",
+            "altZh": "仓库验货实拍，两只鞋的鞋底放在测量垫上",
+            "en": "Compare the two outsoles for wear, dirt or visible damage.",
+            "zh": "对比左右鞋底，检查是否有磨损、污渍或明显破损。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          },
+          {
+            "src": "/assets/guide/warehouse-qc-size-label.jpg",
+            "alt": "Warehouse QC photo of the shoe box size label",
+            "altZh": "仓库验货实拍，鞋盒上的尺码标签",
+            "en": "The box label reads US 12 / EU 46½. Compare it with your order and ask for a photo of the tag inside the shoe if needed.",
+            "zh": "鞋盒标签显示 US 12 / EU 46½。与订单尺码对比，需要时让仓库补拍鞋内尺码标。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/warehouse-qc-side.jpg",
+            "alt": "Warehouse QC of both shoe side profiles on a measurement mat",
+            "altZh": "仓库验货实拍，两只鞋并排放在测量垫上",
+            "en": "Compare the side profiles, colour, and visible stitching on both shoes.",
+            "zh": "对比两只鞋的侧面、颜色和可见走线。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          },
+          {
+            "src": "/assets/guide/warehouse-qc-soles.jpg",
+            "alt": "Warehouse QC of both outsoles on a measurement mat",
+            "altZh": "仓库验货实拍，两只鞋的鞋底放在测量垫上",
+            "en": "Compare the two outsoles for wear, dirt or visible damage.",
+            "zh": "对比左右鞋底，检查是否有磨损、污渍或明显破损。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          },
+          {
+            "src": "/assets/guide/warehouse-qc-size-label.jpg",
+            "alt": "Warehouse QC photo of the shoe box size label",
+            "altZh": "仓库验货实拍，鞋盒上的尺码标签",
+            "en": "The box label reads US 12 / EU 46½. Compare it with your order and ask for a photo of the tag inside the shoe if needed.",
+            "zh": "鞋盒标签显示 US 12 / EU 46½。与订单尺码对比，需要时让仓库补拍鞋内尺码标。",
+            "credit": "Mickey warehouse QC · public photo gallery",
+            "creditZh": "Mickey 仓库验货实拍 · 公开图集",
+            "reference": "https://joyagoo.vip/qc-gallery/",
+            "kind": "qc",
+            "phone": false,
+            "width": 1707,
+            "height": 1280
+          },
+          {
+            "src": "/assets/guide/walkthrough-warehouse-qc.webp",
+            "alt": "Warehouse row with a QC Images column and item thumbnail",
+            "altZh": "已到仓商品一行中真实的 QC Images 列和缩略图",
+            "en": "In the stored item row, locate QC Images and open the thumbnail to review the warehouse’s views. Check the item and variation before shipping.",
+            "zh": "在已入库商品的 QC Images 列找到缩略图，打开并检查仓库实拍。先核对款式和品相，再安排发货。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 81,
+            "controls": [
+              "Warehouse",
+              "QC Images",
+              "Stored in Warehouse"
+            ],
+            "detailSrc": "/assets/guide/detail-warehouse-qc.webp",
+            "width": 365,
+            "height": 226,
+            "mobileReference": true
+          }
+        ]
+      },
+      "link": {
+        "url": "https://joyagoo.vip/qc-gallery/",
+        "en": "Open the public warehouse photo gallery",
+        "zh": "查看公开仓库验货图集"
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-warehouse-qc.webp",
+          "alt": "Warehouse row with a QC Images column and item thumbnail",
+          "altZh": "已到仓商品一行中真实的 QC Images 列和缩略图",
+          "en": "In the stored item row, locate QC Images and open the thumbnail to review the warehouse’s views. Check the item and variation before shipping.",
+          "zh": "在已入库商品的 QC Images 列找到缩略图，打开并检查仓库实拍。先核对款式和品相，再安排发货。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 81,
+          "controls": [
+            "Warehouse",
+            "QC Images",
+            "Stored in Warehouse"
+          ],
+          "detailSrc": "/assets/guide/detail-warehouse-qc.webp",
+          "width": 365,
+          "height": 226
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "The inspection photos show a real warehouse QC example. Compare your own order’s photos with your selected options.",
+        "zh": "验货照片来自真实仓库样例。请打开自己订单的照片，逐一核对已选规格。"
+      },
+      "practice": {
+        "start": [
+          "Warehouse QC · shoe photo example",
+          "仓库验货 · 鞋款实拍示例"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open the QC gallery",
+              "打开验货相册"
+            ],
+            "result": [
+              "Start with the actual side-view photo. Compare both sides and the visible stitching, and look for obvious damage.",
+              "先看真实侧面验货图，比较左右鞋、可见走线，并检查明显破损。"
+            ],
+            "photo": {
+              "src": "/assets/guide/warehouse-qc-side.jpg",
+              "alt": "Warehouse QC of both shoe side profiles on a measurement mat",
+              "altZh": "仓库验货实拍，两只鞋并排放在测量垫上"
+            }
+          },
+          {
+            "label": [
+              "Open the shoe box size label",
+              "打开鞋盒尺码标签"
+            ],
+            "result": [
+              "This box reads US 12 / EU 46½. For your order, compare the requested size and confirm the tag on the shoe itself.",
+              "示例鞋盒显示 US 12 / EU 46½。验自己的订单时，核对所购尺码并检查鞋内标签。"
+            ],
+            "photo": {
+              "src": "/assets/guide/warehouse-qc-size-label.jpg",
+              "alt": "Warehouse QC photo of the shoe box size label",
+              "altZh": "仓库验货实拍，鞋盒上的尺码标签"
+            }
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App Account → purchase order → its QC photos",
+        "App 的 Account → 对应采购订单 → 仓库验货照片"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/"
+    },
+    {
+      "title": "Select eligible items in Warehouse",
+      "zh": "在仓库勾选可发货商品",
+      "desktop": [
+        "Open Warehouse and find the items marked Stored in Warehouse. Identify each by item name, variant and order number.",
+        "Select only the QC-approved items for this shipment. Use Submit below the selected rows to open the parcel flow.",
+        "Check the list and item count on the next page before choosing an address or shipping line."
+      ],
+      "desktopZh": [
+        "打开 Warehouse，找到 Stored in Warehouse 的商品，按商品名、规格和订单号核对。",
+        "只勾选本次要发且已验货的商品。用所选商品下方的 Submit 进入包裹流程。",
+        "在下一页核对包裹清单及件数，再选择地址和物流线路。"
+      ],
+      "mobile": [
+        "Find Warehouse under the account area and select eligible stored items for this shipment.",
+        "Check the selection count, then use the parcel submission control shown for those items.",
+        "Compare the parcel draft with the selected items. Return to Warehouse to correct any mismatch before paying."
+      ],
+      "mobileZh": [
+        "在账户区找到 Warehouse，只勾选此次要发的可出库商品。",
+        "核对已选件数，再点页面显示的所选商品提交包裹入口。",
+        "对照包裹草稿与所选商品。如果件数或规格不对，付款前返回 Warehouse 修改。"
+      ],
+      "route": "User Center → Warehouse → select stored items → Submit",
+      "routeZh": "用户中心 → Warehouse → 勾选已入库商品 → Submit",
+      "done": "The parcel draft contains the intended items and quantities. An item that is only marked Stock Arrived may still be awaiting inspection or storage.",
+      "doneZh": "包裹草稿内的商品及件数正确。仅显示 Stock Arrived 的商品可能仍在验货或入库。",
+      "images": {
+        "desktop": [],
+        "mobile": [
+          {
+            "src": "/assets/guide/mobile-help-warehouse.webp",
+            "alt": "Official Joyagoo help for selecting stored items and submitting a parcel",
+            "altZh": "Joyagoo 官方帮助中的入库商品勾选与提交包裹说明",
+            "en": "Start with Stored items. Select the items you want in this parcel, then compare the selected count before continuing.",
+            "zh": "从「已入库」商品开始。勾选本次想寄出的商品，继续前核对已选件数。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/what-do-i-do-after-items-status-is-stored/",
+            "phone": true,
+            "width": 394,
+            "height": 178,
+            "controls": [
+              "Warehouse",
+              "Stored",
+              "Submit"
+            ]
+          },
+          {
+            "src": "/assets/guide/walkthrough-warehouse-select.webp",
+            "alt": "Checked warehouse item beside the Rehearsal Packing and Submit buttons",
+            "altZh": "已勾选入仓商品与 Rehearsal Packing 和 Submit 按钮",
+            "en": "Use the checkbox at the left of the stored order row. Verify Selected at the bottom, then choose Submit or Rehearsal Packing.",
+            "zh": "勾选入仓商品行最左侧的复选框，核对底部 Selected 件数，再选 Submit 或 Rehearsal Packing。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 87,
+            "controls": [
+              "Selected",
+              "Rehearsal Packing",
+              "Submit"
+            ],
+            "detailSrc": "/assets/guide/detail-warehouse-select.webp",
+            "width": 1031,
+            "height": 460,
+            "mobileReference": true
+          }
+        ]
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-warehouse-select.webp",
+          "alt": "Checked warehouse item beside the Rehearsal Packing and Submit buttons",
+          "altZh": "已勾选入仓商品与 Rehearsal Packing 和 Submit 按钮",
+          "en": "Use the checkbox at the left of the stored order row. Verify Selected at the bottom, then choose Submit or Rehearsal Packing.",
+          "zh": "勾选入仓商品行最左侧的复选框，核对底部 Selected 件数，再选 Submit 或 Rehearsal Packing。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 87,
+          "controls": [
+            "Selected",
+            "Rehearsal Packing",
+            "Submit"
+          ],
+          "detailSrc": "/assets/guide/detail-warehouse-select.webp",
+          "width": 1031,
+          "height": 460
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "Use the official status note and warehouse image to verify when items can be selected.",
+        "zh": "先根据官方状态说明确认商品已入库，再参照仓库画面勾选。"
+      },
+      "practice": {
+        "start": [
+          "Warehouse · stored items",
+          "仓库 · 已入库商品"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Select the QC-approved item",
+              "勾选验货通过的商品"
+            ],
+            "result": [
+              "Selected items: 1. The selection matches the order you just checked.",
+              "已选 1 件，与刚刚核对的订单一致。"
+            ]
+          },
+          {
+            "label": [
+              "Open the parcel draft",
+              "打开包裹草稿"
+            ],
+            "result": [
+              "The draft contains the selected item. Continue to the address and route screens before shipping payment.",
+              "草稿包含已选商品。付款前继续核对地址和线路。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App Account → Warehouse → stored items → parcel draft",
+        "App 的 Account → Warehouse → 勾选已入库商品 → 包裹草稿"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/what-do-i-do-after-items-status-is-stored/"
+    },
+    {
+      "title": "Enter and review the delivery address",
+      "zh": "填写并核对收件地址",
+      "desktop": [
+        "Open the address area in the parcel draft. Select an existing address or open the address form to add one.",
+        "Choose the destination first. Fill in the requested name, phone, country, region, city, street, building or apartment number, postal code and email where requested.",
+        "Use Confirm on the form. Return to the parcel draft and reopen the selected address card to verify the saved details."
+      ],
+      "desktopZh": [
+        "在包裹草稿打开地址区，选择已保存的地址，或打开表单新增地址。",
+        "先选目的地。按表单要求填写姓名、电话、国家、州省、城市、街道、门牌或公寓号、邮编和邮箱。",
+        "点表单里的 Confirm。回到包裹草稿并重新打开已选地址卡，核对保存结果。"
+      ],
+      "mobile": [
+        "Tap the address row on the parcel draft. Select a saved address or open the form to add one.",
+        "Set the destination, then complete the recipient, phone, region, city, street and postal code fields shown. Include an apartment or unit number where needed.",
+        "Save and reopen the chosen address card to confirm it was applied to this parcel."
+      ],
+      "mobileZh": [
+        "点包裹草稿的地址栏，选择已有地址或打开新增表单。",
+        "先设置目的地，再填写表单显示的收件人、电话、地区、城市、街道及邮编。需要公寓号或单元号时一并填写。",
+        "保存并重新打开已选地址卡，确认地址已用于该包裹。"
+      ],
+      "route": "Parcel draft → delivery address → Confirm",
+      "routeZh": "包裹草稿 → 收件地址 → Confirm",
+      "done": "The correct address is selected for this parcel. Match the postal code, apartment number and phone number to the actual delivery address.",
+      "doneZh": "该包裹已选中正确地址。邮编、公寓号和电话与实际收件信息一致。",
+      "images": {
+        "desktop": [],
+        "mobile": [
+          {
+            "src": "/assets/guide/walkthrough-address-form.webp",
+            "alt": "Address dialog with recipient, country, street, number, ZIP and email fields",
+            "altZh": "真实地址表单含收件人、国家、街道、门牌、邮编及邮箱字段",
+            "en": "Enter the recipient and phone, choose Country, State and Town, and fill in Street Address, House number, Postcode/ZIP and Email address as shown. Click confirm.",
+            "zh": "按表单填写姓名和电话，选 Country、State 和 Town，再填写 Street Address、House number、Postcode/ZIP 和 Email address，最后点击 confirm。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 90,
+            "controls": [
+              "First name",
+              "Last name",
+              "Phone No",
+              "Country",
+              "State",
+              "Town",
+              "Street Address",
+              "House number",
+              "Postcode / ZIP",
+              "Email address",
+              "confirm"
+            ],
+            "detailSrc": "/assets/guide/detail-address-form.webp",
+            "width": 1047,
+            "height": 478,
+            "mobileReference": true
+          },
+          {
+            "src": "/assets/guide/walkthrough-address-selected.webp",
+            "alt": "Saved address card above the product list with example values covered",
+            "altZh": "已保存的地址卡位于商品列表上方，原示例信息已遮住",
+            "en": "After confirming, check the address card above Product List. Reopen the address panel if its selected destination or postal code is wrong.",
+            "zh": "保存后在 Product List 上方检查地址卡。选中的目的地或邮编不对，重新打开地址区修改。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 96,
+            "controls": [
+              "Address",
+              "Product List"
+            ],
+            "detailSrc": "/assets/guide/detail-address-selected.webp",
+            "width": 850,
+            "height": 208,
+            "mobileReference": true
+          }
+        ]
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-address-form.webp",
+          "alt": "Address dialog with recipient, country, street, number, ZIP and email fields",
+          "altZh": "真实地址表单含收件人、国家、街道、门牌、邮编及邮箱字段",
+          "en": "Enter the recipient and phone, choose Country, State and Town, and fill in Street Address, House number, Postcode/ZIP and Email address as shown. Click confirm.",
+          "zh": "按表单填写姓名和电话，选 Country、State 和 Town，再填写 Street Address、House number、Postcode/ZIP 和 Email address，最后点击 confirm。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 90,
+          "controls": [
+            "First name",
+            "Last name",
+            "Phone No",
+            "Country",
+            "State",
+            "Town",
+            "Street Address",
+            "House number",
+            "Postcode / ZIP",
+            "Email address",
+            "confirm"
+          ],
+          "detailSrc": "/assets/guide/detail-address-form.webp",
+          "width": 1047,
+          "height": 478
+        },
+        {
+          "src": "/assets/guide/walkthrough-address-selected.webp",
+          "alt": "Saved address card above the product list with example values covered",
+          "altZh": "已保存的地址卡位于商品列表上方，原示例信息已遮住",
+          "en": "After confirming, check the address card above Product List. Reopen the address panel if its selected destination or postal code is wrong.",
+          "zh": "保存后在 Product List 上方检查地址卡。选中的目的地或邮编不对，重新打开地址区修改。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 96,
+          "controls": [
+            "Address",
+            "Product List"
+          ],
+          "detailSrc": "/assets/guide/detail-address-selected.webp",
+          "width": 850,
+          "height": 208
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "Use the official address form as a field-by-field reference. Review the saved address in your own parcel draft.",
+        "zh": "地址表单图供逐项填写时对照。保存后，在本人包裹草稿里核对完整地址。"
+      },
+      "practice": {
+        "start": [
+          "Parcel draft · delivery address",
+          "包裹草稿 · 收件地址"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open the address form and select a destination",
+              "打开地址表单并选择目的地"
+            ],
+            "result": [
+              "The form shows the recipient, street, city and postal code fields for the selected destination.",
+              "表单显示所选目的地适用的收件人、街道、城市和邮编字段。"
+            ]
+          },
+          {
+            "label": [
+              "Save the sample address",
+              "保存示例地址"
+            ],
+            "result": [
+              "The selected address card is visible on the parcel draft. Reopen it to verify all fields.",
+              "包裹草稿中已显示所选地址卡，再打开核对所有字段。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App parcel draft → address row → save and review",
+        "App 包裹草稿 → 地址栏 → 保存并核对"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/shopping-assistant-guidance/"
+    },
+    {
+      "title": "Compare routes, rehearsal and packaging",
+      "zh": "比较线路、预打包和包装选项",
+      "desktop": [
+        "In the parcel draft, open Choose Express. Compare available lines by destination, accepted item types, estimated cost and delivery time. Open the line details to check weight and size rules.",
+        "Choose packaging services offered for the parcel. With direct submission, confirm the selected route and estimated freight. The final fee can change based on the packed parcel.",
+        "For an actual packed weight first, choose Rehearsal Packing from Warehouse for the selected items. Confirm the displayed service fee and options, then check the rehearsal result before paying international freight."
+      ],
+      "desktopZh": [
+        "在包裹草稿点 Choose Express。按目的地、可寄品类、预估费用和时效比较线路，并打开明细查看重量及尺寸规则。",
+        "选择该包裹提供的包装服务。直接提交时核对线路和预估运费；实际打包后费用可能调整。",
+        "想先知道实际打包重量时，从 Warehouse 对已选商品进入 Rehearsal Packing。确认页面显示的服务费及包装选项，取得预打包结果后再付国际运费。"
+      ],
+      "mobile": [
+        "On the parcel draft, open the available shipping options. Check each route’s accepted products, weight or size rules, estimated price and timing. Choose the needed packaging.",
+        "For direct submission, review the estimate. To get packed measurements first, check the rehearsal option for the selected items in Warehouse and review its displayed service fee.",
+        "For a preliminary estimate in a phone browser, open Estimation, select the destination, enter packed weight in grams and tap Calculate once the fields are complete. Use the parcel or rehearsal result for your payment."
+      ],
+      "mobileZh": [
+        "在包裹草稿打开可用线路，核对收寄品类、重量及尺寸规则、估价与时效，再选需要的包装。",
+        "直接提交时先看运费预估。需要实测尺寸重量时，在 Warehouse 查看所选商品的预打包入口和页面显示的服务费。",
+        "想用手机网页估价时，打开 Estimation，选目的地、填写预计打包重量（克），填好后点 Calculate。实际付款按包裹或预打包结果核对。"
+      ],
+      "route": "Parcel draft → Choose Express → packaging or Rehearsal Packing",
+      "routeZh": "包裹草稿 → Choose Express → 包装或预打包",
+      "done": "You know whether the current amount is an estimate, a rehearsal service fee, or the international shipping total after packing.",
+      "doneZh": "能分清当前金额是运费预估、预打包服务费，还是打包后的国际运费。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/estimation-desktop.webp",
+            "alt": "Historical Joyagoo shipping estimate form",
+            "altZh": "旧版 Joyagoo 运费估算表单",
+            "en": "In the estimator, choose the destination and enter your expected parcel weight and dimensions when requested. Use the quote to compare routes. The parcel’s listed amount is confirmed in your account.",
+            "zh": "在估算工具里选目的地，按页面要求填写预估重量和尺寸，用结果比较线路。在账号的包裹页复核实际账单。",
+            "credit": "Joyagoo website · earlier desktop capture",
+            "creditZh": "Joyagoo 网页 · 旧版电脑截图",
+            "phone": false,
+            "width": 1444,
+            "height": 400
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/mobile-estimate-fields.webp",
+            "alt": "Joyagoo mobile estimator with a destination selected and 1000 grams entered",
+            "altZh": "Joyagoo 手机网页运费估算，已选目的地并输入 1000 克",
+            "en": "In this example, select the United States and enter 1,000 g. Use your own destination and estimated packed weight.",
+            "zh": "这个示例选择美国并输入 1,000 克。实际操作时，填写自己的目的地和预计打包重量。",
+            "credit": "Joyagoo public shipping estimator · phone browser",
+            "creditZh": "Joyagoo 官方运费估算 · 手机网页实拍",
+            "page": "https://joyagoo.com/estimation",
+            "phone": true,
+            "controls": [
+              "目的地",
+              "重量（g）"
+            ],
+            "width": 270,
+            "height": 161
+          },
+          {
+            "src": "/assets/guide/mobile-estimate-button.webp",
+            "alt": "Calculate button on the Joyagoo mobile website",
+            "altZh": "Joyagoo 手机网页的计算按钮",
+            "en": "Swipe sideways if necessary to reach Calculate, then tap it to see the publicly available estimates.",
+            "zh": "如看不到「计算」，横向滑动到按钮位置，再点击查看公开估算。",
+            "credit": "Joyagoo public shipping estimator · phone browser",
+            "creditZh": "Joyagoo 官方运费估算 · 手机网页实拍",
+            "page": "https://joyagoo.com/estimation",
+            "phone": true,
+            "controls": [
+              "计算"
+            ],
+            "width": 179,
+            "height": 59
+          },
+          {
+            "src": "/assets/guide/mobile-estimate-result.webp",
+            "alt": "Joyagoo mobile estimate showing shipping lines with prices and transit times",
+            "altZh": "Joyagoo 手机网页估算结果，显示线路、报价与预计时效",
+            "en": "The example returned four shipping lines. Compare the rate, transit time and restrictions. The quote for your actual parcel is shown during parcel submission.",
+            "zh": "这次实测返回 4 条线路。对比报价、预计时效和寄送限制，实际包裹价格以提交包裹时的页面为准。",
+            "credit": "Joyagoo public shipping estimator · phone browser",
+            "creditZh": "Joyagoo 官方运费估算 · 手机网页实拍",
+            "page": "https://joyagoo.com/estimation",
+            "phone": true,
+            "controls": [
+              "运费",
+              "预计运输时间",
+              "详情"
+            ],
+            "width": 399,
+            "height": 278
+          },
+          {
+            "src": "/assets/guide/walkthrough-shipping-lines.webp",
+            "alt": "Actual Joyagoo shipping line selection dialog",
+            "altZh": "Joyagoo 实际物流线路选择弹窗",
+            "en": "Open Choose Express. Compare the eligible routes, displayed delivery estimates and fees, select your route, and confirm it.",
+            "zh": "点 Choose Express 打开线路选择，比较可用线路的时效、费用与限制，选中后确认。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 99,
+            "controls": [
+              "Choose Express",
+              "Shipping Fee",
+              "Transit Time",
+              "Details"
+            ],
+            "detailSrc": "/assets/guide/detail-shipping-lines.webp",
+            "width": 845,
+            "height": 573,
+            "mobileReference": true
+          },
+          {
+            "src": "/assets/guide/walkthrough-packing.webp",
+            "alt": "Package Details, Shipping Method and quote on the parcel page",
+            "altZh": "包裹页实际展示包装服务、线路和报价",
+            "en": "Review Package Details above Shipping Method. Tick any required packing service, verify the selected route and recheck the estimate.",
+            "zh": "在 Shipping Method 上方的 Package Details 查看包装服务，勾选所需项目，再检查线路和预估费用。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 104,
+            "controls": [
+              "Package Details",
+              "Carton reinforcement",
+              "Shipping Method",
+              "Choose Express"
+            ],
+            "detailSrc": "/assets/guide/detail-packing.webp",
+            "width": 820,
+            "height": 359,
+            "mobileReference": true
+          }
+        ]
+      },
+      "link": {
+        "url": "https://www.joyagoo.com/estimation",
+        "en": "Open Joyagoo’s shipping estimator",
+        "zh": "打开 Joyagoo 运费估算"
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-shipping-lines.webp",
+          "alt": "Actual Joyagoo shipping line selection dialog",
+          "altZh": "Joyagoo 实际物流线路选择弹窗",
+          "en": "Open Choose Express. Compare the eligible routes, displayed delivery estimates and fees, select your route, and confirm it.",
+          "zh": "点 Choose Express 打开线路选择，比较可用线路的时效、费用与限制，选中后确认。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 99,
+          "controls": [
+            "Choose Express",
+            "Shipping Fee",
+            "Transit Time",
+            "Details"
+          ],
+          "detailSrc": "/assets/guide/detail-shipping-lines.webp",
+          "width": 845,
+          "height": 573
+        },
+        {
+          "src": "/assets/guide/walkthrough-packing.webp",
+          "alt": "Package Details, Shipping Method and quote on the parcel page",
+          "altZh": "包裹页实际展示包装服务、线路和报价",
+          "en": "Review Package Details above Shipping Method. Tick any required packing service, verify the selected route and recheck the estimate.",
+          "zh": "在 Shipping Method 上方的 Package Details 查看包装服务，勾选所需项目，再检查线路和预估费用。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 104,
+          "controls": [
+            "Package Details",
+            "Carton reinforcement",
+            "Shipping Method",
+            "Choose Express"
+          ],
+          "detailSrc": "/assets/guide/detail-packing.webp",
+          "width": 820,
+          "height": 359
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "The phone estimator gives an approximate quote. Your parcel draft shows the final available carrier and packing charges.",
+        "zh": "手机网页估算工具给出参考价。可用线路及实际包装费用以本人的包裹草稿为准。"
+      },
+      "practice": {
+        "start": [
+          "Parcel draft · shipping options",
+          "包裹草稿 · 物流选项"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Compare example shipping lines",
+              "对比例子中的物流线路"
+            ],
+            "result": [
+              "Compare delivery time, size and weight rules, and which items the route accepts.",
+              "对比预计时效、尺寸重量限制，以及线路是否收寄该商品。"
+            ]
+          },
+          {
+            "label": [
+              "Choose a route and review packaging",
+              "选择线路并核对包装"
+            ],
+            "result": [
+              "Direct submission uses an estimate. To get the actual packed weight first, use the rehearsal service and wait for its quote.",
+              "直接提交先看预估运费。想先获得实际打包重量时，用预打包服务并等报价。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App parcel draft → shipping choices and packaging; Warehouse for rehearsal",
+        "App 包裹草稿 → 线路和包装；预打包从 Warehouse 进入"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/joyabuy-rehearsal-packing/"
+    },
+    {
+      "title": "Apply an eligible coupon and pay for shipping",
+      "zh": "使用可用优惠券并支付国际运费",
+      "desktop": [
+        "Use the checkout that opens after direct submission, or reopen the matching parcel if it shows Parcel Waiting to Pay or Unpaid Shipping Fee. For a rehearsal, wait for the freight calculation.",
+        "Verify address, route, packaging and shipping total. If Select Coupon is shown and you have an eligible coupon, apply it and recheck the total.",
+        "Choose a payment method. After payment, open the same Parcel record. If it still shows an unpaid or pending state, check the payment result before trying again."
+      ],
+      "desktopZh": [
+        "直接提交后从弹出的结算页继续，或打开显示 Parcel Waiting to Pay／Unpaid Shipping Fee 的对应包裹。选了预打包时，等运费计算完成。",
+        "核对地址、路线、包装与总额。如果有 Select Coupon 且存在可用券，选择后重新核对总额。",
+        "选择支付方式。完成后回到同一条 Parcel 记录。仍显示待付或支付未确认时，先核对支付结果再尝试。"
+      ],
+      "mobile": [
+        "Open Parcel in the account area and select the matching unpaid parcel, or continue with the payment screen opened by submission. For a rehearsal, wait for the freight quote.",
+        "Review the address, line, packaging and total. If an eligible coupon appears, apply one through Select Coupon and confirm the updated total.",
+        "Complete the payment and check the same parcel record before retrying. Save its parcel number."
+      ],
+      "mobileZh": [
+        "从账户区进入 Parcel，按包裹号打开待付记录；若提交后已打开支付页，就从该页继续。预打包需等运费报价。",
+        "核对地址、线路、包装与总额。有可用运费券时，通过 Select Coupon 选一张，并核对更新后的总额。",
+        "完成支付后返回同一包裹，先核对结果再考虑重试。保存包裹号。"
+      ],
+      "route": "Parcel payment → Select Coupon if eligible → pay freight → Parcel",
+      "routeZh": "包裹支付页 → 选择可用运费券 → 付国际运费 → Parcel",
+      "done": "Parcel Processing means freight has been paid and the parcel is awaiting shipment. Keep the parcel number and your receipt.",
+      "doneZh": "Parcel Processing 表示国际运费已付、包裹待发货。保存包裹号和支付凭证。",
+      "images": {
+        "desktop": [],
+        "mobile": [
+          {
+            "src": "/assets/guide/official-app-wallet-coupons.webp",
+            "alt": "Official Joyagoo App Wallet with the Available, Used and Expired coupon tabs",
+            "altZh": "Joyagoo App 钱包页面，显示可用、已用和已过期的优惠券标签",
+            "en": "In Wallet, use Available to check whether you have an eligible shipping coupon and review its conditions. The older app preview shows example offers. Choose any eligible coupon on the actual parcel payment page.",
+            "zh": "在 Wallet 的 Available 标签查看可用运费券，再核对使用条件。旧版 App 预览显示的是示例券，实际使用时在包裹付款页选择符合条件的券。",
+            "credit": "Joyagoo Google Play listing · official app preview",
+            "creditZh": "Joyagoo Google Play · 官方 App 预览",
+            "reference": "https://play.google.com/store/apps/details?hl=en&id=com.joyagoo.mobilejoyagoo",
+            "controls": [
+              "Wallet",
+              "Available",
+              "Used",
+              "Expired"
+            ],
+            "phone": true,
+            "width": 674,
+            "height": 487
+          },
+          {
+            "src": "/assets/guide/walkthrough-ship-pay.webp",
+            "alt": "International shipping checkout with coupons and payment controls",
+            "altZh": "国际运费结账页的优惠券和付款按钮",
+            "en": "Choose the payment method, check available coupons and review the payable total before clicking Pay for Order.",
+            "zh": "先选支付方式，查看可用券，核对底部应付金额后再点 Pay for Order。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 114,
+            "controls": [
+              "Coupons",
+              "Actual Payable",
+              "Pay for Order"
+            ],
+            "detailSrc": "/assets/guide/detail-ship-pay.webp",
+            "width": 1068,
+            "height": 378,
+            "mobileReference": true
+          },
+          {
+            "src": "/assets/guide/walkthrough-ship-pending.webp",
+            "alt": "Payment Pending screen after initiating shipping payment",
+            "altZh": "发起运费付款后出现的 Payment Pending 页面",
+            "en": "Payment Pending means payment is still pending. Return to the relevant parcel record and verify the eventual paid status.",
+            "zh": "看到 Payment Pending 表示付款仍在处理中。回到对应包裹记录，确认最终付款状态。",
+            "credit": "Joyagoo official walkthrough · desktop website",
+            "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+            "phone": false,
+            "time": 116,
+            "controls": [
+              "Payment Pending",
+              "My Orders",
+              "Refresh"
+            ],
+            "detailSrc": "/assets/guide/detail-ship-pending.webp",
+            "width": 296,
+            "height": 263,
+            "mobileReference": true
+          }
+        ]
+      },
+      "walkthrough": [
+        {
+          "src": "/assets/guide/walkthrough-parcel-submit.webp",
+          "alt": "Completed parcel review with the Submit button",
+          "altZh": "包裹确认页及真实 Submit 按钮",
+          "en": "Review the parcel items, packing and shipping method one last time. Submit opens the parcel checkout.",
+          "zh": "最后再核对商品、包装和线路，点击 Submit 进入该包裹的结账页。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 111,
+          "controls": [
+            "Shipping Method",
+            "Total",
+            "Submit"
+          ],
+          "detailSrc": "/assets/guide/detail-parcel-submit.webp",
+          "width": 303,
+          "height": 232
+        },
+        {
+          "src": "/assets/guide/walkthrough-ship-pay.webp",
+          "alt": "International shipping checkout with coupons and payment controls",
+          "altZh": "国际运费结账页的优惠券和付款按钮",
+          "en": "Choose the payment method, check available coupons and review the payable total before clicking Pay for Order.",
+          "zh": "先选支付方式，查看可用券，核对底部应付金额后再点 Pay for Order。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 114,
+          "controls": [
+            "Coupons",
+            "Actual Payable",
+            "Pay for Order"
+          ],
+          "detailSrc": "/assets/guide/detail-ship-pay.webp",
+          "width": 1068,
+          "height": 378
+        },
+        {
+          "src": "/assets/guide/walkthrough-ship-pending.webp",
+          "alt": "Payment Pending screen after initiating shipping payment",
+          "altZh": "发起运费付款后出现的 Payment Pending 页面",
+          "en": "Payment Pending means payment is still pending. Return to the relevant parcel record and verify the eventual paid status.",
+          "zh": "看到 Payment Pending 表示付款仍在处理中。回到对应包裹记录，确认最终付款状态。",
+          "credit": "Joyagoo official walkthrough · desktop website",
+          "creditZh": "Joyagoo 官方实操视频 · 电脑网页",
+          "phone": false,
+          "time": 116,
+          "controls": [
+            "Payment Pending",
+            "My Orders",
+            "Refresh"
+          ],
+          "detailSrc": "/assets/guide/detail-ship-pending.webp",
+          "width": 296,
+          "height": 263
+        }
+      ],
+      "mobileCaptureNote": {
+        "en": "Wallet shows available coupons. Review eligibility and the final amount in the parcel checkout before paying.",
+        "zh": "钱包显示可用优惠券。付款前，在包裹结账页核对能否使用以及最终应付金额。"
+      },
+      "practice": {
+        "start": [
+          "Parcel · shipping fee due",
+          "包裹 · 待付国际运费"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open parcel payment and check coupons",
+              "进入包裹付款并查看优惠券"
+            ],
+            "result": [
+              "If an eligible coupon is available, apply it and confirm the updated shipping total.",
+              "有可用券时先使用，再核对更新后的运费总额。"
+            ]
+          },
+          {
+            "label": [
+              "Confirm the sample shipping payment",
+              "确认示例运费付款"
+            ],
+            "result": [
+              "Sample parcel status is Parcel Processing. This indicates shipping payment is complete and shipment is pending.",
+              "示例包裹状态为 Parcel Processing，表示运费已付，正在等发货。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "App Account → Parcel → matching unpaid parcel → payment",
+        "App 的 Account → Parcel → 对应待付款包裹 → 支付"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/status-of-the-shopping-agent-orders/"
+    },
+    {
+      "title": "Find the international tracking number",
+      "zh": "找到国际物流单号",
+      "desktop": [
+        "Open Parcel after shipment and find the correct parcel number. Look for Shipped International or the relevant shipped status.",
+        "Open Tracking Details. Record the international tracking number and carrier when shown. Check the most recent scan.",
+        "If needed, paste the number into the carrier website or 17TRACK. If scans are delayed, recheck the same number and parcel later."
+      ],
+      "desktopZh": [
+        "发货后进入 Parcel，按包裹号定位对应记录，查看 Shipped International 或相应的已发货状态。",
+        "打开 Tracking Details。记录页面显示的国际运单号及承运商，查看最新物流扫描。",
+        "需要时把单号粘贴到承运商官网或 17TRACK。物流扫描暂未更新时，稍后用同一单号和包裹重新核对。"
+      ],
+      "mobile": [
+        "Find the shipped record under Account → Parcel and open Tracking Details on the matching parcel.",
+        "Copy the international number and check the latest scan and date. If needed, paste that number into the carrier page or 17TRACK and tap the tracking button."
+      ],
+      "mobileZh": [
+        "从 Account 进入 Parcel，打开对应的已发货包裹，再打开 Tracking Details。",
+        "复制国际运单号，核对最新扫描时间和状态。需要时把单号粘贴到承运商页面或 17TRACK，再点查询按钮。"
+      ],
+      "route": "User Center → Parcel → Tracking Details",
+      "routeZh": "用户中心 → Parcel → Tracking Details",
+      "done": "The tracking number belongs to the international parcel. It differs from the seller-to-warehouse domestic tracking number.",
+      "doneZh": "使用对应国际包裹的运单号。卖家寄至仓库的国内快递号是另一个单号。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/parcel-entry-desktop.webp",
+            "alt": "Historical Joyagoo Parcel menu and empty list",
+            "altZh": "旧版 Joyagoo 包裹入口和空列表",
+            "en": "Open Parcel in the user centre. This earlier screenshot shows the entry only. After your parcel ships, open its row and choose Tracking Details.",
+            "zh": "在用户中心打开 Parcel。这张旧图只用于定位入口。实际包裹发出后，点开相应记录的 Tracking Details。",
+            "credit": "Joyagoo website · earlier desktop capture",
+            "creditZh": "Joyagoo 网页 · 旧版电脑截图",
+            "phone": false,
+            "controls": [
+              "包裹"
+            ],
+            "width": 1444,
+            "height": 630
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/mobile-public-tracking.jpg",
+            "alt": "17TRACK public search page · phone browser",
+            "altZh": "17TRACK 公开查询页 · 手机浏览器",
+            "en": "Paste the international tracking number in the large field and tap the orange button to look it up.",
+            "zh": "将国际运单号粘贴进大输入框，再点下方橙色按钮查询。",
+            "credit": "17TRACK public search page · phone browser",
+            "creditZh": "17TRACK 公开查询页 · 手机浏览器",
+            "phone": true,
+            "page": "https://www.17track.net/en",
+            "detailSrc": "/assets/guide/detail-mobile-public-tracking.webp",
+            "width": 382,
+            "height": 296
+          }
+        ]
+      },
+      "link": {
+        "url": "https://mgt.joyagoo.com/help-center/how-to-check-logistics-information-after-the-package-was-sent-out/",
+        "en": "Open Joyagoo tracking instructions",
+        "zh": "打开 Joyagoo 官方查件说明"
+      },
+      "captureNote": {
+        "en": "The screenshot shows where to open Parcel. Tracking Details requires a shipped parcel.",
+        "zh": "截图用于定位 Parcel 入口。Tracking Details 需要已有发货包裹。"
+      },
+      "mobileCaptureNote": {
+        "en": "The public tracking example shows how to read the result. Copy the official tracking number from your own dispatched parcel.",
+        "zh": "公开物流示例用于读懂跟踪结果。请从本人的已发货包裹复制正式物流单号。"
+      },
+      "practice": {
+        "start": [
+          "Parcel · shipped",
+          "包裹 · 已发货"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open Tracking Details",
+              "打开 Tracking Details"
+            ],
+            "result": [
+              "The parcel detail shows the international tracking field and carrier when available.",
+              "物流详情会显示国际运单号和可用的承运商信息。"
+            ]
+          },
+          {
+            "label": [
+              "Compare the latest tracking scan",
+              "核对最新物流扫描"
+            ],
+            "result": [
+              "Compare the carrier’s most recent scan and its date using the parcel’s international number.",
+              "用包裹的国际运单号核对承运商的最新扫描状态及时间。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "Account → Parcel → dispatched parcel → tracking details",
+        "Account（账户）→ Parcel（包裹）→ 已发货包裹 → 物流详情"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/how-to-check-logistics-information-after-the-package-was-sent-out/"
+    },
+    {
+      "title": "Inspect what arrived and report any issue",
+      "zh": "收货后验货并处理问题",
+      "desktop": [
+        "Open the matching delivered parcel and compare the items, quantities and variants with its packing list during unpacking.",
+        "For damage or missing items, keep the packaging and label. Record the parcel and item order numbers, and photograph the issue and the relevant packaging or size label.",
+        "Open Apply for After-Sales Service on that parcel. Describe the issue, upload the relevant evidence and submit it promptly. Joyagoo’s delivery issue guide says missing items, damage and defects should be reported within 72 hours of receipt."
+      ],
+      "desktopZh": [
+        "打开对应已送达包裹，拆包时对照包裹清单核对商品、数量和规格。",
+        "遇到破损或缺件，保留外包装与运单标签。记下包裹号和商品订单号，拍摄问题、相关包装或尺码标。",
+        "在该包裹点 Apply for After-Sales Service，描述问题、上传对应凭证并尽快提交。Joyagoo 收货问题指引要求缺件、破损和瑕疵在收货后 72 小时内报告。"
+      ],
+      "mobile": [
+        "Find the parcel in Account → Parcel and compare the tracking status with what arrived. Photograph the packaging and contents, keeping the original packaging and order evidence.",
+        "If anything is missing, damaged or incorrect, open that parcel and look for Apply for After-Sales Service. Explain the issue, attach packaging and product photos and include the matching order number.",
+        "Check the platform’s current deadline and save the acknowledgement. If the action is missing, use Joyagoo’s official support with the same parcel and evidence."
+      ],
+      "mobileZh": [
+        "进入 Account（账户）→ Parcel（包裹），打开对应包裹并核对物流状态。拍下外箱和收到的商品，保留原包装及订单凭证。",
+        "如有少件、破损或错货，在对应包裹打开「申请售后服务」，描述问题，附上包装和商品照片，并填写对应的订单号。",
+        "查看页面上的当前时限，保存申请回执。若包裹页没有售后入口，用同一包裹编号和凭证联系 Joyagoo 官方客服。"
+      ],
+      "route": "Parcel → matching delivery → Apply for After-Sales Service",
+      "routeZh": "Parcel → 对应已送达包裹 → Apply for After-Sales Service",
+      "done": "Confirm the contents match, or check that the after-sales request was submitted for the correct parcel number.",
+      "doneZh": "商品与包裹清单一致，或已确认售后申请关联到正确包裹号并成功提交。",
+      "images": {
+        "desktop": [
+          {
+            "src": "/assets/guide/mobile-help-after-sales.webp",
+            "alt": "Official Joyagoo after-sales instructions showing the parcel and help request path",
+            "altZh": "Joyagoo 官方售后说明中的包裹与申请售后路径",
+            "en": "Inside the corresponding parcel, use Apply for After-Sales Service and attach photos of the packaging and product.",
+            "zh": "打开对应包裹，点击「申请售后服务」，上传包装和商品照片。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/after-sales-considerations/",
+            "phone": true,
+            "width": 386,
+            "height": 228,
+            "controls": [
+              "Parcel",
+              "Apply for After-Sales Service"
+            ]
+          },
+          {
+            "src": "/assets/guide/mobile-help-receipt-evidence.webp",
+            "alt": "Official Joyagoo evidence instructions for an incorrect style or missing item",
+            "altZh": "Joyagoo 官方关于错发款式与缺件的取证说明",
+            "en": "For the wrong style, photograph the entire product. For a missing item, include the order number and keep the packing list, unboxing and weight evidence.",
+            "zh": "错发款式要拍商品全貌。缺件要附订单号，并保留清单、拆箱过程和重量凭证。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/what-do-i-do-if-there-is-something-wrong-after-i-received/",
+            "phone": true,
+            "width": 378,
+            "height": 144,
+            "controls": []
+          }
+        ],
+        "mobile": [
+          {
+            "src": "/assets/guide/mobile-help-after-sales.webp",
+            "alt": "Official Joyagoo after-sales instructions showing the parcel and help request path",
+            "altZh": "Joyagoo 官方售后说明中的包裹与申请售后路径",
+            "en": "Inside the corresponding parcel, use Apply for After-Sales Service and attach photos of the packaging and product.",
+            "zh": "打开对应包裹，点击「申请售后服务」，上传包装和商品照片。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/after-sales-considerations/",
+            "phone": true,
+            "width": 386,
+            "height": 228,
+            "controls": [
+              "Parcel",
+              "Apply for After-Sales Service"
+            ]
+          },
+          {
+            "src": "/assets/guide/mobile-help-receipt-evidence.webp",
+            "alt": "Official Joyagoo evidence instructions for an incorrect style or missing item",
+            "altZh": "Joyagoo 官方关于错发款式与缺件的取证说明",
+            "en": "For the wrong style, photograph the entire product. For a missing item, include the order number and keep the packing list, unboxing and weight evidence.",
+            "zh": "错发款式要拍商品全貌。缺件要附订单号，并保留清单、拆箱过程和重量凭证。",
+            "credit": "Joyagoo Help Center · phone-browser capture (Chinese)",
+            "creditZh": "Joyagoo 官方帮助中心 · 手机浏览器截图",
+            "reference": "https://mgt.joyagoo.com/help-center/what-do-i-do-if-there-is-something-wrong-after-i-received/",
+            "phone": true,
+            "width": 378,
+            "height": 144,
+            "controls": []
+          }
+        ]
+      },
+      "captureNote": {
+        "en": "The parcel’s delivered record and after-sales screen require a delivered order.",
+        "zh": "已签收记录及售后界面需要已有签收订单。"
+      },
+      "link": {
+        "url": "https://mgt.joyagoo.com/help-center/what-do-i-do-if-there-is-something-wrong-after-i-received/",
+        "en": "Open Joyagoo after-sales instructions",
+        "zh": "打开 Joyagoo 官方收货售后说明"
+      },
+      "mobileCaptureNote": {
+        "en": "Joyagoo’s help pages show the after-sales path and the evidence to attach. Check the action and deadline on your own parcel.",
+        "zh": "Joyagoo 官方帮助页说明售后路径和要附的凭证。入口及办理时限请在本人的包裹里核对。"
+      },
+      "practice": {
+        "start": [
+          "Parcel · delivered",
+          "包裹 · 已签收"
+        ],
+        "actions": [
+          {
+            "label": [
+              "Open the packing list and inspect the delivery",
+              "打开包裹清单并核对实物"
+            ],
+            "result": [
+              "Compare the received item, colour, size and quantity with the list.",
+              "把实物颜色、尺码和数量与清单逐一核对。"
+            ]
+          },
+          {
+            "label": [
+              "Choose Apply for After-Sales Service",
+              "选择 Apply for After-Sales Service"
+            ],
+            "result": [
+              "For the sample damaged item, prepare packaging and product photos and describe the issue. Check the matching parcel number before submitting a real claim.",
+              "为示例破损商品准备外包装及商品照片，描述问题。提交真实售后前，核对对应包裹号。"
+            ]
+          }
+        ]
+      },
+      "mobileRoute": [
+        "Account → Parcel → matching parcel → Apply for After-Sales Service",
+        "Account（账户）→ Parcel（包裹）→ 对应包裹 → 申请售后服务"
+      ],
+      "officialSource": "https://mgt.joyagoo.com/help-center/after-sales-considerations/"
+    }
+  ],
+  "walkthroughVideo": "https://img2.joyagoo.com/joyagoo/JOYAGOO-HOW-TO-BUY.mp4",
+  "walkthroughSource": "https://joyagoosheet.org/how-it-works.html"
+}

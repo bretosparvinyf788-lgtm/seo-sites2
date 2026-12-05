@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { prepareLanguageSitemaps } from './language-sitemaps.mjs';
+import { applyMobileGuide, guideRevision } from './guide-mobile/apply-guide.mjs';
 
 const manifest = JSON.parse(fs.readFileSync('release-manifest.json', 'utf8'));
 const hash = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -22,11 +23,13 @@ for (const { id } of products) {
   }
 }
 
+applyMobileGuide('dist');
 const localized = prepareLanguageSitemaps();
 fs.writeFileSync('dist/site-version.json', JSON.stringify({
   source_commit: manifest.source_commit,
   products: products.length,
   language_maps: localized.languages,
+  guide_revision: guideRevision,
   urls_per_language: localized.urlsPerLanguage
 }));
 fs.writeFileSync('dist/_headers', `/*
