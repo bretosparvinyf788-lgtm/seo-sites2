@@ -1,0 +1,92 @@
+{
+  "sourceCommit": "cb576fb46a86e9b46e73c091dac0a7dc00266548",
+  "archiveSha256": "b37cdf9a1af51fcdf3a7937d4b60e1103bf415c75b95bb81e5fc27b56037b596",
+  "products": 4901,
+  "platforms": 15,
+  "parts": [
+    {
+      "path": "release/site.part-000"
+    },
+    {
+      "path": "release/site.part-001"
+    },
+    {
+      "path": "release/site.part-002"
+    },
+    {
+      "path": "release/site.part-003"
+    },
+    {
+      "path": "release/site.part-004"
+    },
+    {
+      "path": "release/site.part-005"
+    },
+    {
+      "path": "release/site.part-006"
+    },
+    {
+      "path": "release/site.part-007"
+    },
+    {
+      "path": "release/site.part-008"
+    },
+    {
+      "path": "release/site.part-009"
+    },
+    {
+      "path": "release/site.part-010"
+    },
+    {
+      "path": "release/site.part-011"
+    },
+    {
+      "path": "release/site.part-012"
+    },
+    {
+      "path": "release/site.part-013"
+    },
+    {
+      "path": "release/site.part-014"
+    },
+    {
+      "path": "release/site.part-015"
+    },
+    {
+      "path": "release/site.part-016"
+    },
+    {
+      "path": "release/site.part-017"
+    },
+    {
+      "path": "release/site.part-018"
+    },
+    {
+      "path": "release/site.part-019"
+    },
+    {
+      "path": "release/site.part-020"
+    },
+    {
+      "path": "release/site.part-021"
+    },
+    {
+      "path": "release/site.part-022"
+    },
+    {
+      "path": "release/site.part-023"
+    },
+    {
+      "path": "release/site.part-024"
+    },
+    {
+      "path": "release/site.part-025"
+    },
+    {
+      "path": "release/site.part-026"
+    },
+    {
+      "path": "release/site.part-027"
+    }
+  ]
+}
