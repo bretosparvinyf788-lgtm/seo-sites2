@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { prepareLocales } from './site-locales.mjs';
 
 const release = JSON.parse(readFileSync('release-manifest.json', 'utf8'));
 const archive = Buffer.concat(release.parts.map(({ path }) => readFileSync(path)));
@@ -32,10 +33,12 @@ writeFileSync('dist/_headers', [
   '  Content-Type: application/wasm',
   '',
 ].join('\n'));
+const languages = prepareLocales('dist', products);
 writeFileSync('dist/site-version.json', JSON.stringify({
   sourceCommit: release.sourceCommit,
   products: products.length,
   platforms: platforms.length,
+  languageSitemaps: languages,
 }));
 
 let fileCount = 0;
