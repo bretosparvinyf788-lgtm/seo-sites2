@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Oopbuy Finds Book hakkında sık sorulan sorular",
+  "faq": [
+    ["Ürün bulma", [
+    ["Oopbuy ürün tablosunda neler bulabilirim?", "Katalogda Weidian ürünleri spor ayakkabı ve giyimden çanta, parfüm ve aksesuara kadar on kategoriye ayrılır. Listelenen fiyatı, mevcut fotoğrafları ve Weidian ürün numarasını görmek için ürün kartını açın."],
+    ["Weidian bağlantısı veya ürün numarasıyla arama yapabilir miyim?", "Weidian ürün bağlantısının tamamını yapıştırın veya yalnızca ürün numarasını girin. Örneğin 7917334249 numarası, püsküllü çapraz askılı telefon çantasını gösterir. Ürünün İngilizce adını kullanarak da arama yapabilirsiniz."],
+    ["Bir kategoriyi nasıl inceler veya fiyatları nasıl karşılaştırırım?", "Ana sayfadaki on kategori simgesinden birini seçin ya da kategorilerin kapsamını görmek için Kategoriler sayfasını açın. Aynı kategorideki ürünleri karşılaştırmak için fiyat sıralamasını kullanın."],
+    ["Aradığım ürün sonuçlarda çıkmazsa ne yapabilirim?", "Daha kısa bir ürün adıyla veya tam Weidian ürün numarasıyla tekrar arayın. Arama bu katalogda listelenen ürünleri kapsar. Burada sonuç çıkmasa da ilan Weidian’da hâlâ mevcut olabilir."]
+    ]],
+    ["Oopbuy üzerinden sipariş", [
+      ["Bir ürünü nereden sipariş edebilirim?", "Bu sitede ürün sayfasını açıp Oopbuy üzerinden satın al seçeneğine tıklayın. İlgili Weidian ilanı Oopbuy’da açılır. Siparişi vermeden önce modeli, bedeni ve adedi doğrulayın."],
+      ["Para birimini değiştirdiğimde ne olur?", "Para birimi menüsü, karşılaştırmayı kolaylaştırmak için katalogdaki referans fiyatları seçtiğiniz para birimine çevirir. Güncel fiyatı, kabul edilen ödeme para birimlerini ve ödenecek tutarı Oopbuy’ın ödeme ekranından kontrol edin."],
+      ["Ürün kartındaki fiyata hangi masraflar dahil?", "Kartta ürünün referans fiyatı gösterilir. Satıcının teslimat ücretini ve diğer masrafları Oopbuy’ın ödeme ekranından kontrol edin. Uluslararası kargo, depodaki ürünler için paket oluşturduğunuzda ayrıca hesaplanır."],
+      ["Ürünlere bakmak veya alışveriş yapmak için Oopbuy hesabı gerekir mi?", "Kataloğu ve ürün sayfalarını hesap açmadan inceleyebilirsiniz. Sipariş vermek, depodaki ürünleri veya paketleri yönetmek için Oopbuy’a giriş yapın ya da Oopbuy’a kaydol seçeneğiyle hesap oluşturun."]
+    ]],
+    ["Kalite kontrol ve teslimat", [
+      ["Sipariş ettiğim ürünün kalite kontrol fotoğraflarını nerede görebilirim?", "Ürün depoya ulaştıktan sonra Oopbuy’da Depom (My Warehouse) bölümünden siparişinize ait fotoğrafları açın. Rengi, beden etiketini ve ürünün görünür durumunu kontrol edin. Bu katalogdaki referans fotoğrafları örnektir ve aynı ürünün başka bir örneğini gösterebilir."],
+      ["Farklı siparişlerdeki ürünleri tek pakette gönderebilir miyim?", "Birlikte göndermek istediğiniz tüm ürünler depoya ulaşınca Depom (My Warehouse) bölümünden bunları seçin. Tek paket için gönderim talebi oluşturmadan önce adresi, gönderim hattını ve paketleme seçeneklerini kontrol edin."],
+      ["Son kargo ücreti neden tahminden farklı olabilir?", "İlk gösterilen kargo ücreti tahminidir. Paket hazırlandıktan ve ölçüldükten sonra güncellenen tutarı veya ücret farkını Oopbuy’daki gönderi kaydından kontrol edin."],
+      ["Paket gönderildikten sonra nasıl takip edebilirim?", "Oopbuy hesabınızda gönderi kaydını veya taşıma belgesini açın. O paketin takip bilgilerini kullanarak kargo firmasının durum güncellemelerini izleyin."]
+    ]]
+  ],
+  "guide": {
+    "title": "Oopbuy üzerinden nasıl sipariş verilir?",
+    "intro": "Hesap açmaktan paket takibine kadar 11 adımı izleyin. Ekran görüntüsünün tamamını görmek için ilgili görseli seçin.",
+    "source": "Ekran görüntüleri Oopbuy’ın resmî kılavuzundan alınmıştır.",
+    "photo": "Kılavuz ekran görüntüsü",
+    "enlargedPhoto": "Büyütülmüş ekran görüntüsü",
+    "fullImage": "Görseli orijinal boyutunda aç",
+    "close": "Kapat",
+    "enlarge": "Görseli büyüt: {label}",
+    "steps": [
+      ["Oopbuy hesabınızı oluşturun", "Oopbuy’a kaydol seçeneğini açın. Kayıt formunda bölgenizi seçin, e-posta adresinizi girin ve parola belirleyin. Sayfada istenen doğrulamayı tamamlayın.", ["Oopbuy kayıt formu"]],
+      ["Mevcut kuponları kontrol edin", "Oopbuy bir hoş geldiniz kuponu sunuyorsa kuponu açın. Minimum harcama tutarını, son kullanım tarihini ve indirimin ürüne mi yoksa kargoya mı uygulandığını kontrol edin.", ["Hoş geldiniz kuponu penceresi"]],
+      ["Ürünü bulun", "Weidian ürün bağlantısını kopyalayıp Oopbuy’ın arama çubuğuna yapıştırın ve ilgili ilanı açın. Bu sitenin ürün sayfalarındaki Oopbuy üzerinden satın al düğmesi doğrudan ilgili ürünü açar.", ["Oopbuy ana sayfasındaki arama çubuğu"]],
+      ["Modeli, bedeni ve adedi seçin", "İlanın istediğiniz ürünle eşleştiğini kontrol edin. Modeli ve adedi seçin, satıcının beden tablosuna bakın ve ürünü sepete ekleyin ya da ödeme adımına geçin.", ["Ürün seçenekleri ve sipariş düğmeleri"]],
+      ["Ürün siparişini kontrol edip ödeyin", "Ürünü, seçtiğiniz seçenekleri ve ödeme ekranındaki ücretleri kontrol edin. Toplam tutarı doğruladıktan sonra Oopbuy’da ödeme yöntemini seçin.", ["Ürün siparişi özeti ve ödeme ekranı"]],
+      ["Ödemeden sonra siparişinizi açın", "Ödeme onay sayfasından sipariş listesini açın. Ürünün satın alınmasını ve depoya teslim edilmesini ilgili siparişten takip edin.", ["Ödeme onayı ve sipariş listesine erişim"]],
+      ["Depodaki kalite kontrol fotoğraflarını inceleyin", "Ürün depoya ulaştığında Depom (My Warehouse) bölümünü açın ve ürünün kontrol fotoğraflarını büyütün. Görünümünü seçtiğiniz modelle karşılaştırın. Bir sorun varsa ürünü pakete eklemeden önce Oopbuy ile iletişime geçin.", ["Depodaki ürünün büyütülmüş kalite kontrol fotoğrafı"]],
+      ["Uluslararası gönderi paketini oluşturun", "Depodan birlikte göndermek istediğiniz ürünleri seçin. Teslimat adresini doğrulayın ve gönderim talebini iletmeden önce mevcut kargo hattını, paketleme seçeneklerini ve sigortayı inceleyin.", ["Teslimat adresi ve seçilen ürünler", "Paketleme ve hizmet seçenekleri"]],
+      ["Tahmini kargo ücretini kontrol edip ödeyin", "Kargo ödeme sayfasında paketin toplam tutarına bakın. Ödeme yöntemini seçmeden önce kullanacağınız kuponun koşullarını kontrol edin.", ["Kargo ödemesi ve ödeme yöntemleri"]],
+      ["Paket hazırlandıktan sonra son kargo ücretini kontrol edin", "Paketleme tamamlandığında gönderi kaydını açın. Son ücreti önceden ödediğiniz tutarla karşılaştırın ve hesabınızda gösterilen ücret farkı işlemini izleyin.", ["Paketleme sonrası kargo ücreti dökümü"]],
+      ["Paketin takip bilgilerini bulun", "Gönderimden sonra gönderi veya taşıma belgesi listenizdeki paketi açın. Takip bilgilerini kullanarak kargo firmasının durum güncellemelerini izleyin.", ["Paket durumlarını gösteren gönderi listesi"]]
+    ]
+  }
+}

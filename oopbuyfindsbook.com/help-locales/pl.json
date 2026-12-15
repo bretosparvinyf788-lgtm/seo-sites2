@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Najczęstsze pytania o Oopbuy Finds Book",
+  "faq": [
+    ["Wyszukiwanie produktów", [
+      ["Co znajdę w arkuszu produktów Oopbuy?", "Katalog dzieli oferty z Weidian na dziesięć kategorii, od sneakersów i odzieży po torby, perfumy i akcesoria. Na stronie produktu znajdziesz cenę orientacyjną, dostępne zdjęcia i identyfikator produktu w Weidian."],
+      ["Czy mogę szukać po linku lub identyfikatorze produktu z Weidian?", "Wklej pełny link do produktu w Weidian lub wpisz sam identyfikator. Na przykład 7917334249 prowadzi do torebki na telefon z frędzlami. Możesz też wyszukiwać po angielskiej nazwie produktu."],
+      ["Jak przeglądać daną kategorię lub porównywać ceny?", "Wybierz jedną z dziesięciu ikon na stronie głównej albo otwórz sekcję „Kategorie”, aby zapoznać się z jej zakresem. Na stronie kategorii możesz sortować produkty według ceny."],
+      ["Co zrobić, jeśli nie znajduję produktu?", "Spróbuj użyć krótszej nazwy produktu lub dokładnego identyfikatora z Weidian. Wyszukiwarka obejmuje produkty ujęte w tym katalogu. Oferta może być dostępna w Weidian, nawet jeśli nie ma jej tutaj."]
+    ]],
+    ["Zamawianie przez Oopbuy", [
+      ["Gdzie mogę złożyć zamówienie?", "Na stronie produktu w tym katalogu wybierz „Kup w Oopbuy”. Otworzy się odpowiednia oferta z Weidian w serwisie Oopbuy. Przed złożeniem zamówienia sprawdź wariant, rozmiar i liczbę sztuk."],
+      ["Co się zmienia po przełączeniu waluty?", "Menu walut przelicza orientacyjne ceny katalogowe, aby ułatwić ich porównanie. Aktualną cenę produktu, dostępne waluty płatności i kwotę do zapłaty sprawdzisz przy finalizacji zamówienia w Oopbuy."],
+      ["Co obejmuje cena na karcie produktu?", "Karta pokazuje orientacyjną cenę produktu. Koszt dostawy od sprzedawcy i pozostałe opłaty sprawdź przy finalizacji zamówienia w Oopbuy. Wysyłkę międzynarodową opłaca się osobno po przyjęciu produktów do magazynu i utworzeniu paczki."],
+      ["Czy do przeglądania katalogu lub zakupu potrzebuję konta Oopbuy?", "Katalog i szczegóły produktów są dostępne bez logowania. Aby złożyć zamówienie lub zarządzać produktami w magazynie i paczkami, zaloguj się do Oopbuy albo skorzystaj z przycisku rejestracji."]
+    ]],
+    ["Kontrola jakości i dostawa", [
+      ["Gdzie znajdę zdjęcia z kontroli jakości zamówionego produktu?", "Po przyjęciu produktu do magazynu otwórz „My Warehouse” w Oopbuy i sprawdź zdjęcia przypisane do zamówienia. Sprawdź kolor, oznaczenie rozmiaru i widoczny stan produktu. Zdjęcia poglądowe w tym katalogu mogą przedstawiać inny egzemplarz."],
+      ["Czy mogę wysłać w jednej paczce produkty z różnych zamówień?", "Poczekaj, aż wszystkie wybrane produkty trafią do magazynu. Zaznacz je w sekcji „My Warehouse”, a przed zatwierdzeniem wspólnej paczki sprawdź adres, metodę dostawy i opcje pakowania."],
+      ["Dlaczego końcowy koszt wysyłki może się różnić od szacunku?", "Pierwsza wycena jest orientacyjna. Po zapakowaniu i zmierzeniu paczki sprawdź zaktualizowaną kwotę lub korektę w szczegółach przesyłki w Oopbuy."],
+      ["Jak śledzić paczkę po nadaniu?", "Po nadaniu otwórz szczegóły przesyłki lub listu przewozowego na koncie Oopbuy. Znajdziesz tam dane do śledzenia paczki i aktualizacje od przewoźnika."]
+    ]]
+  ],
+  "guide": {
+    "title": "Jak zamawiać przez Oopbuy",
+    "intro": "Od założenia konta po śledzenie paczki w 11 krokach. Wybierz dowolny obraz, aby zobaczyć pełny zrzut ekranu.",
+    "source": "Zrzuty ekranu pochodzą z oficjalnego poradnika Oopbuy.",
+    "photo": "Zrzut ekranu z poradnika",
+    "enlargedPhoto": "Powiększony zrzut ekranu",
+    "fullImage": "Otwórz zrzut ekranu w pełnym rozmiarze",
+    "close": "Zamknij",
+    "enlarge": "Powiększ obraz: {label}",
+    "steps": [
+      ["Załóż konto Oopbuy", "Otwórz formularz rejestracji Oopbuy. Wybierz region, podaj adres e-mail i ustaw hasło. Wykonaj czynności weryfikacyjne wskazane na stronie.", ["Formularz rejestracji w Oopbuy"]],
+      ["Sprawdź dostępne kupony", "Jeśli Oopbuy oferuje kupon powitalny, otwórz go i sprawdź minimalną kwotę zamówienia, termin ważności oraz to, czy kupon obejmuje produkty, czy wysyłkę.", ["Okno kuponu powitalnego"]],
+      ["Znajdź produkt", "Skopiuj link do produktu z Weidian, wklej go do wyszukiwarki Oopbuy i otwórz odpowiednią ofertę. Przycisk „Kup w Oopbuy” na stronie produktu w tym katalogu prowadzi do niej bezpośrednio.", ["Wyszukiwarka na stronie głównej Oopbuy"]],
+      ["Wybierz wariant, rozmiar i liczbę sztuk", "Sprawdź, czy oferta dotyczy właściwego produktu. Wybierz wariant, rozmiar i liczbę sztuk. Sprawdź tabelę rozmiarów sprzedawcy, a następnie dodaj produkt do koszyka lub przejdź do płatności.", ["Opcje produktu i przyciski zamawiania"]],
+      ["Sprawdź zamówienie i zapłać za produkt", "Sprawdź produkt, wybrane opcje i opłaty widoczne przy finalizacji zamówienia. Po zweryfikowaniu łącznej kwoty wybierz metodę płatności w Oopbuy.", ["Podsumowanie zamówienia i płatność za produkt"]],
+      ["Otwórz zamówienie po płatności", "Na stronie potwierdzenia płatności przejdź do listy zamówień. Otwórz właściwe zamówienie, aby śledzić zakup i dostawę produktu do magazynu.", ["Potwierdzenie płatności i przejście do zamówień"]],
+      ["Sprawdź zdjęcia z kontroli jakości w magazynie", "Gdy produkt trafi do magazynu, otwórz „My Warehouse” i rozwiń jego zdjęcia z kontroli jakości. Porównaj wygląd z wybranym wariantem. Jeśli zauważysz problem, skontaktuj się z Oopbuy przed dodaniem produktu do paczki.", ["Produkt w magazynie z powiększonym zdjęciem z kontroli jakości"]],
+      ["Utwórz paczkę do wysyłki międzynarodowej", "Zaznacz produkty z magazynu, które chcesz wysłać razem. Sprawdź adres dostawy, a przed zatwierdzeniem paczki przejrzyj dostępne metody wysyłki, opcje pakowania i ubezpieczenia.", ["Adres dostawy i wybrane produkty", "Opcje pakowania i usług"]],
+      ["Sprawdź i opłać szacunkowy koszt wysyłki", "Na stronie płatności za wysyłkę sprawdź łączny koszt paczki. Przed wyborem metody płatności zweryfikuj warunki użycia ewentualnego kuponu.", ["Podsumowanie wysyłki i metody płatności"]],
+      ["Sprawdź końcowy koszt zapakowanej paczki", "Po zapakowaniu otwórz szczegóły przesyłki. Porównaj końcową opłatę z kwotą wpłaconą wcześniej i postępuj zgodnie z rozliczeniem widocznym na koncie.", ["Zestawienie kosztów zapakowanej paczki"]],
+      ["Znajdź dane do śledzenia paczki", "Po nadaniu znajdź paczkę na liście przesyłek lub listów przewozowych. Otwórz dane śledzenia, aby sprawdzać aktualizacje przewoźnika.", ["Lista przesyłek ze statusem paczki"]]
+    ]
+  }
+}

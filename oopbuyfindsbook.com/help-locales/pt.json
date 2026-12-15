@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Perguntas frequentes sobre o Oopbuy Finds Book",
+  "faq": [
+    ["Encontrar produtos", [
+      ["O que encontro na planilha de produtos da Oopbuy?", "O catálogo organiza os produtos da Weidian em dez categorias, de tênis e roupas a bolsas, perfumes e acessórios. Abra a ficha do produto para ver o preço indicado, as fotos disponíveis e o ID do item na Weidian."],
+      ["Posso pesquisar pelo link da Weidian ou pelo ID do produto?", "Sim. Cole o link completo do produto na Weidian ou digite apenas o ID numérico. Por exemplo, 7917334249 retorna a bolsa transversal para celular com franjas. Você também pode pesquisar pelo nome do produto em inglês."],
+      ["Como vejo uma categoria ou comparo os preços?", "Selecione um dos dez ícones de categoria na página inicial ou abra Categorias para ver o que cada seção reúne. Na página da categoria, ordene os produtos por preço para comparar itens semelhantes."],
+      ["O que faço se o produto não aparecer na pesquisa?", "Tente usar um nome mais curto ou o ID exato do produto na Weidian. A pesquisa abrange os produtos deste catálogo. Um anúncio pode continuar disponível na Weidian mesmo sem aparecer aqui."]
+    ]],
+    ["Comprar pela Oopbuy", [
+      ["Onde faço o pedido de um produto?", "Abra a página do produto neste site e selecione Comprar pela Oopbuy. Você verá o anúncio correspondente da Weidian na Oopbuy. Confira o modelo, o tamanho e a quantidade antes de enviar o pedido."],
+      ["O que acontece quando troco a moeda?", "O menu de moedas converte os preços de referência do catálogo para facilitar a comparação. Na hora de pagar, confira na Oopbuy o preço atual, as moedas aceitas e o total a pagar."],
+      ["O que está incluído no preço mostrado na ficha do produto?", "A ficha mostra um preço de referência do produto. Confira na Oopbuy a taxa de entrega do vendedor e as demais cobranças. O frete internacional é calculado depois, ao criar um pacote com os produtos que já chegaram ao armazém."],
+      ["Preciso de uma conta na Oopbuy para navegar ou comprar?", "Você pode navegar no catálogo e abrir as páginas dos produtos sem conta. Para fazer um pedido ou gerenciar produtos no armazém e pacotes, entre na sua conta da Oopbuy ou selecione Cadastre-se na Oopbuy."]
+    ]],
+    ["Controle de qualidade e entrega", [
+      ["Onde vejo as fotos de inspeção do produto que encomendei?", "Depois que o item chegar ao armazém, abra Meu armazém (My Warehouse) na Oopbuy e consulte as fotos do seu pedido. Confira a cor, as marcações de tamanho e o estado aparente. As fotos de referência deste catálogo são exemplos e podem mostrar outra unidade."],
+      ["Posso juntar produtos de pedidos diferentes?", "Aguarde até que todos os produtos que você quer enviar juntos cheguem ao armazém. Selecione-os em Meu armazém (My Warehouse). Confira o endereço, a modalidade de envio e as opções de embalagem antes de solicitar o envio em um único pacote."],
+      ["Por que o frete final pode ser diferente da estimativa?", "A primeira cotação de frete é uma estimativa. Depois que o pacote for embalado e medido, consulte o registro do envio na Oopbuy para ver o valor atualizado ou o ajuste."],
+      ["Como acompanho um pacote depois que ele é enviado?", "Abra o registro do envio ou do conhecimento de transporte na sua conta da Oopbuy. Consulte os dados de rastreamento e acompanhe as atualizações da transportadora."]
+    ]]
+  ],
+  "guide": {
+    "title": "Como comprar pela Oopbuy",
+    "intro": "Siga 11 passos, do cadastro ao rastreamento do pacote. Selecione uma imagem para ver a captura de tela completa.",
+    "source": "Capturas de tela do tutorial oficial da Oopbuy.",
+    "photo": "Captura de tela do guia",
+    "enlargedPhoto": "Captura de tela ampliada",
+    "fullImage": "Abrir imagem em tamanho original",
+    "close": "Fechar",
+    "enlarge": "Ampliar imagem: {label}",
+    "steps": [
+      ["Crie sua conta na Oopbuy", "Selecione Cadastre-se na Oopbuy. No formulário, escolha sua região, informe seu e-mail e crie uma senha. Siga as instruções de verificação exibidas na página.", ["Formulário de cadastro da Oopbuy"]],
+      ["Confira os cupons disponíveis", "Se a Oopbuy oferecer um cupom de boas-vindas, abra a oferta e confira o valor mínimo da compra, a validade e se o desconto vale para produtos ou frete.", ["Janela do cupom de boas-vindas"]],
+      ["Encontre o produto", "Copie o link do produto na Weidian, cole-o na barra de pesquisa da Oopbuy e abra o anúncio correspondente. O botão Comprar pela Oopbuy nas fichas deste site abre o produto diretamente.", ["Barra de pesquisa da página inicial da Oopbuy"]],
+      ["Selecione o modelo, o tamanho e a quantidade", "Confira se o anúncio corresponde ao produto desejado. Escolha a variação e a quantidade, consulte a tabela de tamanhos do vendedor e selecione a opção de adicionar ao carrinho ou finalizar a compra.", ["Opções do produto e botões de compra"]],
+      ["Revise o pedido e pague pelo produto", "Confira o produto, as opções escolhidas e os valores exibidos na finalização da compra. Confira o total antes de escolher a forma de pagamento na Oopbuy.", ["Revisão do pedido e finalização da compra"]],
+      ["Consulte o pedido depois do pagamento", "Abra a lista de pedidos na página de confirmação do pagamento. Selecione o pedido para acompanhar a compra e a entrega ao armazém.", ["Confirmação do pagamento e consulta de pedidos"]],
+      ["Confira as fotos de inspeção do armazém", "Após a chegada do produto, abra Meu armazém (My Warehouse) e amplie as fotos de inspeção. Confira se o produto corresponde à variação escolhida. Se encontrar algum problema, entre em contato com a Oopbuy antes de incluir o item no pacote.", ["Produto no armazém com a foto de inspeção ampliada"]],
+      ["Crie o pacote para envio internacional", "Selecione os produtos do armazém que serão enviados juntos. Confira o endereço e revise a modalidade de envio, as opções de embalagem e o seguro antes de solicitar o envio.", ["Endereço de entrega e produtos selecionados", "Opções de embalagem e serviços"]],
+      ["Confira e pague o frete estimado", "Confira o valor total do pacote na página de pagamento do frete. Antes de escolher a forma de pagamento, verifique as condições dos cupons que pretende usar.", ["Pagamento do frete e formas de pagamento"]],
+      ["Confira o custo final do pacote embalado", "Abra o registro do envio após a embalagem. Compare a cobrança final com o valor pago antecipadamente e siga as instruções de ajuste exibidas na sua conta.", ["Detalhamento do frete após a embalagem"]],
+      ["Encontre os dados de rastreamento", "Depois que o pacote for enviado, abra o registro correspondente na lista de envios ou de conhecimentos de transporte. Use os dados de rastreamento para acompanhar as atualizações da transportadora.", ["Lista de envios com o status dos pacotes"]]
+    ]
+  }
+}

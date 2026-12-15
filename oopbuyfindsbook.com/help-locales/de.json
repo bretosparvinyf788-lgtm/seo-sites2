@@ -1,0 +1,158 @@
+{
+  "faqTitle": "Häufige Fragen zu Oopbuy Finds Book",
+  "faq": [
+    [
+      "Produkte finden",
+      [
+        [
+          "Was finde ich in der Oopbuy-Produkttabelle?",
+          "Der Katalog gliedert Weidian-Produkte in zehn Kategorien, von Sneakern und Kleidung bis hin zu Taschen, Düften und Accessoires. Öffne eine Produktkarte, um den angegebenen Preis, die verfügbaren Fotos und die Weidian-Artikelnummer zu sehen."
+        ],
+        [
+          "Kann ich mit einem Weidian-Link oder einer Artikelnummer suchen?",
+          "Füge den vollständigen Weidian-Produktlink ein oder gib nur die Ziffern ein. Mit 7917334249 findest du zum Beispiel die Umhängetasche fürs Handy mit Quaste. Du kannst auch nach dem englischen Produktnamen suchen."
+        ],
+        [
+          "Wie durchsuche ich eine Kategorie und vergleiche Preise?",
+          "Wähle eines der zehn Kategoriesymbole auf der Startseite oder öffne „Kategorien“, um die Beschreibung der einzelnen Bereiche zu lesen. Auf der Kategorieseite kannst du die Angebote nach Preis sortieren und miteinander vergleichen."
+        ],
+        [
+          "Was kann ich tun, wenn der Artikel in der Suche fehlt?",
+          "Versuche es mit einem kürzeren Produktnamen oder der genauen Weidian-Artikelnummer. Die Suche erfasst die Artikel in diesem Katalog. Auf Weidian kann ein Angebot auch dann existieren, wenn es hier nicht angezeigt wird."
+        ]
+      ]
+    ],
+    [
+      "Über Oopbuy bestellen",
+      [
+        [
+          "Wo bestelle ich einen Artikel aus dem Katalog?",
+          "Öffne hier die Produktdetailseite und wähle „Bei Oopbuy kaufen“. So gelangst du zum entsprechenden Weidian-Artikel auf Oopbuy und kannst Variante, Größe und Menge vor dem Bestellen prüfen."
+        ],
+        [
+          "Was passiert, wenn ich die Währung wechsle?",
+          "Über das Währungsmenü kannst du die Richtpreise für den Vergleich umrechnen. Den aktuellen Produktpreis, die verfügbare Zahlungswährung und den fälligen Betrag siehst du an der Kasse bei Oopbuy."
+        ],
+        [
+          "Was ist im Preis auf der Produktkarte enthalten?",
+          "Die Karte zeigt einen Richtpreis für den Artikel. Prüfe die Versandkosten des Verkäufers und weitere Gebühren an der Kasse bei Oopbuy. Der internationale Versand wird später berechnet, wenn du aus den eingelagerten Artikeln ein Paket zusammenstellst."
+        ],
+        [
+          "Brauche ich zum Stöbern oder Kaufen ein Oopbuy-Konto?",
+          "Du kannst den Katalog und die Produktdetails ohne Konto ansehen. Um zu bestellen oder Lagerartikel und Pakete zu verwalten, melde dich bei Oopbuy an oder registriere dich über „Join Oopbuy“."
+        ]
+      ]
+    ],
+    [
+      "Qualitätskontrolle und Lieferung",
+      [
+        [
+          "Wo finde ich die Prüffotos zu meinem bestellten Artikel?",
+          "Sobald der Artikel im Lager eingegangen ist, öffne bei Oopbuy „My Warehouse“ und sieh dir die Fotos zu deiner Bestellung an. Vergleiche Farbe, Größenangaben und sichtbaren Zustand. Die Referenzfotos im Katalog sind Beispiele und können ein anderes Exemplar zeigen."
+        ],
+        [
+          "Kann ich Artikel aus mehreren Bestellungen zusammen verschicken?",
+          "Warte, bis alle gewünschten Artikel im Lager eingegangen sind. Wähle sie unter „My Warehouse“ aus und prüfe Adresse, Versandroute und Verpackungsoptionen, bevor du ein gemeinsames Paket zur Versendung anmeldest."
+        ],
+        [
+          "Warum können die endgültigen Versandkosten vom Schätzwert abweichen?",
+          "Das erste Versandangebot ist eine Schätzung. Nach dem Verpacken und Vermessen findest du den aktualisierten Betrag oder die Differenz in den Sendungsdetails bei Oopbuy."
+        ],
+        [
+          "Wie kann ich mein Paket nach dem Versand verfolgen?",
+          "Öffne nach dem Versand die Sendung oder den Frachtbrief in deinem Oopbuy-Konto. Über die dortigen Sendungsdaten kannst du den Status des Pakets beim Zusteller verfolgen."
+        ]
+      ]
+    ]
+  ],
+  "guide": {
+    "title": "So bestellst du bei Oopbuy",
+    "intro": "In elf Schritten von der Registrierung bis zur Sendungsverfolgung. Wähle ein Bild aus, um den vollständigen Screenshot anzusehen.",
+    "source": "Screenshots aus der offiziellen Anleitung von Oopbuy.",
+    "photo": "Screenshot aus der Anleitung",
+    "enlargedPhoto": "Vergrößerter Screenshot",
+    "fullImage": "Screenshot in Originalgröße öffnen",
+    "close": "Schließen",
+    "enlarge": "Screenshot vergrößern ({label})",
+    "steps": [
+      [
+        "Oopbuy-Konto erstellen",
+        "Öffne „Join Oopbuy“. Wähle im Registrierungsformular deine Region, gib deine E-Mail-Adresse ein und lege ein Passwort fest. Führe die auf der Seite angezeigte Verifizierung durch.",
+        [
+          "Registrierungsformular bei Oopbuy"
+        ]
+      ],
+      [
+        "Verfügbare Gutscheine prüfen",
+        "Wenn Oopbuy dir einen Willkommensgutschein anbietet, öffne ihn und prüfe den Mindestbestellwert, das Ablaufdatum und ob der Gutschein für Artikel oder Versandkosten gilt.",
+        [
+          "Fenster mit dem Willkommensgutschein"
+        ]
+      ],
+      [
+        "Produkt finden",
+        "Kopiere den Weidian-Produktlink, füge ihn in das Suchfeld von Oopbuy ein und öffne das passende Angebot. Über „Bei Oopbuy kaufen“ auf unseren Produktseiten gelangst du direkt zum Artikel.",
+        [
+          "Suchfeld auf der Oopbuy-Startseite"
+        ]
+      ],
+      [
+        "Variante, Größe und Menge auswählen",
+        "Prüfe, ob das Angebot dem gewünschten Artikel entspricht. Wähle die richtige Variante und Menge, sieh in die Größentabelle des Verkäufers und lege den Artikel anschließend in den Warenkorb oder gehe zur Kasse.",
+        [
+          "Produktoptionen und Bestellschaltflächen"
+        ]
+      ],
+      [
+        "Bestellung prüfen und bezahlen",
+        "Prüfe den Artikel, die gewählten Optionen und die an der Kasse aufgeführten Kosten. Kontrolliere den Gesamtbetrag und wähle dann bei Oopbuy deine Zahlungsmethode.",
+        [
+          "Bestellübersicht und Kasse für den Artikel"
+        ]
+      ],
+      [
+        "Bestellung nach der Zahlung öffnen",
+        "Rufe über die Zahlungsbestätigung die Bestellliste auf. In den Details der jeweiligen Bestellung siehst du, wie weit der Einkauf und die Lieferung ans Lager fortgeschritten sind.",
+        [
+          "Zahlungsbestätigung und Zugang zur Bestellliste"
+        ]
+      ],
+      [
+        "Prüffotos aus dem Lager ansehen",
+        "Sobald der Artikel eingelagert ist, öffne „My Warehouse“ und vergrößere seine Prüffotos. Vergleiche das Aussehen mit der gewählten Variante. Wende dich bei Problemen an Oopbuy, bevor du den Artikel in ein Paket aufnimmst.",
+        [
+          "Lagerartikel mit geöffnetem Prüffoto"
+        ]
+      ],
+      [
+        "Internationales Paket erstellen",
+        "Wähle die eingelagerten Artikel, die du zusammen verschicken möchtest. Prüfe die Lieferadresse und sieh dir die verfügbaren Versandoptionen, Verpackungsvarianten und Versicherungen an, bevor du den Paketversand beantragst.",
+        [
+          "Lieferadresse und ausgewählte Artikel",
+          "Verpackungs- und Serviceoptionen"
+        ]
+      ],
+      [
+        "Geschätzte Versandkosten prüfen und bezahlen",
+        "Prüfe den Gesamtbetrag auf der Zahlungsseite für den Versand und lies gegebenenfalls die Gutscheinbedingungen, bevor du eine Zahlungsmethode auswählst.",
+        [
+          "Versandabrechnung und Zahlungsmethoden"
+        ]
+      ],
+      [
+        "Endgültige Versandkosten des verpackten Pakets prüfen",
+        "Öffne nach dem Verpacken die Sendungsdetails. Vergleiche den endgültigen Betrag mit der Vorauszahlung und folge den Hinweisen zur Abrechnung in deinem Konto.",
+        [
+          "Kostenübersicht für das verpackte Paket"
+        ]
+      ],
+      [
+        "Sendungsverfolgung aufrufen",
+        "Öffne nach dem Versand das Paket in der Sendungs- oder Frachtbriefliste. Über die Sendungsdaten kannst du die Aktualisierungen des Zustellers verfolgen.",
+        [
+          "Sendungsliste mit Paketstatus"
+        ]
+      ]
+    ]
+  }
+}

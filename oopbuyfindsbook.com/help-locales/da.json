@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Ofte stillede spørgsmål om Oopbuy Finds Book",
+  "faq": [
+    ["Find produkter", [
+      ["Hvad kan jeg finde i Oopbuys produktliste?", "Kataloget samler varer fra Weidian i ti kategorier, fra sneakers og tøj til tasker, parfume og tilbehør. Åbn et produktkort for at se den viste pris, de tilgængelige billeder og varens Weidian-id."],
+      ["Kan jeg søge med et Weidian-link eller et vare-id?", "Indsæt hele produktlinket fra Weidian, eller indtast kun cifrene i varens id. Søg for eksempel på 7917334249 for at finde mobiltasken med skulderrem og kvast. Du kan også søge på produktets engelske navn."],
+      ["Hvordan gennemser jeg en kategori eller sammenligner priser?", "Vælg et af de ti kategoriikoner på forsiden, eller åbn Kategorier for at læse, hvad hver kategori indeholder. På kategorisiden kan du sortere efter pris og sammenligne varer i samme kategori."],
+      ["Hvad gør jeg, hvis min vare ikke vises i søgeresultaterne?", "Prøv et kortere produktnavn eller varens nøjagtige Weidian-id. Søgningen omfatter varerne i dette katalog. En vare kan stadig være på Weidian, selv om den ikke vises her."]
+    ]],
+    ["Bestil gennem Oopbuy", [
+      ["Hvor bestiller jeg en vare, jeg har fundet?", "Åbn produktets side her, og vælg ”Køb på Oopbuy”. Det åbner den tilsvarende Weidian-vare hos Oopbuy, hvor du kan kontrollere model, størrelse og antal, før du afgiver bestillingen."],
+      ["Hvad sker der, når jeg skifter valuta?", "Valutamenuen omregner katalogets vejledende priser, så det er lettere at sammenligne varer. Se den aktuelle varepris, de tilgængelige betalingsvalutaer og det beløb, du skal betale, i Oopbuys kasse."],
+      ["Hvad dækker priserne på produktkortene?", "Kortet viser en vejledende varepris. Tjek sælgerens fragt og eventuelle øvrige gebyrer hos Oopbuy. International fragt håndteres senere, når du opretter en pakke med varer fra lageret."],
+      ["Skal jeg have en Oopbuy-konto for at kigge eller købe?", "Du kan se kataloget og åbne produktsider uden en konto. Log ind på Oopbuy, eller brug tilmeldingsknappen til at oprette en konto, hvis du vil bestille eller håndtere lagervarer og pakker."]
+    ]],
+    ["Kvalitetskontrol og levering", [
+      ["Hvor ser jeg billeder fra kvalitetskontrollen af min vare?", "Når varen er modtaget på lageret, skal du åbne My Warehouse hos Oopbuy og se de billeder, der hører til din ordre. Tjek farve, størrelsesmærkning og varens synlige stand. Katalogets referencebilleder er eksempler og kan vise et andet eksemplar."],
+      ["Kan jeg samle varer fra flere ordrer i samme pakke?", "Vent, til alle de varer, du vil sende sammen, er på lageret. Vælg dem i My Warehouse, og tjek adresse, fragtrute og emballagemuligheder, før du indsender én samlet pakke."],
+      ["Hvorfor kan den endelige fragtpris afvige fra overslaget?", "Den første fragtpris er et overslag. Når pakken er pakket og målt, kan du se det opdaterede beløb eller reguleringen i forsendelsesoplysningerne på Oopbuy."],
+      ["Hvordan sporer jeg en pakke efter afsendelse?", "Åbn forsendelsen eller fragtbrevet på din Oopbuy-konto efter afsendelse. Find sporingsoplysningerne, og følg transportørens opdateringer for pakken."]
+    ]]
+  ],
+  "guide": {
+    "title": "Sådan bestiller du hos Oopbuy",
+    "intro": "Følg 11 trin fra oprettelse af konto til sporing af pakken. Vælg et billede for at se hele skærmbilledet i større format.",
+    "source": "Skærmbilleder fra Oopbuys officielle guide.",
+    "photo": "Skærmbillede fra guiden",
+    "enlargedPhoto": "Forstørret skærmbillede",
+    "fullImage": "Åbn billedet i fuld størrelse",
+    "close": "Luk",
+    "enlarge": "Forstør {label}",
+    "steps": [
+      ["Opret din Oopbuy-konto", "Vælg knappen til at oprette en Oopbuy-konto. Vælg din region i formularen, indtast din e-mailadresse, og opret en adgangskode. Gennemfør eventuel bekræftelse vist på siden.", ["Oopbuys tilmeldingsformular"]],
+      ["Tjek tilgængelige rabatkuponer", "Hvis Oopbuy tilbyder en velkomstkupon, skal du åbne den og tjekke minimumsbeløb, udløbsdato og om den gælder varer eller fragt.", ["Vinduet med velkomstkuponen"]],
+      ["Find varen", "Kopiér et produktlink fra Weidian, indsæt det i Oopbuys søgefelt, og åbn den tilsvarende vare. På vores produktsider kan du også vælge ”Køb på Oopbuy” for at åbne varen direkte.", ["Søgefeltet på Oopbuys forside"]],
+      ["Vælg model, størrelse og antal", "Tjek, at annoncen viser den ønskede vare. Vælg variant og antal, se sælgerens størrelsesguide, og læg varen i kurven eller gå til kassen.", ["Produktvalg og bestillingsknapper"]],
+      ["Gennemgå og betal for varen", "Gennemgå varen, dine valg og de omkostninger, der fremgår i kassen. Kontrollér det samlede beløb, før du vælger betalingsmetode hos Oopbuy.", ["Ordreoversigt og betaling for varen"]],
+      ["Åbn din ordre efter betaling", "Gå til ordrelisten fra betalingsbekræftelsen. Brug den relevante ordre til at følge indkøbet og leveringen til lageret.", ["Betalingsbekræftelse og adgang til ordren"]],
+      ["Gennemgå lagerets kvalitetsbilleder", "Når varen er på lageret, skal du åbne My Warehouse og forstørre varens kvalitetsbilleder. Sammenlign udseendet med den valgte variant. Kontakt Oopbuy, hvis noget er galt, før du lægger varen i en pakke.", ["Lagervare med et forstørret billede fra kvalitetskontrollen"]],
+      ["Opret en pakke til international fragt", "Vælg de lagervarer, der skal sendes sammen. Kontrollér leveringsadressen og gennemgå de tilgængelige fragtruter, emballagemuligheder og forsikring, før du indsender pakken.", ["Leveringsadresse og valgte varer", "Valg af emballage og tjenester"]],
+      ["Tjek og betal den anslåede fragt", "Gennemgå pakkens samlede pris i fragtkassen, og tjek vilkårene for eventuelle kuponer, før du vælger betalingsmetode.", ["Fragtkasse og betalingsmetoder"]],
+      ["Se den endelige fragtpris for den pakkede forsendelse", "Åbn forsendelsesoplysningerne, når pakken er færdigpakket. Sammenlign den endelige pris med det forudbetalte beløb, og følg afregningen på din konto.", ["Oversigt over omkostninger for den færdigpakkede forsendelse"]],
+      ["Find pakkens sporingsoplysninger", "Åbn pakken i listen over forsendelser eller fragtbreve efter afsendelse. Brug sporingsoplysningerne til at følge transportørens opdateringer.", ["Forsendelsesliste med pakkestatus"]]
+    ]
+  }
+}

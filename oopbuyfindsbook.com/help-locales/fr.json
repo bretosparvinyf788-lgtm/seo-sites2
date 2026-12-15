@@ -1,0 +1,158 @@
+{
+  "faqTitle": "Questions fréquentes sur Oopbuy Finds Book",
+  "faq": [
+    [
+      "Trouver des produits",
+      [
+        [
+          "Que trouve-t-on dans le tableau de produits Oopbuy ?",
+          "Le catalogue répartit les articles Weidian en dix catégories, des baskets et vêtements aux sacs, parfums et accessoires. Ouvrez une fiche pour voir le prix indiqué, les photos disponibles et la référence de l’article sur Weidian."
+        ],
+        [
+          "Puis-je chercher un article avec son lien ou sa référence Weidian ?",
+          "Collez le lien Weidian complet ou saisissez simplement le numéro de l’article. La référence 7917334249 permet par exemple de retrouver le sac bandoulière pour téléphone à pompon. Vous pouvez aussi chercher le nom du produit en anglais."
+        ],
+        [
+          "Comment parcourir une catégorie et comparer les prix ?",
+          "Sélectionnez l’une des dix icônes sur la page d’accueil ou ouvrez « Catégories » pour voir ce que contient chaque rubrique. Dans une catégorie, triez les articles par prix pour comparer les offres similaires."
+        ],
+        [
+          "Que faire si la recherche ne trouve pas mon article ?",
+          "Essayez un nom plus court ou la référence Weidian exacte. La recherche porte sur les articles répertoriés dans ce catalogue. Une annonce peut être disponible sur Weidian sans apparaître ici."
+        ]
+      ]
+    ],
+    [
+      "Commander sur Oopbuy",
+      [
+        [
+          "Où puis-je commander un produit du catalogue ?",
+          "Ouvrez sa fiche ici et sélectionnez « Acheter sur Oopbuy ». Le bouton ouvre l’article Weidian correspondant sur Oopbuy, où vous pourrez vérifier la variante, la taille et la quantité avant de commander."
+        ],
+        [
+          "Que se passe-t-il si je change de devise ?",
+          "Le menu des devises convertit les prix indicatifs du catalogue pour faciliter la comparaison. Vérifiez le prix actuel de l’article, la devise de paiement disponible et la somme à régler au moment de payer sur Oopbuy."
+        ],
+        [
+          "Que comprennent les prix affichés sur les fiches ?",
+          "Le prix affiché est celui de l’article à titre indicatif. Sur Oopbuy, vérifiez les frais de livraison du vendeur et les autres frais au moment du paiement. L’expédition internationale se règle plus tard, lorsque vous préparez un colis avec les articles en entrepôt."
+        ],
+        [
+          "Faut-il un compte Oopbuy pour consulter le catalogue ou acheter ?",
+          "Vous pouvez consulter le catalogue et les fiches produit sans compte Oopbuy. Pour commander et gérer les articles en entrepôt ou les colis, connectez-vous à Oopbuy ou créez un compte via « Join Oopbuy »."
+        ]
+      ]
+    ],
+    [
+      "Contrôle qualité et livraison",
+      [
+        [
+          "Où voir les photos de contrôle qualité de l’article commandé ?",
+          "À la réception de l’article, ouvrez « My Warehouse » sur Oopbuy et consultez les photos jointes à votre commande. Vérifiez la couleur, les indications de taille et l’état visible. Les photos du catalogue sont des exemples et peuvent montrer un autre exemplaire."
+        ],
+        [
+          "Puis-je regrouper des articles de plusieurs commandes ?",
+          "Attendez que tous les articles à expédier ensemble soient arrivés à l’entrepôt. Sélectionnez-les dans « My Warehouse », puis vérifiez l’adresse, le mode d’expédition et les options d’emballage avant de valider l’envoi d’un seul colis."
+        ],
+        [
+          "Pourquoi les frais d’expédition finaux peuvent-ils différer de l’estimation ?",
+          "Le premier tarif est une estimation. Une fois le colis emballé et mesuré, consultez le montant actualisé ou le montant de la régularisation dans les détails de l’envoi sur Oopbuy."
+        ],
+        [
+          "Comment suivre un colis après son expédition ?",
+          "Après l’envoi, ouvrez la fiche du colis ou le bordereau de transport dans votre compte Oopbuy. Les informations de suivi vous permettent de consulter les mises à jour du transporteur pour ce colis."
+        ]
+      ]
+    ]
+  ],
+  "guide": {
+    "title": "Comment commander sur Oopbuy",
+    "intro": "Onze étapes, de la création du compte au suivi du colis. Sélectionnez une image pour afficher la capture d’écran dans son intégralité.",
+    "source": "Captures d’écran issues du guide officiel d’Oopbuy.",
+    "photo": "Capture d’écran du guide",
+    "enlargedPhoto": "Capture d’écran agrandie",
+    "fullImage": "Ouvrir la capture en taille réelle",
+    "close": "Fermer",
+    "enlarge": "Agrandir la capture « {label} »",
+    "steps": [
+      [
+        "Créer un compte Oopbuy",
+        "Ouvrez « Join Oopbuy ». Dans le formulaire, sélectionnez votre région, saisissez votre adresse e-mail et créez un mot de passe. Suivez les éventuelles instructions de vérification à l’écran.",
+        [
+          "Formulaire d’inscription sur Oopbuy"
+        ]
+      ],
+      [
+        "Vérifier les coupons disponibles",
+        "Si Oopbuy propose un coupon de bienvenue, ouvrez-le pour vérifier le minimum d’achat, la date d’expiration et si la réduction s’applique aux articles ou à l’expédition.",
+        [
+          "Fenêtre du coupon de bienvenue"
+        ]
+      ],
+      [
+        "Trouver le produit",
+        "Copiez le lien de l’article Weidian, collez-le dans la barre de recherche d’Oopbuy et ouvrez l’annonce correspondante. Le bouton « Acheter sur Oopbuy » sur nos fiches ouvre directement l’article.",
+        [
+          "Barre de recherche sur la page d’accueil d’Oopbuy"
+        ]
+      ],
+      [
+        "Choisir la variante, la taille et la quantité",
+        "Vérifiez que l’annonce correspond à l’article voulu. Sélectionnez la variante et la quantité, consultez le guide des tailles du vendeur, puis ajoutez l’article au panier ou passez au paiement.",
+        [
+          "Options du produit et boutons de commande"
+        ]
+      ],
+      [
+        "Vérifier et payer la commande",
+        "Vérifiez l’article, les options sélectionnées et les frais affichés à l’écran. Contrôlez le total avant de choisir votre moyen de paiement sur Oopbuy.",
+        [
+          "Récapitulatif de la commande et paiement"
+        ]
+      ],
+      [
+        "Ouvrir la commande après le paiement",
+        "Depuis la confirmation de paiement, ouvrez la liste des commandes. Consultez les détails de la commande pour suivre l’achat et la livraison à l’entrepôt.",
+        [
+          "Confirmation de paiement et accès à la liste des commandes"
+        ]
+      ],
+      [
+        "Examiner les photos de contrôle qualité",
+        "Après l’arrivée de l’article à l’entrepôt, ouvrez « My Warehouse » et agrandissez ses photos de contrôle qualité. Comparez son apparence à celle de la variante choisie. En cas de problème, contactez Oopbuy avant de mettre l’article dans un colis.",
+        [
+          "Article en entrepôt et photo de contrôle qualité agrandie"
+        ]
+      ],
+      [
+        "Préparer un colis international",
+        "Sélectionnez les articles en entrepôt que vous souhaitez expédier ensemble. Vérifiez l’adresse de livraison, puis examinez les modes d’expédition disponibles, l’emballage et l’assurance avant de valider l’envoi.",
+        [
+          "Adresse de livraison et articles sélectionnés",
+          "Options d’emballage et de services"
+        ]
+      ],
+      [
+        "Vérifier et payer les frais d’expédition estimés",
+        "Vérifiez le total sur la page de paiement de l’expédition et les conditions des éventuels coupons avant de choisir un moyen de paiement.",
+        [
+          "Paiement de l’expédition et moyens de paiement"
+        ]
+      ],
+      [
+        "Consulter le coût final du colis emballé",
+        "Une fois le colis emballé, ouvrez les détails de l’envoi. Comparez le coût final à la somme déjà payée et suivez les indications de régularisation affichées dans votre compte.",
+        [
+          "Détail des frais du colis emballé"
+        ]
+      ],
+      [
+        "Retrouver les informations de suivi",
+        "Après le départ du colis, ouvrez sa fiche dans la liste des envois ou des bordereaux. Les informations de suivi vous permettent de consulter les mises à jour du transporteur.",
+        [
+          "Liste des envois et état du colis"
+        ]
+      ]
+    ]
+  }
+}

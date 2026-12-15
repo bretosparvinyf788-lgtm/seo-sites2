@@ -1,0 +1,158 @@
+{
+  "faqTitle": "Preguntas frecuentes sobre Oopbuy Finds Book",
+  "faq": [
+    [
+      "Buscar productos",
+      [
+        [
+          "¿Qué puedo encontrar en la hoja de productos de Oopbuy?",
+          "El catálogo organiza los productos de Weidian en diez categorías, desde zapatillas y ropa hasta bolsos, perfumes y accesorios. Abre una ficha para ver el precio indicado, las fotos disponibles y el identificador del artículo en Weidian."
+        ],
+        [
+          "¿Puedo buscar con un enlace o un identificador de Weidian?",
+          "Pega el enlace completo del producto en Weidian o escribe solo los dígitos del identificador. Por ejemplo, con 7917334249 encontrarás el bolso bandolera para móvil con borla. También puedes buscar por el nombre del producto en inglés."
+        ],
+        [
+          "¿Cómo puedo explorar una categoría y comparar los precios?",
+          "Elige uno de los diez iconos de la página de inicio o abre «Categorías» para leer la descripción de cada sección. En la página de la categoría, ordena los artículos por precio para compararlos."
+        ],
+        [
+          "¿Qué hago si no aparece el producto que busco?",
+          "Prueba con un nombre más corto o con el identificador exacto en Weidian. La búsqueda abarca los productos de este catálogo. Un anuncio puede seguir disponible en Weidian aunque no aparezca aquí."
+        ]
+      ]
+    ],
+    [
+      "Comprar a través de Oopbuy",
+      [
+        [
+          "¿Dónde hago el pedido de un producto del catálogo?",
+          "Abre aquí la ficha del producto y selecciona «Comprar en Oopbuy». Se abrirá el artículo correspondiente de Weidian en Oopbuy, donde podrás verificar la variante, la talla y la cantidad antes de enviar el pedido."
+        ],
+        [
+          "¿Qué ocurre al cambiar de moneda?",
+          "El menú de monedas convierte los precios de referencia del catálogo para que puedas compararlos. Al pagar en Oopbuy, comprueba el precio actual del artículo, la moneda de pago disponible y el importe pendiente."
+        ],
+        [
+          "¿Qué incluyen los precios de las fichas de producto?",
+          "La ficha muestra el precio de referencia del artículo. Revisa en Oopbuy el coste del envío del vendedor y los demás cargos del pedido. El envío internacional se gestiona más tarde, al preparar un paquete con artículos del almacén."
+        ],
+        [
+          "¿Necesito una cuenta de Oopbuy para explorar el catálogo o comprar?",
+          "Puedes ver el catálogo y las fichas sin una cuenta. Para comprar y gestionar artículos del almacén o paquetes, inicia sesión en Oopbuy o regístrate con «Join Oopbuy»."
+        ]
+      ]
+    ],
+    [
+      "Control de calidad y entrega",
+      [
+        [
+          "¿Dónde puedo ver las fotos de control de calidad del artículo que pedí?",
+          "Cuando llegue el artículo al almacén, abre «My Warehouse» en Oopbuy y revisa las fotos adjuntas a tu pedido. Comprueba el color, las marcas de talla y el estado visible. Las fotos de referencia del catálogo son ejemplos y pueden mostrar otra unidad."
+        ],
+        [
+          "¿Puedo agrupar artículos de varios pedidos en un mismo paquete?",
+          "Espera a que todos los artículos que quieras enviar juntos lleguen al almacén. Selecciónalos en «My Warehouse» y revisa la dirección, la ruta de envío y las opciones de embalaje antes de confirmar un único paquete."
+        ],
+        [
+          "¿Por qué el coste final del envío puede ser distinto del estimado?",
+          "La primera cotización de envío es orientativa. Después de embalar y medir el paquete, consulta el importe actualizado o el ajuste en el registro de envío de Oopbuy."
+        ],
+        [
+          "¿Cómo hago el seguimiento de un paquete una vez enviado?",
+          "Abre el registro del envío o la guía de transporte en tu cuenta de Oopbuy. Los datos de seguimiento te permiten consultar las actualizaciones del transportista para ese paquete."
+        ]
+      ]
+    ]
+  ],
+  "guide": {
+    "title": "Cómo hacer un pedido en Oopbuy",
+    "intro": "Sigue once pasos desde el registro hasta el seguimiento del paquete. Selecciona una imagen para ver la captura completa.",
+    "source": "Capturas del tutorial oficial de Oopbuy.",
+    "photo": "Captura de la guía",
+    "enlargedPhoto": "Captura ampliada",
+    "fullImage": "Abrir la captura a tamaño original",
+    "close": "Cerrar",
+    "enlarge": "Ampliar la captura «{label}»",
+    "steps": [
+      [
+        "Crea tu cuenta de Oopbuy",
+        "Abre «Join Oopbuy». En el formulario de registro, selecciona tu región, escribe tu correo electrónico y crea una contraseña. Completa las verificaciones que indique la página.",
+        [
+          "Formulario de registro de Oopbuy"
+        ]
+      ],
+      [
+        "Consulta los cupones disponibles",
+        "Si Oopbuy ofrece un cupón de bienvenida, ábrelo y comprueba el importe mínimo, la fecha de caducidad y si se aplica al producto o al envío.",
+        [
+          "Ventana del cupón de bienvenida"
+        ]
+      ],
+      [
+        "Busca el producto",
+        "Copia el enlace del artículo en Weidian, pégalo en la barra de búsqueda de Oopbuy y abre el anuncio correspondiente. El botón «Comprar en Oopbuy» de nuestras fichas abre directamente el artículo.",
+        [
+          "Barra de búsqueda en la página de inicio de Oopbuy"
+        ]
+      ],
+      [
+        "Selecciona la variante, la talla y la cantidad",
+        "Confirma que el anuncio coincide con el producto que querías. Elige la variante y la cantidad, consulta la guía de tallas del vendedor y añade el artículo al carrito o continúa al pago.",
+        [
+          "Opciones del producto y botones de pedido"
+        ]
+      ],
+      [
+        "Revisa el pedido y paga el artículo",
+        "Comprueba el artículo, las opciones seleccionadas y los cargos que figuran en la pantalla de pago. Confirma el total antes de elegir tu método de pago en Oopbuy.",
+        [
+          "Revisión del pedido y pantalla de pago"
+        ]
+      ],
+      [
+        "Abre el pedido después de pagar",
+        "En la página de confirmación del pago, abre la lista de pedidos. En los detalles del pedido podrás seguir la compra y la entrega del artículo al almacén.",
+        [
+          "Confirmación de pago y acceso a los pedidos"
+        ]
+      ],
+      [
+        "Revisa las fotos de control de calidad del almacén",
+        "Cuando el artículo esté en el almacén, abre «My Warehouse» y amplía sus fotos de control de calidad. Compara su aspecto con el de la variante que elegiste. Si ves algún problema, ponte en contacto con Oopbuy antes de incluirlo en un paquete.",
+        [
+          "Artículo del almacén con una foto de control de calidad ampliada"
+        ]
+      ],
+      [
+        "Prepara el paquete internacional",
+        "Selecciona los artículos del almacén que quieras enviar juntos. Comprueba la dirección de entrega y revisa la ruta de envío disponible, las opciones de embalaje y el seguro antes de confirmar el paquete.",
+        [
+          "Dirección del envío y artículos seleccionados",
+          "Opciones de embalaje y servicios"
+        ]
+      ],
+      [
+        "Revisa y paga el importe estimado del envío",
+        "Comprueba el total del paquete en la pantalla de pago del envío y revisa las condiciones de cualquier cupón antes de elegir un método de pago.",
+        [
+          "Pago del envío y métodos de pago"
+        ]
+      ],
+      [
+        "Consulta el coste final del paquete tras el embalaje",
+        "Abre el registro del envío cuando el paquete esté embalado. Compara el coste final con el importe anticipado y sigue las indicaciones de liquidación de tu cuenta.",
+        [
+          "Desglose del coste del paquete embalado"
+        ]
+      ],
+      [
+        "Encuentra los datos de seguimiento del paquete",
+        "Una vez enviado, abre el paquete en la lista de envíos o de guías de transporte. Consulta los datos de seguimiento para ver las novedades del transportista.",
+        [
+          "Lista de envíos con el estado de los paquetes"
+        ]
+      ]
+    ]
+  }
+}

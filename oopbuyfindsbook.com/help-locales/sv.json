@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Vanliga frågor om Oopbuy Finds Book",
+  "faq": [
+    ["Hitta produkter", [
+      ["Vad hittar jag i Oopbuys produktlista?", "Katalogen samlar produkter från Weidian i tio kategorier, från sneakers och kläder till väskor, parfymer och accessoarer. Öppna ett produktkort för att se det angivna priset, tillgängliga bilder och produktens Weidian-id."],
+      ["Kan jag söka med en Weidian-länk eller ett produkt-id?", "Klistra in hela Weidian-länken eller skriv bara siffrorna i produktens id. Sök till exempel på 7917334249 för att hitta mobilväskan med axelrem och tofs. Du kan också söka på produktens engelska namn."],
+      ["Hur bläddrar jag i en kategori och jämför priser?", "Välj en av de tio kategoriikonerna på startsidan eller öppna Kategorier för att läsa vad varje kategori innehåller. Sortera efter pris på kategorisidan för att jämföra produkter i samma kategori."],
+      ["Vad gör jag om produkten inte visas i sökresultaten?", "Prova ett kortare produktnamn eller produktens exakta Weidian-id. Sökningen omfattar de produkter som finns i den här katalogen. En produktannons kan fortfarande finnas på Weidian även om den inte visas här."]
+    ]],
+    ["Beställa via Oopbuy", [
+      ["Var beställer jag en produkt jag hittat?", "Öppna produktsidan här och välj ”Köp på Oopbuy”. Då öppnas motsvarande Weidian-produkt hos Oopbuy, där du kontrollerar modell, storlek och antal innan du skickar in beställningen."],
+      ["Vad händer när jag byter valuta?", "Valutamenyn räknar om katalogens vägledande priser så att du lättare kan jämföra dem. Kontrollera aktuellt produktpris, möjliga betalningsvalutor och beloppet som ska betalas i Oopbuys kassa."],
+      ["Vad ingår i priserna på produktkorten?", "Kortet visar ett vägledande produktpris. Kontrollera säljarens frakt och eventuella andra avgifter i Oopbuys kassa. Internationell frakt hanteras senare, när du skapar ett paket med varor som finns på lagret."],
+      ["Behöver jag ett Oopbuy-konto för att titta eller handla?", "Du kan bläddra i katalogen och öppna produktsidor utan konto. Logga in på Oopbuy eller välj registreringsknappen om du vill beställa eller hantera lagervaror och paket."]
+    ]],
+    ["Kvalitetskontroll och leverans", [
+      ["Var ser jag kvalitetskontrollens bilder av varan jag beställt?", "När varan har kommit fram, öppna My Warehouse på Oopbuy och titta på de bilder som hör till din beställning. Kontrollera färg, storleksmärkning och synligt skick. Referensbilderna i katalogen är exempel och kan visa ett annat exemplar."],
+      ["Kan jag skicka varor från olika beställningar i samma paket?", "Vänta tills alla varor du vill skicka tillsammans har kommit in på lagret. Markera dem i My Warehouse och kontrollera adress, fraktalternativ och förpackning innan du skickar in en gemensam paketbeställning."],
+      ["Varför kan den slutliga frakten skilja sig från uppskattningen?", "Det första fraktpriset är en uppskattning. När paketet har packats och mätts kan du se det uppdaterade beloppet eller justeringen i din försändelse på Oopbuy."],
+      ["Hur spårar jag ett paket som har skickats?", "Öppna försändelsen eller fraktsedeln i ditt Oopbuy-konto när paketet har skickats. Använd spårningsuppgifterna för att följa transportörens uppdateringar för just det paketet."]
+    ]]
+  ],
+  "guide": {
+    "title": "Så beställer du via Oopbuy",
+    "intro": "Följ 11 steg från registrering till paketspårning. Välj en bild för att se hela skärmbilden i större format.",
+    "source": "Skärmbilder från Oopbuys officiella guide.",
+    "photo": "Skärmbild från guiden",
+    "enlargedPhoto": "Förstorad skärmbild",
+    "fullImage": "Öppna bilden i originalstorlek",
+    "close": "Stäng",
+    "enlarge": "Förstora {label}",
+    "steps": [
+      ["Skapa ett konto hos Oopbuy", "Välj registreringsknappen för Oopbuy. Välj din region i formuläret, ange e-postadress och skapa ett lösenord. Slutför eventuell verifiering som visas på sidan.", ["Registreringsformuläret hos Oopbuy"]],
+      ["Kontrollera tillgängliga rabattkuponger", "Om Oopbuy erbjuder en välkomstrabatt, öppna kupongen och kontrollera minsta köpbelopp, sista giltighetsdag och om den gäller varor eller frakt.", ["Fönstret för välkomstrabatten"]],
+      ["Hitta produkten", "Kopiera en produktlänk från Weidian, klistra in den i Oopbuys sökfält och öppna den matchande produktannonsen. Du kan också välja ”Köp på Oopbuy” på produktens sida här för att öppna annonsen direkt.", ["Sökfältet på Oopbuys startsida"]],
+      ["Välj modell, storlek och antal", "Kontrollera att annonsen gäller rätt produkt. Välj variant och antal, titta på säljarens storleksguide och lägg sedan produkten i varukorgen eller gå till kassan.", ["Produktalternativ och beställningsknappar"]],
+      ["Kontrollera och betala för varan", "Granska produkten, de valda alternativen och avgifterna som visas i kassan. Kontrollera totalsumman innan du väljer betalningssätt på Oopbuy.", ["Orderöversikt och betalning för varan"]],
+      ["Öppna beställningen efter betalningen", "Gå till orderlistan från betalningsbekräftelsen. Öppna den aktuella beställningen för att följa inköpet och leveransen till lagret.", ["Betalningsbekräftelse och länk till orderlistan"]],
+      ["Granska bilderna från kvalitetskontrollen", "När varan registrerats på lagret, öppna My Warehouse och förstora varans kontrollbilder. Jämför utseendet med den variant du valde. Kontakta Oopbuy om något är fel innan du lägger varan i ett paket.", ["Lagervara med förstorad bild från kvalitetskontrollen"]],
+      ["Skapa ett paket för internationell frakt", "Välj lagervarorna du vill skicka tillsammans. Kontrollera leveransadressen och gå igenom frakttjänst, förpackningsalternativ och försäkring innan du skickar in paketbeställningen.", ["Leveransadress och valda varor", "Förpacknings- och tjänstealternativ"]],
+      ["Kontrollera och betala den beräknade frakten", "Granska paketets totala kostnad i fraktkassan och kontrollera villkoren för eventuella rabattkuponger innan du väljer betalningssätt.", ["Fraktkassa och betalningssätt"]],
+      ["Kontrollera slutpriset för det packade paketet", "Öppna försändelsen när paketet har packats. Jämför den slutliga kostnaden med det belopp du betalat i förskott och följ avräkningen som visas på ditt konto.", ["Kostnadsspecifikation för det packade paketet"]],
+      ["Hitta paketets spårningsuppgifter", "Öppna rätt paket i listan med försändelser eller fraktsedlar när det har skickats. Följ transportörens uppdateringar med hjälp av spårningsuppgifterna.", ["Försändelselista med paketstatus"]]
+    ]
+  }
+}

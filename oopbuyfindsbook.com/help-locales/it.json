@@ -1,0 +1,158 @@
+{
+  "faqTitle": "Domande frequenti su Oopbuy Finds Book",
+  "faq": [
+    [
+      "Trovare i prodotti",
+      [
+        [
+          "Che cosa posso trovare nel foglio prodotti di Oopbuy?",
+          "Il catalogo raggruppa i prodotti di Weidian in dieci categorie, dalle sneaker e dall’abbigliamento fino a borse, profumi e accessori. Apri una scheda prodotto per vedere il prezzo indicato, le foto disponibili e il codice articolo su Weidian."
+        ],
+        [
+          "Posso cercare con un link o un codice articolo di Weidian?",
+          "Incolla il link completo del prodotto su Weidian oppure inserisci solo le cifre del codice. Per esempio, cercando 7917334249 trovi la borsa a tracolla per cellulare con nappina. Puoi cercare anche usando il nome del prodotto in inglese."
+        ],
+        [
+          "Come esploro una categoria e confronto i prezzi?",
+          "Seleziona una delle dieci icone nella pagina iniziale oppure apri «Categorie» per leggere le descrizioni. Nella pagina della categoria, ordina gli articoli per prezzo per confrontare i prodotti simili."
+        ],
+        [
+          "Che cosa faccio se il mio articolo non compare nei risultati?",
+          "Prova un nome più breve o il codice esatto dell’articolo su Weidian. La ricerca copre i prodotti presenti in questo catalogo. Un annuncio può essere ancora disponibile su Weidian anche se qui non compare."
+        ]
+      ]
+    ],
+    [
+      "Ordinare tramite Oopbuy",
+      [
+        [
+          "Dove posso ordinare un prodotto del catalogo?",
+          "Apri la scheda del prodotto e seleziona «Acquista su Oopbuy». Si aprirà su Oopbuy l’articolo Weidian corrispondente, dove potrai verificare variante, taglia e quantità prima di inviare l’ordine."
+        ],
+        [
+          "Che cosa succede se cambio valuta?",
+          "Il menu delle valute converte i prezzi indicativi del catalogo per facilitare il confronto. Verifica il prezzo effettivo del prodotto, la valuta disponibile e l’importo dovuto nella schermata di pagamento di Oopbuy."
+        ],
+        [
+          "Che cosa comprendono i prezzi sulle schede prodotto?",
+          "La scheda indica il prezzo di riferimento del prodotto. Su Oopbuy, verifica le spese di consegna del venditore e gli altri costi al pagamento. La spedizione internazionale si gestisce poi, quando prepari un pacco con gli articoli in magazzino."
+        ],
+        [
+          "Mi serve un account Oopbuy per consultare il catalogo o fare un acquisto?",
+          "Puoi consultare il catalogo e le schede prodotto senza un account. Per ordinare e gestire gli articoli in magazzino o i pacchi, accedi a Oopbuy oppure registrati tramite «Join Oopbuy»."
+        ]
+      ]
+    ],
+    [
+      "Controllo qualità e consegna",
+      [
+        [
+          "Dove vedo le foto di controllo qualità del mio articolo?",
+          "Dopo l’arrivo dell’articolo in magazzino, apri «My Warehouse» su Oopbuy e controlla le foto associate al tuo ordine. Verifica colore, indicazioni sulla taglia e condizioni visibili. Le foto di riferimento del catalogo sono esempi e potrebbero mostrare un altro esemplare."
+        ],
+        [
+          "Posso riunire articoli di più ordini in un pacco?",
+          "Aspetta che tutti gli articoli da spedire insieme siano arrivati in magazzino. Selezionali in «My Warehouse», poi verifica l’indirizzo, il servizio di spedizione e le opzioni di imballaggio prima di confermare un unico pacco."
+        ],
+        [
+          "Perché il costo finale di spedizione può variare rispetto al preventivo?",
+          "Il primo costo di spedizione è una stima. Dopo l’imballaggio e la misurazione del pacco, consulta l’importo aggiornato o il conguaglio nei dettagli della spedizione su Oopbuy."
+        ],
+        [
+          "Come faccio a seguire il pacco dopo la spedizione?",
+          "Dopo la partenza del pacco, apri la scheda della spedizione o la lettera di vettura nel tuo account Oopbuy. Usa i dati di tracciamento riportati per seguire gli aggiornamenti del corriere."
+        ]
+      ]
+    ]
+  ],
+  "guide": {
+    "title": "Come ordinare su Oopbuy",
+    "intro": "Segui undici passaggi, dalla registrazione al tracciamento del pacco. Seleziona un’immagine per visualizzare l’intera schermata.",
+    "source": "Schermate tratte dalla guida ufficiale di Oopbuy.",
+    "photo": "Schermata della guida",
+    "enlargedPhoto": "Schermata ingrandita",
+    "fullImage": "Apri la schermata a grandezza originale",
+    "close": "Chiudi",
+    "enlarge": "Ingrandisci la schermata «{label}»",
+    "steps": [
+      [
+        "Crea il tuo account Oopbuy",
+        "Apri «Join Oopbuy». Nel modulo di registrazione seleziona la regione, inserisci l’indirizzo e-mail e crea una password. Completa le eventuali verifiche indicate nella pagina.",
+        [
+          "Modulo di registrazione di Oopbuy"
+        ]
+      ],
+      [
+        "Controlla i coupon disponibili",
+        "Se Oopbuy propone un coupon di benvenuto, aprilo e verifica il minimo di spesa, la scadenza e se si applica ai prodotti o alla spedizione.",
+        [
+          "Finestra del coupon di benvenuto"
+        ]
+      ],
+      [
+        "Trova il prodotto",
+        "Copia il link del prodotto su Weidian, incollalo nella barra di ricerca di Oopbuy e apri l’annuncio corrispondente. Il pulsante «Acquista su Oopbuy» nelle nostre schede apre direttamente l’articolo.",
+        [
+          "Barra di ricerca nella pagina iniziale di Oopbuy"
+        ]
+      ],
+      [
+        "Scegli variante, taglia e quantità",
+        "Controlla che l’annuncio corrisponda all’articolo che desideri. Scegli la variante e la quantità, consulta la tabella delle taglie del venditore e aggiungi il prodotto al carrello o procedi al pagamento.",
+        [
+          "Opzioni del prodotto e pulsanti per ordinare"
+        ]
+      ],
+      [
+        "Controlla l’ordine e paga l’articolo",
+        "Verifica l’articolo, le opzioni scelte e gli addebiti riportati nella schermata di pagamento. Controlla il totale e poi scegli il metodo di pagamento su Oopbuy.",
+        [
+          "Riepilogo dell’ordine e schermata di pagamento"
+        ]
+      ],
+      [
+        "Apri l’ordine dopo il pagamento",
+        "Dalla conferma di pagamento, vai all’elenco degli ordini. Apri l’ordine del prodotto per seguire l’acquisto e la consegna al magazzino.",
+        [
+          "Conferma di pagamento e accesso agli ordini"
+        ]
+      ],
+      [
+        "Esamina le foto di controllo qualità",
+        "Quando l’articolo è in magazzino, apri «My Warehouse» e ingrandisci le sue foto di controllo qualità. Confronta l’aspetto con quello della variante scelta. Se noti un problema, contatta Oopbuy prima di inserire l’articolo in un pacco.",
+        [
+          "Articolo in magazzino con foto di controllo qualità ingrandita"
+        ]
+      ],
+      [
+        "Prepara il pacco internazionale",
+        "Seleziona gli articoli in magazzino che vuoi spedire insieme. Controlla l’indirizzo di consegna, il servizio di spedizione disponibile, le opzioni di imballaggio e l’assicurazione prima di confermare il pacco.",
+        [
+          "Indirizzo di consegna e articoli selezionati",
+          "Opzioni di imballaggio e servizi"
+        ]
+      ],
+      [
+        "Verifica e paga la stima delle spese di spedizione",
+        "Controlla il totale sulla pagina di pagamento della spedizione e le condizioni degli eventuali coupon prima di scegliere un metodo di pagamento.",
+        [
+          "Pagamento della spedizione e metodi di pagamento"
+        ]
+      ],
+      [
+        "Controlla il costo finale del pacco imballato",
+        "Apri la scheda della spedizione dopo l’imballaggio. Confronta l’importo finale con quello prepagato e segui le indicazioni sul conguaglio mostrate nel tuo account.",
+        [
+          "Dettaglio dei costi del pacco imballato"
+        ]
+      ],
+      [
+        "Trova i dati di tracciamento del pacco",
+        "Dopo la partenza, apri il pacco nell’elenco delle spedizioni o delle lettere di vettura. Usa i dati di tracciamento per seguire gli aggiornamenti del corriere.",
+        [
+          "Elenco delle spedizioni con stato dei pacchi"
+        ]
+      ]
+    ]
+  }
+}

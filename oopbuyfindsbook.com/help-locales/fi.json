@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Usein kysyttyä Oopbuy Finds Bookista",
+  "faq": [
+    ["Tuotteiden etsiminen", [
+      ["Mitä tuotteita Oopbuyn tuotetaulukosta löytyy?", "Luettelo jakaa Weidian-tuotteet kymmeneen ryhmään. Löydät esimerkiksi tennareita ja vaatteita sekä laukkuja, tuoksuja ja asusteita. Avaa tuotekortti, niin näet ilmoitetun hinnan, saatavilla olevat kuvat ja tuotteen Weidian-tunnuksen."],
+      ["Voinko hakea Weidian-linkillä tai tuotetunnuksella?", "Liitä koko Weidian-tuotelinkki tai syötä pelkät tuotetunnuksen numerot. Esimerkiksi haku 7917334249 avaa tuloksen olkahihnalla ja tupsulla varustetusta puhelinlaukusta. Voit hakea myös tuotteen englanninkielisellä nimellä."],
+      ["Miten selaan tuoteryhmää ja vertailen hintoja?", "Valitse etusivulta yksi kymmenestä ryhmäkuvakkeesta tai katso ryhmien kuvaukset Kategoriat-sivulta. Lajittele ryhmän sivulla tuotteet hinnan mukaan, niin voit vertailla saman ryhmän tuotteita."],
+      ["Entä jos tuotetta ei näy hakutuloksissa?", "Kokeile lyhyempää tuotenimeä tai anna tuotteen tarkka Weidian-tunnus. Haku kattaa tämän luettelon tuotteet. Tuoteilmoitus voi silti löytyä Weidianista, vaikka tuotetta ei näy täällä."]
+    ]],
+    ["Tilaaminen Oopbuyn kautta", [
+      ["Mistä tilaan löytämäni tuotteen?", "Avaa tuotteen tietosivu täällä ja valitse osto Oopbuyn kautta. Oopbuy avaa vastaavan Weidian-tuotteen. Tarkista malli, koko ja määrä ennen tilauksen lähettämistä."],
+      ["Mitä tapahtuu, kun vaihdan valuutan?", "Valuuttavalikko muuntaa luettelon suuntaa-antavat hinnat vertailua varten. Tarkista tuotteen ajantasainen hinta, käytettävissä olevat maksuvaluutat ja maksettava summa Oopbuyn kassalla."],
+      ["Mitä tuotekortin hinta sisältää?", "Kortti näyttää tuotteen suuntaa-antavan hinnan. Tarkista myyjän toimitusmaksu ja muut kassalla näkyvät kulut Oopbuysta. Kansainvälinen toimitus käsitellään myöhemmin, kun muodostat paketin varastossa olevista tuotteista."],
+      ["Tarvitsenko Oopbuy-tilin selailuun tai ostamiseen?", "Voit selata luetteloa ja avata tuotesivuja ilman tiliä. Jos haluat tilata tai hallita varastotuotteita ja paketteja, kirjaudu Oopbuyhin tai rekisteröidy liittymispainikkeella."]
+    ]],
+    ["Laaduntarkastus ja toimitus", [
+      ["Mistä näen tilaamani tuotteen tarkastuskuvat?", "Avaa Oopbuyn My Warehouse -osio, kun tuote on vastaanotettu varastolle. Tarkasta tilaukseesi liitetyistä kuvista väri, kokomerkinnät ja tuotteen näkyvä kunto. Tämän luettelon viitekuvat ovat esimerkkejä, joissa voi näkyä toinen kappale samasta tuotteesta."],
+      ["Voinko yhdistää eri tilausten tuotteet samaan pakettiin?", "Odota, että kaikki yhdessä lähetettävät tuotteet ovat varastossa. Valitse ne My Warehouse -osiossa ja tarkista osoite, toimitusreitti ja pakkaustapa, ennen kuin lähetät yhden yhteisen pakettipyynnön."],
+      ["Miksi lopullinen toimituskulu voi poiketa arviosta?", "Ensimmäinen toimitushinta on arvio. Kun paketti pakataan ja mitataan, tarkista päivitetty summa tai hinnan oikaisu Oopbuyn lähetystiedoista."],
+      ["Miten seuraan pakettia lähettämisen jälkeen?", "Avaa lähetys tai rahtikirja Oopbuy-tililläsi, kun paketti on lähetetty. Katso seurantatiedot ja seuraa pakettisi tilaa kuljetusyhtiön päivityksistä."]
+    ]]
+  ],
+  "guide": {
+    "title": "Näin tilaat Oopbuylla",
+    "intro": "Seuraa 11 vaihetta tilin luomisesta paketin seurantaan. Voit tarkastella koko kuvakaappausta suurennettuna valitsemalla kuvan.",
+    "source": "Kuvakaappaukset Oopbuyn virallisesta oppaasta.",
+    "photo": "Oppaan kuvakaappaus",
+    "enlargedPhoto": "Suurennettu kuvakaappaus",
+    "fullImage": "Avaa kuva täydessä koossa",
+    "close": "Sulje",
+    "enlarge": "Suurenna kuva: {label}",
+    "steps": [
+      ["Luo Oopbuy-tili", "Avaa Oopbuyn rekisteröitymislomake liittymispainikkeella. Valitse alueesi, anna sähköpostiosoitteesi ja luo salasana. Tee mahdollinen vahvistus sivun ohjeiden mukaan.", ["Oopbuyn rekisteröitymislomake"]],
+      ["Tarkista tarjolla olevat kupongit", "Jos Oopbuy tarjoaa tervetuliaiskupongin, avaa se ja tarkista ostoksen vähimmäissumma, voimassaoloaika ja se, koskeeko kuponki tuotteita vai toimitusta.", ["Tervetuliaiskupongin ikkuna"]],
+      ["Etsi tuote", "Kopioi Weidian-tuotteen linkki, liitä se Oopbuyn hakukenttään ja avaa vastaava tuoteilmoitus. Tämän sivuston tuotesivuilla voit myös avata tuotteen suoraan Oopbuyn ostopainikkeella.", ["Oopbuyn etusivun hakukenttä"]],
+      ["Valitse malli, koko ja määrä", "Tarkista, että ilmoitus vastaa haluamaasi tuotetta. Valitse versio ja määrä, tarkista myyjän kokotaulukko ja lisää tuote ostoskoriin tai siirry kassalle.", ["Tuotevaihtoehdot ja tilauspainikkeet"]],
+      ["Tarkista tilaus ja maksa tuote", "Tarkista tuote, valitsemasi vaihtoehdot ja kassalla näkyvät kulut. Katso kokonaissumma ennen kuin valitset Oopbuyssa maksutavan.", ["Tuotetilauksen yhteenveto ja kassa"]],
+      ["Avaa tilaus maksamisen jälkeen", "Avaa tilausluettelo maksuvahvistussivulta. Seuraa tuotteen ostoa ja saapumista varastolle tilaustiedoista.", ["Maksuvahvistus ja linkki tilauksiin"]],
+      ["Tarkasta varaston laaduntarkastuskuvat", "Kun tuote on kirjattu varastoon, avaa My Warehouse -osio ja suurenna tuotteen tarkastuskuvat. Vertaa ulkonäköä valitsemaasi versioon. Jos havaitset ongelmia, ota yhteyttä Oopbuyhin, ennen kuin lisäät tuotteen pakettiin.", ["Varastotuote ja suurennettu laaduntarkastuskuva"]],
+      ["Muodosta kansainväliseen lähetykseen tarkoitettu paketti", "Valitse varastotuotteet, jotka haluat lähettää yhdessä. Tarkista toimitusosoite sekä tarjolla olevat toimitus- ja pakkausvaihtoehdot ja vakuutus. Lähetä sitten pakettipyyntö.", ["Toimitusosoite ja valitut tuotteet", "Pakkaus- ja palveluvaihtoehdot"]],
+      ["Tarkista ja maksa arvioitu toimituskulu", "Tarkista paketin kokonaishinta toimituksen maksusivulla sekä mahdollisten kuponkien ehdot, ennen kuin valitset maksutavan.", ["Toimituksen maksusivu ja maksutavat"]],
+      ["Tarkista pakatun lähetyksen lopullinen toimituskulu", "Avaa lähetystiedot, kun paketti on pakattu. Vertaa lopullista kulua ennakkoon maksamaasi summaan ja toimi tilillä näkyvän tasauslaskelman mukaan.", ["Pakatun lähetyksen kuluerittely"]],
+      ["Katso paketin seurantatiedot", "Kun paketti on lähetetty, avaa se lähetys- tai rahtikirjaluettelosta. Käytä seurantatietoja kuljetusyhtiön päivitysten seuraamiseen.", ["Lähetysluettelo, jossa näkyy paketin tila"]]
+    ]
+  }
+}

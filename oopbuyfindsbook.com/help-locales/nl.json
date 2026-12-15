@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Veelgestelde vragen over Oopbuy Finds Book",
+  "faq": [
+    ["Producten vinden", [
+      ["Wat staat er in het Oopbuy-productoverzicht?", "In het overzicht staan producten van Weidian in tien categorieën, van sneakers en kleding tot tassen, parfums en accessoires. Open een productkaart voor de vermelde prijs, beschikbare foto's en het Weidian-artikelnummer."],
+      ["Kan ik zoeken met een Weidian-link of artikelnummer?", "Plak de volledige Weidian-productlink of voer alleen de cijfers in. Met 7917334249 vind je bijvoorbeeld de crossbody-telefoontas met kwastjes. Je kunt ook op de Engelse productnaam zoeken."],
+      ["Hoe bekijk ik één categorie of vergelijk ik prijzen?", "Kies een van de tien categoriepictogrammen op de startpagina of open Categorieën om te zien wat er per categorie te vinden is. Op een categoriepagina kun je op prijs sorteren om artikelen uit dezelfde categorie te vergelijken."],
+      ["Wat als ik mijn artikel niet kan vinden?", "Probeer een kortere productnaam of het exacte Weidian-artikelnummer. Je kunt alleen zoeken in de producten die in dit overzicht staan. Een advertentie kan op Weidian nog beschikbaar zijn zonder hier tussen de resultaten te staan."]
+    ]],
+    ["Bestellen via Oopbuy", [
+      ["Waar bestel ik een artikel?", "Open hier de productpagina en kies Kopen via Oopbuy. Je ziet dan het bijbehorende Weidian-artikel op Oopbuy. Controleer de uitvoering, maat en het aantal voordat je de bestelling plaatst."],
+      ["Wat gebeurt er als ik van valuta wissel?", "Via het valutamenu reken je de richtprijzen in het overzicht om. Controleer bij het afrekenen op Oopbuy de actuele productprijs, de beschikbare betaalvaluta en het te betalen bedrag."],
+      ["Welke kosten zitten in de prijs op een productkaart?", "De productkaart toont een richtprijs voor het artikel. Controleer bij Oopbuy de bezorgkosten van de verkoper en de overige kosten. Internationale verzendkosten komen later aan bod, wanneer je een pakket samenstelt met artikelen uit het magazijn."],
+      ["Heb ik een Oopbuy-account nodig om producten te bekijken of te kopen?", "Je kunt het overzicht en de productpagina's zonder account bekijken. Log in bij Oopbuy of maak een account aan via Aanmelden bij Oopbuy om te bestellen of je magazijnartikelen en pakketten te beheren."]
+    ]],
+    ["Kwaliteitscontrole en bezorging", [
+      ["Waar zie ik de controlefoto's van mijn bestelde artikel?", "Zodra het artikel in het magazijn ligt, open je Mijn magazijn (My Warehouse) in Oopbuy. Bekijk daar de foto's bij je bestelling en controleer de kleur, maataanduiding en zichtbare staat. De referentiefoto's in dit overzicht zijn voorbeelden en kunnen een ander exemplaar tonen."],
+      ["Kan ik artikelen uit verschillende bestellingen samen verzenden?", "Wacht tot alle artikelen die je samen wilt versturen in het magazijn liggen. Selecteer ze in Mijn magazijn (My Warehouse), controleer het adres, de verzendroute en verpakkingsopties en meld alles aan als één pakket."],
+      ["Waarom kunnen de uiteindelijke verzendkosten afwijken van de schatting?", "De eerste verzendprijs is een schatting. Zodra het pakket verpakt en opgemeten is, zie je het bijgewerkte bedrag of de verrekening bij de verzending in Oopbuy."],
+      ["Hoe volg ik een pakket na verzending?", "Open de verzending of vrachtbrief in je Oopbuy-account. Gebruik de trackinggegevens daar om de updates van de vervoerder voor dat pakket te volgen."]
+    ]]
+  ],
+  "guide": {
+    "title": "Zo bestel je via Oopbuy",
+    "intro": "Volg 11 stappen, van je account aanmaken tot je pakket volgen. Kies een afbeelding om de volledige schermafbeelding te bekijken.",
+    "source": "Schermafbeeldingen uit de officiële handleiding van Oopbuy.",
+    "photo": "Schermafbeelding uit de handleiding",
+    "enlargedPhoto": "Vergrote schermafbeelding",
+    "fullImage": "Afbeelding op ware grootte openen",
+    "close": "Sluiten",
+    "enlarge": "Schermafbeelding vergroten: {label}",
+    "steps": [
+      ["Maak je Oopbuy-account aan", "Kies Aanmelden bij Oopbuy. Selecteer je regio in het registratieformulier, voer je e-mailadres in en kies een wachtwoord. Volg de verificatie-instructies op de pagina.", ["Registratieformulier van Oopbuy"]],
+      ["Bekijk de beschikbare kortingsbonnen", "Zie je een welkomstbon bij Oopbuy? Open deze en kijk wat het minimumbedrag en de vervaldatum zijn en of de bon voor producten of voor verzending geldt.", ["Venster met de welkomstbon"]],
+      ["Zoek het product", "Kopieer de Weidian-productlink en plak die in de zoekbalk van Oopbuy. Open het bijbehorende artikel. Met de knop Kopen via Oopbuy op onze productpagina's kom je rechtstreeks bij het artikel uit.", ["Zoekbalk op de startpagina van Oopbuy"]],
+      ["Kies de uitvoering, maat en het aantal", "Controleer of de advertentie het juiste artikel toont. Kies de gewenste uitvoering en het aantal, raadpleeg de maattabel van de verkoper en kies daarna de winkelwagen of ga naar het afrekenen.", ["Productopties en bestelknoppen"]],
+      ["Controleer en betaal het artikel", "Controleer het artikel, de gekozen opties en de kosten op de betaalpagina. Kies na controle van het totaalbedrag je betaalmethode bij Oopbuy.", ["Besteloverzicht en betaalpagina voor het artikel"]],
+      ["Open je bestelling na betaling", "Open de bestellijst vanaf de bevestigingspagina van je betaling. Via de bestelling kun je de aankoop en de levering aan het magazijn volgen.", ["Betaalbevestiging en toegang tot het besteloverzicht"]],
+      ["Bekijk de controlefoto’s uit het magazijn", "Zodra het artikel binnen is, open je Mijn magazijn (My Warehouse) en vergroot je de controlefoto’s. Kijk of het artikel overeenkomt met de uitvoering die je hebt gekozen. Neem bij een probleem contact op met Oopbuy voordat je het artikel aan een pakket toevoegt.", ["Magazijnartikel met uitvergrote kwaliteitscontrolefoto"]],
+      ["Stel het internationale pakket samen", "Selecteer de magazijnartikelen die je samen wilt versturen. Controleer het bezorgadres en bekijk de verzendroute, verpakkingsopties en verzekering voordat je het pakket aanmeldt.", ["Bezorgadres voor het pakket en geselecteerde artikelen", "Verpakkings- en serviceopties"]],
+      ["Controleer en betaal de geschatte verzendkosten", "Bekijk het totaalbedrag voor je pakket op de betaalpagina voor verzending. Controleer de voorwaarden van eventuele kortingsbonnen voordat je een betaalmethode kiest.", ["Betaalpagina voor verzending en betaalmethodes"]],
+      ["Controleer de uiteindelijke verzendkosten na het verpakken", "Open de verzendgegevens nadat het pakket is ingepakt. Vergelijk de uiteindelijke kosten met het vooruitbetaalde bedrag en volg de verrekening in je account.", ["Kostenoverzicht van het verpakte pakket"]],
+      ["Zoek de trackinggegevens van je pakket", "Open na verzending het pakket in je lijst met verzendingen of vrachtbrieven. Met de trackinggegevens kun je de updates van de vervoerder volgen.", ["Verzendlijst met de status van de pakketten"]]
+    ]
+  }
+}

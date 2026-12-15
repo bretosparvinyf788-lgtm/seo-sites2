@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Gyakori kérdések az Oopbuy Finds Bookról",
+  "faq": [
+    ["Termékek keresése", [
+      ["Mit találok az Oopbuy-terméktáblázatban?", "A katalógus tíz kategóriába rendezi a Weidian ajánlatait, a sportcipőktől és a ruházattól a táskákon és illatszereken át a kiegészítőkig. Nyisd meg a termékoldalt az irányár, az elérhető képek és a Weidian-termékazonosító megtekintéséhez."],
+      ["Kereshetek Weidian-hivatkozás vagy termékazonosító alapján?", "Illeszd be a teljes Weidian-termékhivatkozást, vagy írd be csak a számokból álló azonosítót. A 7917334249 például a bojtos, keresztpántos telefontáska találatát adja. A termék angol nevére is kereshetsz."],
+      ["Hogyan böngészhetek egy kategóriában vagy hasonlíthatom össze az árakat?", "Válaszd ki a kezdőlap tíz kategóriaikonjának egyikét, vagy nézd meg a kategóriák leírását a „Kategóriák” oldalon. Az egyes kategóriák oldalán ár szerint rendezheted az ajánlatokat."],
+      ["Mi a teendő, ha a termék nem jelenik meg a találatok között?", "Próbálkozz rövidebb terméknévvel vagy a pontos Weidian-azonosítóval. A kereső az ebben a katalógusban szereplő cikkeket mutatja. Attól, hogy egy ajánlat itt nem jelenik meg, még lehet, hogy elérhető a Weidianon."]
+    ]],
+    ["Rendelés az Oopbuyon", [
+      ["Hol rendelhetem meg a megtalált terméket?", "A katalógusban nyisd meg a termék részleteit, és válaszd az Oopbuy vásárlási gombját. Megnyílik a megfelelő Weidian-ajánlat az Oopbuyon, ahol a rendelés leadása előtt ellenőrizheted a változatot, a méretet és a darabszámot."],
+      ["Mi változik, ha másik pénznemet választok?", "A pénznemválasztó átváltja a katalógusban látható irányárakat, hogy könnyebb legyen összehasonlítani őket. Az aktuális árat, az elérhető fizetési pénznemet és a fizetendő összeget az Oopbuy fizetési oldalán ellenőrizd."],
+      ["Mit tartalmaz a termékkártyán látható ár?", "A kártya a termék irányárát mutatja. Az eladótól történő szállítás költségét és az egyéb díjakat az Oopbuy fizetési oldalán ellenőrizd. A nemzetközi szállítást később, a raktári termékekből összeállított csomagnál intézheted."],
+      ["Kell Oopbuy-fiók a böngészéshez vagy a vásárláshoz?", "A katalógus és a termékoldalak fiók nélkül is megnyithatók. Rendeléshez, illetve a raktárban lévő termékek és a csomagok kezeléséhez jelentkezz be az Oopbuy-fiókodba, vagy használd a regisztrációs gombot."]
+    ]],
+    ["Minőségellenőrzés és kézbesítés", [
+      ["Hol láthatom a megrendelt termék minőségellenőrzési fotóit?", "Amikor a termék beérkezett, nyisd meg az Oopbuy „My Warehouse” részét, és nézd meg a rendelésedhez tartozó képeket. Ellenőrizd a színt, a méretjelölést és a látható állapotot. A katalógusban szereplő mintaképeken másik példány is látható lehet."],
+      ["Küldhetek egy csomagban különböző rendelésekből származó termékeket?", "Várd meg, amíg az összes együtt küldendő termék megérkezik a raktárba. Jelöld ki őket a „My Warehouse” felületen, majd a közös csomag feladási kérésének elküldése előtt ellenőrizd a címet, a szállítási módot és a csomagolási lehetőségeket."],
+      ["Miért térhet el a végleges szállítási díj a becsléstől?", "Az elsőként megjelenő díj csak becslés. Miután a csomagot becsomagolták és megmérték, az Oopbuy küldeményadatainál ellenőrizheted a módosított összeget vagy a különbözetet."],
+      ["Hogyan követhetem a csomagot a feladás után?", "Feladás után nyisd meg a küldemény vagy a fuvarlevél adatait az Oopbuy-fiókodban. A nyomkövetési adatok segítségével ellenőrizheted a fuvarozó állapotfrissítéseit."]
+    ]]
+  ],
+  "guide": {
+    "title": "Rendelés az Oopbuyon",
+    "intro": "Kövesd a 11 lépést a regisztrációtól a csomag nyomon követéséig. Bármelyik képre kattintva megnyithatod a teljes képernyőképet.",
+    "source": "A képernyőképek az Oopbuy hivatalos útmutatójából származnak.",
+    "photo": "Képernyőkép az útmutatóból",
+    "enlargedPhoto": "Nagyított képernyőkép",
+    "fullImage": "Képernyőkép megnyitása teljes méretben",
+    "close": "Bezárás",
+    "enlarge": "Nagyítás: {label}",
+    "steps": [
+      ["Hozz létre Oopbuy-fiókot", "Nyisd meg az Oopbuy regisztrációs űrlapját. Válaszd ki a régiódat, add meg az e-mail-címedet, és állíts be jelszót. Kövesd az oldalon megjelenő ellenőrzési utasításokat.", ["Az Oopbuy regisztrációs űrlapja"]],
+      ["Nézd meg az elérhető kuponokat", "Ha az Oopbuy üdvözlőkuponnal vár, nyisd meg, és ellenőrizd a minimális költést, az érvényességi időt, illetve hogy termékekre vagy szállításra használható-e fel.", ["Az üdvözlőkupon ablaka"]],
+      ["Keresd meg a terméket", "Másold ki a Weidian-termékhivatkozást, illeszd be az Oopbuy keresőjébe, és nyisd meg a hozzá tartozó ajánlatot. A katalógus termékoldalain lévő Oopbuy vásárlási gomb közvetlenül a megfelelő ajánlatra visz.", ["A keresőmező az Oopbuy kezdőlapján"]],
+      ["Válaszd ki a változatot, a méretet és a darabszámot", "Ellenőrizd, hogy az ajánlat a keresett termékhez tartozik-e. Válaszd ki a kívánt változatot, méretet és darabszámot, ellenőrizd az eladó mérettáblázatát, majd válaszd a kosárba helyezést vagy a fizetést.", ["Termékváltozatok és rendelési gombok"]],
+      ["Ellenőrizd a rendelést, és fizesd ki a terméket", "Ellenőrizd a terméket, a kiválasztott beállításokat és a fizetésnél látható költségeket. A végösszeg ellenőrzése után válassz fizetési módot az Oopbuyon.", ["A rendelés ellenőrzése és a termék kifizetése"]],
+      ["Fizetés után nyisd meg a rendelést", "A fizetési visszaigazolás oldaláról nyisd meg a rendeléslistát. A megfelelő rendelés adatainál követheted a vásárlás és a raktárba szállítás állapotát.", ["Fizetési visszaigazolás és a rendeléslista elérése"]],
+      ["Nézd meg a raktári minőségellenőrzési fotókat", "Amikor a termék beérkezett, nyisd meg a „My Warehouse” felületet, és jelenítsd meg a termék ellenőrzési fotóit. Hasonlítsd össze a képeken látható terméket a kiválasztott változattal. Ha gondot látsz, keresd az Oopbuy ügyfélszolgálatát, mielőtt a terméket csomagba tennéd.", ["Raktári termék nagyított minőségellenőrzési fotóval"]],
+      ["Állíts össze csomagot nemzetközi szállításhoz", "Jelöld ki az együtt feladni kívánt raktári termékeket. Ellenőrizd a kézbesítési címet, majd tekintsd át az elérhető szállítási módokat, csomagolási lehetőségeket és a biztosítást a csomag feladási kérésének elküldése előtt.", ["A kézbesítési cím és a kiválasztott termékek", "Csomagolási lehetőségek és szolgáltatások"]],
+      ["Ellenőrizd és fizesd ki a becsült szállítási díjat", "A szállítás fizetési oldalán ellenőrizd a csomaghoz tartozó végösszeget. A fizetési mód kiválasztása előtt nézd meg az esetleges kupon felhasználási feltételeit.", ["A szállítás kifizetése és a fizetési módok"]],
+      ["Ellenőrizd a becsomagolt küldemény végleges díját", "A csomagolás után nyisd meg a küldemény adatait. Hasonlítsd össze a végleges díjat az előre kifizetett összeggel, és kövesd a fiókodban megjelenő elszámolást.", ["A becsomagolt küldemény költségeinek bontása"]],
+      ["Keresd meg a csomag nyomkövetési adatait", "Feladás után nyisd meg a csomagot a küldemények vagy a fuvarlevelek listájában. A nyomkövetési adatokkal ellenőrizheted a fuvarozó állapotfrissítéseit.", ["Küldeménylista a csomag állapotával"]]
+    ]
+  }
+}

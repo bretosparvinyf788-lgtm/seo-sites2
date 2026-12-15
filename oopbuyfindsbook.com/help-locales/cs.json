@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Časté dotazy k Oopbuy Finds Book",
+  "faq": [
+    ["Vyhledávání produktů", [
+      ["Co najdu v tabulce produktů Oopbuy?", "Katalog třídí nabídky z Weidianu do deseti kategorií od tenisek a oblečení po tašky, parfémy a doplňky. Na stránce produktu najdete orientační cenu, dostupné fotografie a ID položky na Weidianu."],
+      ["Mohu vyhledávat podle odkazu nebo ID položky z Weidianu?", "Vložte celý odkaz na produkt na Weidianu nebo zadejte jen číselné ID. Například vyhledáním čísla 7917334249 najdete kabelku na telefon s třásněmi. Vyhledávat lze i podle anglického názvu produktu."],
+      ["Jak si prohlédnu určitou kategorii nebo porovnám ceny?", "Na úvodní stránce vyberte jednu z deseti ikon nebo otevřete sekci „Kategorie“, kde je popsán její obsah. Na stránce příslušné kategorie můžete produkty seřadit podle ceny."],
+      ["Co když produkt ve výsledcích nenajdu?", "Zkuste kratší název produktu nebo přesné ID položky z Weidianu. Vyhledávání prochází položky zařazené do tohoto katalogu. Nabídka může na Weidianu existovat, i když se tady nezobrazí."]
+    ]],
+    ["Objednávky přes Oopbuy", [
+      ["Kde mohu nalezený produkt objednat?", "Otevřete detail produktu v tomto katalogu a zvolte „Koupit na Oopbuy“. Otevře se příslušná nabídka z Weidianu v Oopbuy. Před odesláním objednávky zkontrolujte variantu, velikost a počet kusů."],
+      ["Co se stane po změně měny?", "Nabídka měn přepočítá orientační katalogové ceny, aby se vám lépe porovnávaly. Aktuální cenu, dostupnou měnu platby a částku k úhradě si ověřte při placení na Oopbuy."],
+      ["Co zahrnují ceny na kartách produktů?", "Na kartě je orientační cena zboží. Poplatek za doručení od prodejce a další položky si ověřte při placení na Oopbuy. Mezinárodní doprava se řeší později při vytváření balíku z položek uložených ve skladu."],
+      ["Potřebuji účet Oopbuy k prohlížení nebo k nákupu?", "Katalog můžete procházet a otevírat detaily produktů bez účtu Oopbuy. Chcete-li objednávat nebo spravovat skladové položky a balíky, přihlaste se na Oopbuy nebo použijte tlačítko registrace."]
+    ]],
+    ["Kontrola kvality a doručení", [
+      ["Kde najdu fotografie z kontroly kvality objednaného produktu?", "Po naskladnění otevřete na Oopbuy sekci „My Warehouse“ a prohlédněte si snímky u své objednávky. Zkontrolujte barvu, označení velikosti a viditelný stav. Ilustrační snímky v tomto katalogu mohou zachycovat jiný kus."],
+      ["Lze poslat produkty z různých objednávek v jednom balíku?", "Počkejte, až ve skladu budou všechny položky, které chcete odeslat společně. Vyberte je v sekci „My Warehouse“ a před potvrzením společného balíku zkontrolujte adresu, způsob dopravy a možnosti balení."],
+      ["Proč se může konečná cena dopravy lišit od odhadu?", "První nabídka ceny dopravy je orientační. Jakmile je balík zabalený a přeměřený, zkontrolujte v záznamu zásilky na Oopbuy aktualizovanou cenu nebo vyúčtování rozdílu."],
+      ["Jak sledovat balík po odeslání?", "Po odeslání otevřete ve svém účtu Oopbuy záznam zásilky nebo přepravního dokladu. Najdete tam údaje pro sledování a aktuální stav od dopravce."]
+    ]]
+  ],
+  "guide": {
+    "title": "Jak objednávat přes Oopbuy",
+    "intro": "Jedenáct kroků od založení účtu po sledování balíku. Vyberte libovolný obrázek a zobrazte si celý snímek obrazovky.",
+    "source": "Snímky obrazovky pocházejí z oficiálního návodu Oopbuy.",
+    "photo": "Snímek obrazovky z návodu",
+    "enlargedPhoto": "Zvětšený snímek obrazovky",
+    "fullImage": "Otevřít snímek v plné velikosti",
+    "close": "Zavřít",
+    "enlarge": "Zvětšit obrázek: {label}",
+    "steps": [
+      ["Založte si účet Oopbuy", "Otevřete registrační formulář Oopbuy. Vyberte svůj region, zadejte e-mailovou adresu a nastavte heslo. Postupujte podle pokynů k ověření, které se zobrazí na stránce.", ["Registrační formulář Oopbuy"]],
+      ["Zkontrolujte dostupné kupóny", "Pokud Oopbuy nabízí uvítací kupón, otevřete ho a zkontrolujte minimální útratu, dobu platnosti a to, zda se vztahuje na zboží, nebo na dopravu.", ["Okno s uvítacím kupónem"]],
+      ["Najděte produkt", "Zkopírujte odkaz na produkt z Weidianu, vložte ho do vyhledávání na Oopbuy a otevřete příslušnou nabídku. Tlačítko „Koupit na Oopbuy“ v detailu produktu v tomto katalogu otevře nabídku přímo.", ["Vyhledávání na úvodní stránce Oopbuy"]],
+      ["Vyberte variantu, velikost a počet kusů", "Ověřte, že nabídka odpovídá hledané položce. Vyberte požadovanou variantu, velikost a počet kusů. Zkontrolujte tabulku velikostí prodejce a poté přidejte zboží do košíku nebo přejděte k placení.", ["Možnosti produktu a tlačítka pro objednání"]],
+      ["Zkontrolujte objednávku a zaplaťte za zboží", "Zkontrolujte položku, zvolené možnosti a poplatky zobrazené při placení. Jakmile ověříte celkovou částku, vyberte na Oopbuy platební metodu.", ["Kontrola objednávky a platba za zboží"]],
+      ["Po zaplacení otevřete objednávku", "Na stránce s potvrzením platby otevřete seznam objednávek. U příslušné objednávky sledujte průběh nákupu a dopravu do skladu.", ["Potvrzení platby a přechod k objednávkám"]],
+      ["Prohlédněte si fotografie z kontroly kvality ve skladu", "Jakmile je zboží naskladněno, otevřete sekci „My Warehouse“ a rozbalte jeho kontrolní fotografie. Porovnejte vzhled s vybranou variantou. Pokud objevíte problém, obraťte se na Oopbuy před přidáním zboží do balíku.", ["Položka ve skladu se zvětšenou kontrolní fotografií"]],
+      ["Vytvořte balík pro mezinárodní přepravu", "Vyberte skladové položky, které chcete odeslat společně. Před potvrzením balíku ověřte doručovací adresu a projděte si dostupné možnosti dopravy, balení a pojištění.", ["Adresa příjemce a vybrané položky", "Možnosti balení a služeb"]],
+      ["Zkontrolujte a uhraďte odhadovanou cenu dopravy", "Na stránce platby za dopravu zkontrolujte celkovou částku za balík. Před výběrem platební metody si ověřte podmínky případného kupónu.", ["Platba za dopravu a dostupné platební metody"]],
+      ["Zkontrolujte konečnou cenu zabaleného balíku", "Po zabalení otevřete záznam zásilky. Porovnejte konečnou cenu s částkou zaplacenou předem a postupujte podle vyúčtování ve svém účtu.", ["Přehled nákladů na zabalený balík"]],
+      ["Najděte údaje pro sledování balíku", "Po odeslání otevřete příslušný balík v seznamu zásilek nebo přepravních dokladů. Pomocí údajů pro sledování můžete kontrolovat aktualizace od dopravce.", ["Seznam zásilek se stavem balíku"]]
+    ]
+  }
+}

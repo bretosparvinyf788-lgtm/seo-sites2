@@ -1,0 +1,7 @@
+/dist/*
+!/dist/app.js
+!/dist/style.css
+!/dist/catalog.json
+!/dist/translations.json
+!/dist/featured.json
+!/dist/assets/

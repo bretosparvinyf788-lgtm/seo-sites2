@@ -1,0 +1,46 @@
+{
+  "faqTitle": "Întrebări frecvente despre Oopbuy Finds Book",
+  "faq": [
+    ["Găsirea produselor", [
+      ["Ce găsesc în tabelul de produse Oopbuy?", "Catalogul grupează ofertele de pe Weidian în zece categorii, de la pantofi sport și haine până la genți, parfumuri și accesorii. Deschide pagina unui produs ca să vezi prețul orientativ, fotografiile disponibile și ID-ul articolului pe Weidian."],
+      ["Pot căuta după un link sau după ID-ul produsului de pe Weidian?", "Lipește linkul complet către produsul de pe Weidian sau introdu numai cifrele din ID. De exemplu, dacă introduci 7917334249, găsești geanta de umăr pentru telefon cu ciucuri. Poți căuta și după numele produsului în engleză."],
+      ["Cum răsfoiesc o categorie sau compar prețurile?", "Alege una dintre cele zece pictograme de pe pagina principală sau deschide „Categorii” pentru a vedea ce conține fiecare secțiune. Din pagina unei categorii poți sorta produsele după preț."],
+      ["Ce fac dacă produsul nu apare în rezultate?", "Încearcă o denumire mai scurtă sau introdu ID-ul exact de pe Weidian. Căutarea acoperă produsele incluse în acest catalog. O ofertă poate exista pe Weidian chiar dacă nu apare aici."]
+    ]],
+    ["Comenzi prin Oopbuy", [
+      ["Unde comand un produs pe care l-am găsit?", "Deschide pagina produsului din acest catalog și alege „Cumpără pe Oopbuy”. Se deschide oferta corespunzătoare de pe Weidian în Oopbuy, unde poți verifica varianta, mărimea și cantitatea înainte de a trimite comanda."],
+      ["Ce se întâmplă dacă schimb moneda?", "Meniul de monede convertește prețurile orientative din catalog, ca să le poți compara. Verifică prețul actual, moneda disponibilă pentru plată și suma datorată la finalizarea comenzii pe Oopbuy."],
+      ["Ce includ prețurile afișate pe cardurile produselor?", "Cardul afișează prețul orientativ al produsului. Verifică la finalizarea comenzii pe Oopbuy costul livrării de la vânzător și celelalte taxe. Expedierea internațională se stabilește ulterior, când creezi un colet din produsele ajunse în depozit."],
+      ["Am nevoie de cont Oopbuy ca să răsfoiesc catalogul sau să cumpăr?", "Poți răsfoi catalogul și vedea detaliile produselor fără cont. Ca să plasezi o comandă sau să gestionezi produsele din depozit și coletele, conectează-te la Oopbuy ori folosește butonul de înregistrare."]
+    ]],
+    ["Controlul calității și livrarea", [
+      ["Unde găsesc fotografiile de control al calității pentru produsul comandat?", "După sosirea produsului, deschide secțiunea „My Warehouse” din Oopbuy și consultă fotografiile de la comanda ta. Verifică nuanța, marcajul mărimii și starea vizibilă. Fotografiile de referință din acest catalog sunt ilustrative și pot prezenta un alt exemplar."],
+      ["Pot trimite într-un singur colet produse din comenzi diferite?", "Așteaptă să ajungă în depozit toate produsele pe care vrei să le trimiți împreună. Selectează-le în „My Warehouse” și verifică adresa, ruta de livrare și opțiunile de ambalare înainte de a trimite cererea pentru un singur colet."],
+      ["De ce poate diferi costul final de expediere de estimare?", "Primul tarif afișat este estimativ. După ambalarea și măsurarea coletului, verifică suma actualizată sau ajustarea din detaliile expedierii pe Oopbuy."],
+      ["Cum urmăresc coletul după expediere?", "După expediere, deschide în contul Oopbuy fișa coletului sau documentul de transport. Consultă datele de urmărire pentru a vedea actualizările transportatorului."]
+    ]]
+  ],
+  "guide": {
+    "title": "Cum comanzi prin Oopbuy",
+    "intro": "Urmează cei 11 pași, de la crearea contului până la urmărirea coletului. Selectează orice imagine pentru a vedea captura completă.",
+    "source": "Capturile de ecran provin din ghidul oficial Oopbuy.",
+    "photo": "Captură de ecran din ghid",
+    "enlargedPhoto": "Captură de ecran mărită",
+    "fullImage": "Deschide captura la dimensiune completă",
+    "close": "Închide",
+    "enlarge": "Mărește imaginea: {label}",
+    "steps": [
+      ["Creează un cont Oopbuy", "Deschide formularul de înregistrare Oopbuy. Alege regiunea, introdu adresa de e-mail și creează o parolă. Urmează pașii de verificare afișați pe pagină.", ["Formularul de înregistrare Oopbuy"]],
+      ["Verifică cupoanele disponibile", "Dacă Oopbuy oferă un cupon de bun venit, deschide-l și verifică valoarea minimă a comenzii, termenul de valabilitate și dacă reducerea se aplică produselor sau transportului.", ["Fereastra cuponului de bun venit"]],
+      ["Găsește produsul", "Copiază linkul unui produs de pe Weidian, lipește-l în câmpul de căutare Oopbuy și deschide oferta corespunzătoare. Butonul „Cumpără pe Oopbuy” de pe pagina produsului din acest catalog deschide direct oferta.", ["Câmpul de căutare de pe pagina principală Oopbuy"]],
+      ["Alege varianta, mărimea și cantitatea", "Verifică dacă oferta corespunde produsului dorit. Selectează varianta, mărimea și cantitatea, consultă tabelul de mărimi al vânzătorului, apoi adaugă produsul în coș sau mergi la finalizarea comenzii.", ["Opțiunile produsului și butoanele de comandă"]],
+      ["Verifică și plătește produsul", "Verifică produsul, opțiunile selectate și costurile afișate la finalizarea comenzii. După ce verifici totalul, alege metoda de plată pe Oopbuy.", ["Verificarea comenzii și plata produsului"]],
+      ["Deschide comanda după plată", "Din pagina de confirmare a plății, deschide lista de comenzi. Intră în comanda corespunzătoare ca să urmărești achiziția și sosirea produsului la depozit.", ["Confirmarea plății și accesul la lista de comenzi"]],
+      ["Consultă fotografiile de la controlul calității din depozit", "După intrarea produsului în depozit, deschide „My Warehouse” și mărește fotografiile de verificare ale articolului. Compară aspectul cu varianta selectată. Dacă observi o problemă, contactează Oopbuy înainte de a pune articolul în colet.", ["Produs în depozit cu o fotografie mărită de la controlul calității"]],
+      ["Pregătește coletul pentru expediere internațională", "Selectează articolele din depozit pe care vrei să le expediezi împreună. Verifică adresa de livrare, apoi consultă rutele disponibile și opțiunile de ambalare și asigurare înainte de a confirma coletul.", ["Adresa de livrare și produsele selectate", "Opțiuni de ambalare și servicii"]],
+      ["Verifică și plătește costul estimat de expediere", "Pe pagina de plată a transportului verifică totalul pentru colet. Dacă folosești un cupon, verifică-i condițiile înainte de a alege metoda de plată.", ["Plata transportului și metodele de plată"]],
+      ["Verifică prețul final după ambalare", "După ambalare, deschide fișa expedierii. Compară costul final cu suma plătită în avans și urmează instrucțiunile de regularizare afișate în cont.", ["Defalcarea costurilor coletului după ambalare"]],
+      ["Găsește datele de urmărire ale coletului", "După expediere, deschide coletul din lista expedierilor sau a documentelor de transport. Consultă datele de urmărire pentru a vedea actualizările transportatorului.", ["Lista expedierilor cu starea coletului"]]
+    ]
+  }
+}

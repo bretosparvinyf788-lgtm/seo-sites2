@@ -1,0 +1,158 @@
+{
+  "faqTitle": "Oopbuy Finds Book FAQ",
+  "faq": [
+    [
+      "Find products",
+      [
+        [
+          "What can I find in the Oopbuy Spreadsheet?",
+          "The catalog organizes Weidian finds into ten categories, from sneakers and clothing to bags, fragrance and accessories. Open a product card to see the listed price, available photos and the Weidian item ID."
+        ],
+        [
+          "Can I search using a Weidian link or item ID?",
+          "Paste a full Weidian product link or enter just the digits. For example, searching for 7917334249 opens the result for the Tassel Crossbody Phone Bag. You can also search by the English product name."
+        ],
+        [
+          "How do I browse one category or compare prices?",
+          "Select one of the ten category icons on the homepage, or open Categories to read what each section contains. On a category page, use the price sort to compare items in the same category."
+        ],
+        [
+          "What if my item does not appear in search?",
+          "Try a shorter product name or the exact Weidian item ID. Search covers items listed in this catalog. A Weidian listing may still exist even if it has no result here."
+        ]
+      ]
+    ],
+    [
+      "Order through Oopbuy",
+      [
+        [
+          "Where do I place an order for a find?",
+          "Open the product detail page here and select Buy on Oopbuy. It opens the matching Weidian item on Oopbuy, where you can confirm the style, size and quantity before submitting the order."
+        ],
+        [
+          "What happens when I switch the currency?",
+          "The currency menu converts the catalog’s reference prices for browsing. Check the current item price, available payment currency and amount due on Oopbuy at checkout."
+        ],
+        [
+          "What do the prices on product cards cover?",
+          "The card shows a reference item price. Review seller delivery and other checkout charges on Oopbuy. International shipping is handled later, when you create a parcel from items in the warehouse."
+        ],
+        [
+          "Do I need an Oopbuy account to browse or buy?",
+          "You can browse the catalog and open product details without an Oopbuy account. To place an order and manage warehouse items or parcels, sign in to Oopbuy or use Join Oopbuy to register."
+        ]
+      ]
+    ],
+    [
+      "QC and delivery",
+      [
+        [
+          "Where do I see QC photos for the item I ordered?",
+          "Open My Warehouse on Oopbuy after the item is received and check the photos attached to your order. Compare color, size markings and visible condition. Reference photos on this directory show an example and may depict a different unit."
+        ],
+        [
+          "Can I combine items from different orders?",
+          "Wait until the items you want to send together are all in the warehouse. Select those items in My Warehouse, then review the address, route and packing options before submitting one parcel."
+        ],
+        [
+          "Why can the final shipping cost differ from the estimate?",
+          "The first shipping quote is an estimate. Once the parcel is packed and measured, check the updated amount or adjustment in your Oopbuy shipment record."
+        ],
+        [
+          "How do I track a parcel after dispatch?",
+          "Open the shipment or waybill record in your Oopbuy account after dispatch. Look for its tracking details and follow the carrier status for that parcel."
+        ]
+      ]
+    ]
+  ],
+  "guide": {
+    "title": "How to order on Oopbuy",
+    "intro": "Follow 11 steps from account setup to parcel tracking. Select any image to see the full screenshot.",
+    "source": "Screenshots from the Oopbuy official tutorial.",
+    "photo": "Guide screenshot",
+    "enlargedPhoto": "Enlarged screenshot",
+    "fullImage": "Open full-size image",
+    "close": "Close",
+    "enlarge": "Enlarge {label}",
+    "steps": [
+      [
+        "Create your Oopbuy account",
+        "Open Join Oopbuy. In the registration form, select your region, enter your email and create a password. Complete any verification shown on the page.",
+        [
+          "The registration form on Oopbuy"
+        ]
+      ],
+      [
+        "Check available coupons",
+        "If Oopbuy offers a welcome coupon, open it and check its minimum spend, expiry, and whether it applies to goods or shipping.",
+        [
+          "The welcome coupon window"
+        ]
+      ],
+      [
+        "Find the product",
+        "Copy a Weidian product link, paste it into Oopbuy’s search bar, and open the matching listing. The Buy on Oopbuy button on this site’s product pages opens the item directly.",
+        [
+          "Oopbuy home page search bar"
+        ]
+      ],
+      [
+        "Select style, size and quantity",
+        "Check that the listing matches the item you wanted. Select the required variant and quantity, review the seller’s size chart, then choose the cart or checkout option.",
+        [
+          "Product options and order buttons"
+        ]
+      ],
+      [
+        "Review and pay for the item",
+        "Review the item, its selected options, and the charges shown at checkout. Choose your payment method on Oopbuy after checking the total.",
+        [
+          "Item order review and checkout"
+        ]
+      ],
+      [
+        "Open your order after payment",
+        "From the payment confirmation page, open the order list. Use the product order to follow its purchase and delivery to the warehouse.",
+        [
+          "Payment confirmation and order lookup"
+        ]
+      ],
+      [
+        "Review warehouse inspection photos",
+        "Once the item is stored, open My Warehouse and expand the item’s inspection photos. Compare its appearance with your selected variant. Contact Oopbuy about any issue before including it in a parcel.",
+        [
+          "Warehouse item with an expanded quality inspection photo"
+        ]
+      ],
+      [
+        "Create the international parcel",
+        "Select the warehouse items you want to send together. Check the delivery address, then review the available shipping line, packing options and insurance before submitting the parcel.",
+        [
+          "Parcel address and selected items",
+          "Packaging and service options"
+        ]
+      ],
+      [
+        "Review and pay the shipping estimate",
+        "Review the parcel total on the shipping checkout page and check any coupon conditions before choosing a payment method.",
+        [
+          "Shipping checkout and payment methods"
+        ]
+      ],
+      [
+        "Check the packed parcel’s final cost",
+        "Open the shipment record after packing. Compare the final charge with the prepaid amount and follow the settlement shown in your account.",
+        [
+          "Packed parcel cost breakdown"
+        ]
+      ],
+      [
+        "Find the parcel’s tracking record",
+        "After dispatch, open the parcel in your shipment or waybill list. Use its tracking details to follow the carrier’s updates.",
+        [
+          "Shipment list with parcel status"
+        ]
+      ]
+    ]
+  }
+}
