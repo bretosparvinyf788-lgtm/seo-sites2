@@ -250,4 +250,4 @@ print(f'Built {len(catalog)} product pages and {len(languages)} language homepag
 import subprocess
 subprocess.run(['node','../product-layout-build.mjs','dist'],check=True)
 
-print("Product detail layout revision: 20261219b")
+print("Product detail layout revision: 20261219c")

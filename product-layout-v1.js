@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v2';
+  const id='km-product-layout-v3';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -50,7 +50,7 @@
   const sell='.seller-thumbs,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
   const styleSection='.product-styles,.gallery-styles,.style-photos,.pages-style-photos,.style-section,.variant-section,.style-gallery,.product-variants';
   const styleGrid='.pages-style-grid,.style-grid,.styles-grid,.variant-grid,.style-thumbs,.variant-thumbs,.qc-grid,.qcgrid,.style-photos-grid';
-  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list,.qc>.grid,.reference-grid';
+  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list,.qc>.grid,.reference-grid,.section>.refs,.detail-qc>.cards';
   const section='.qc-section,.qc-panel,.qc-gallery,.qc,.reference-section,section';
   const isReact=()=>!!doc.querySelector('[id="__next"],script[src*="/_next/"],script[src*="/assets/index-"]');
   const tag=(el,cls)=>{if(el)el.classList.add(cls)};
@@ -59,16 +59,18 @@
     pending=false;
     if(!isProduct()||!doc.head||!doc.body)return;
     if(!doc.getElementById(id)){const st=doc.createElement('style');st.id=id;st.textContent=css;doc.head.append(st)}
-    const root=[...doc.querySelectorAll(layouts)].find(n=>{const children=[...n.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));return children.length>=2&&children.some(x=>x.matches('img')||x.querySelector('img'))&&children.some(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info')||x.querySelector('h1,.detail-price,.big-price,.price'))});
+    // Prefer the innermost valid two-column layout; outer .detail wrappers may also contain QC.
+    const eligiblePhotoPanel=x=>!x.matches('.qc,.qc-section,.qc-gallery,.detail-qc,.reference-section,.qc-panel')&&!x.querySelector('h1')&&(x.matches('img')||x.querySelector('img'));
+    const root=[...doc.querySelectorAll(layouts)].reverse().find(n=>{const children=[...n.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));const info=children.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info')||x.querySelector('h1'));return !!info&&children.some(x=>x!==info&&eligiblePhotoPanel(x));});
     if(!root)return;
     const kids=[...root.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));
     const right=kids.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info'))||kids.find(x=>x.querySelector('h1,.detail-price,.big-price,.price'));
-    const left=kids.find(x=>x!==right&&(x.matches('img')||x.querySelector('img')));
+    const left=kids.find(x=>x!==right&&eligiblePhotoPanel(x));
     if(!left||!right)return;
     tag(root,'km-detail-layout');tag(left,'km-detail-left');tag(right,'km-detail-right');tag(right,'km-balanced');
     let main=left.matches('img')?left:left.querySelector('#detail-main,#main-photo,#main-image,#detail-image,.detail-main-img,.cover,.detail-main-image img,.gallery-main img,.detail-image img,.detail-media img,.main-photo img,.mainphoto img')||left.querySelector('img');
     if(main&&main.tagName!=='IMG')main=main.querySelector('img');
-    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto'))tag(parent,'km-main-frame')}
+    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto,.detail-primary'))tag(parent,'km-main-frame')}
     const strip=left.querySelector(sell);
     if(strip){tag(strip,'km-seller-strip');
       if(!isReact()&&!left.querySelector('.seller-gallery-label,.gallery-label,.gallery-top,.km-seller-title,.seller-gallery')&&!strip.previousElementSibling?.matches('h2,h3')){
@@ -87,12 +89,19 @@
       tag(s,'km-style-section');tag(grid,'km-style-grid');
       if(!right.contains(s)&&!isReact()&&!s.contains(root)&&!s.closest('.km-detail-left'))right.append(s);
     }
-    // On the original OrientDig layout the style rail is a direct child rather than a section.
+    // Litbuy/KakoBuy use direct style rails; Oopbuy/Sugargoo use a dedicated
+    // photo-group/detail-strip inside the right-hand column.
     if(!right.querySelector('.km-style-grid')){
-      const orientGrid=right.querySelector(':scope > .thumbs');
-      if(orientGrid?.querySelector('img')){
-        tag(orientGrid,'km-style-grid');tag(orientGrid,'km-style-standalone');
-        if(orientGrid.previousElementSibling?.matches('h2,h3'))tag(orientGrid.previousElementSibling,'km-style-heading');
+      const nested=right.querySelector('.photo-group .thumbs,.detail-strip .thumbs');
+      if(nested?.querySelector('img')){
+        const group=nested.closest('.photo-group,.detail-strip');
+        tag(group,'km-style-section');tag(nested,'km-style-grid');
+      }else{
+        const standalone=right.querySelector(':scope > .thumbs,:scope > .gallery-thumbs--style');
+        if(standalone?.querySelector('img')){
+          tag(standalone,'km-style-grid');tag(standalone,'km-style-standalone');
+          if(standalone.previousElementSibling?.matches('h2,h3'))tag(standalone.previousElementSibling,'km-style-heading');
+        }
       }
     }
     const actualStyle=right.querySelector('.km-style-grid');

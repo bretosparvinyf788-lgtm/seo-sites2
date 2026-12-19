@@ -9,7 +9,7 @@ export function applyProductLayout(out='dist'){
   if(!/(?:^|[\\/])(?:product|products)[\\/]\d+(?:[\\/]|\.html$)/i.test(p)&&e.name!=='index.html')continue;
   let h=fs.readFileSync(p,'utf8');if(h.includes('/'+asset))continue;
   if(!/<\/head>/i.test(h))continue;
-  h=h.replace(/<\/head>/i,'<script defer src="/'+asset+'?v=20261219b"></script></head>');fs.writeFileSync(p,h);count++;
+  h=h.replace(/<\/head>/i,'<script defer src="/'+asset+'?v=20261219c"></script></head>');fs.writeFileSync(p,h);count++;
  }}
  visit(out);console.log('Unified product layout: '+count+' product documents');
 }
