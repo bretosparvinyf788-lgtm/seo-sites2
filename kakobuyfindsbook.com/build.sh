@@ -12,3 +12,6 @@ test -f dist/index.html
 # Enable the existing GA4 stream in the Cloudflare Pages release.
 sed -i 's/^  analyticsEnabled: false,$/  analyticsEnabled: true,/' dist/config.js
 grep -Fq "  analyticsEnabled: true," dist/config.js
+
+
+node ../product-layout-build.mjs dist

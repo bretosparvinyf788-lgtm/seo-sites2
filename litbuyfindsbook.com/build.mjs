@@ -56,3 +56,7 @@ function checkFiles(directory) {
 checkFiles('dist');
 if (fileCount > 20000) throw new Error('This release exceeds 20,000 files');
 console.log('Built ' + products.length + ' products across ' + platforms.length + ' platforms (' + fileCount + ' files)');
+
+
+import {applyProductLayout} from '../product-layout-build.mjs';
+applyProductLayout('dist');

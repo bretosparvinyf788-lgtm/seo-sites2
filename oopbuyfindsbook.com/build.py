@@ -245,3 +245,7 @@ sitemap('sitemap-products.xml', ['/product/'+p.get('weidianId', p['id'])+'/' for
 sitemap('sitemap.xml', ['/sitemap-pages.xml','/sitemap-products.xml',*[f'/sitemap-{lang}.xml' for lang in languages]], index=True)
 (DIST / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n')
 print(f'Built {len(catalog)} product pages and {len(languages)} language homepages.')
+
+
+import subprocess
+subprocess.run(['node','../product-layout-build.mjs','dist'],check=True)

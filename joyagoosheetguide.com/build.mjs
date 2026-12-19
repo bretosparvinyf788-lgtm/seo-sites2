@@ -62,3 +62,7 @@ function countFiles(directory) {
 const files = countFiles('dist');
 if (files > 20000) throw new Error('Pages release exceeds 20,000 files');
 console.log(JSON.stringify({ products: products.length, files, ...localized }));
+
+
+import {applyProductLayout} from '../product-layout-build.mjs';
+applyProductLayout('dist');

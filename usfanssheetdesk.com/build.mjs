@@ -61,3 +61,7 @@ fs.writeFileSync('dist/_headers','/*\n  Referrer-Policy: no-referrer\n  X-Conten
 if(process.env.CF_PAGES_BRANCH&&process.env.CF_PAGES_BRANCH!=='main'){fs.appendFileSync('dist/_headers','/*\n  X-Robots-Tag: noindex, nofollow\n');fs.writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n')}
 if(fs.existsSync('verification'))fs.cpSync('verification','dist',{recursive:true});
 console.log(`Prepared ${c.length} products, ${manifest.galleries} verified galleries and production-only analytics.`);
+
+
+import {applyProductLayout} from '../product-layout-build.mjs';
+applyProductLayout('dist');

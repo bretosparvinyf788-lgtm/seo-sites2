@@ -8,3 +8,6 @@ printf '%s  %s\n' 'a3026f0d60036eb2b5d4726e49df9eb5d6b95002465054322fb2baefdf685
 tar --exclude=template.html -xzf "$archive"
 python3 build.py
 cp 404.html dist/404.html
+
+
+node ../product-layout-build.mjs dist

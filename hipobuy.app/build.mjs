@@ -20,3 +20,7 @@ fs.writeFileSync('dist/_headers','/*\n  Referrer-Policy: no-referrer\n  X-Conten
 fs.writeFileSync('dist/_redirects','https://www.hipobuy.app/* https://hipobuy.app/:splat 301\n');
 if(process.env.CF_PAGES_BRANCH&&process.env.CF_PAGES_BRANCH!=='main'){fs.appendFileSync('dist/_headers','/*\n  X-Robots-Tag: noindex, nofollow\n');fs.writeFileSync('dist/robots.txt','User-agent: *\nDisallow: /\n')}
 console.log(JSON.stringify({products:products.length,files:count,detailPhotos:'upper viewer',language_maps:localized.languages,analytics:'formal hostname only'}));
+
+
+import {applyProductLayout} from '../product-layout-build.mjs';
+applyProductLayout('dist');
