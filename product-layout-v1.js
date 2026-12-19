@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v1';
+  const id='km-product-layout-v2';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -21,6 +21,28 @@
 .km-qc-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important;width:100%!important;max-width:100%!important;overflow:visible!important;max-height:none!important}
 .km-qc-grid>*{min-width:0!important;width:100%!important;box-sizing:border-box}
 .km-qc-grid img{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:contain!important;background:#fff;border-radius:8px}
+
+/* Keep the right column the same height as the natural seller-photo column. */
+.km-detail-right.km-balanced{display:flex!important;flex-direction:column!important;gap:8px!important;min-width:0!important}
+.km-balanced>*{flex:0 0 auto;min-width:0;max-width:100%;margin-block:0!important}
+.km-balanced>.km-style-slot,.km-balanced>.km-style-standalone{order:100;min-width:0;margin-top:8px!important;margin-bottom:0!important}
+.km-style-section{display:flex!important;flex-direction:column!important;min-height:0;gap:8px!important}
+.km-style-section>.km-style-grid{order:100}
+.km-style-grid{grid-auto-rows:max-content;align-items:start!important;align-content:start!important}
+.km-style-grid figcaption,.km-style-grid .style-caption,.km-style-grid .variant-caption,.km-style-grid .photo-caption{display:none!important}
+.km-style-follow{display:none!important}
+.km-balanced>.km-style-heading{order:99;margin-top:8px!important}
+@media(min-width:701px){
+ .km-detail-layout:has(>.km-balanced){align-items:stretch!important}
+ .km-detail-layout:has(>.km-balanced)>.km-detail-left{align-self:start!important}
+ .km-detail-right.km-balanced{contain:size;align-self:stretch!important;min-height:0!important;height:auto!important;overflow-y:auto;overflow-x:hidden;box-sizing:border-box}
+ .km-balanced>.km-style-slot:not(.km-style-standalone){flex:1 1 0!important;min-height:120px!important;display:flex!important;flex-direction:column!important;overflow:hidden}
+ .km-style-slot .km-style-section{flex:1 1 0;min-height:0}
+ .km-style-slot .km-style-grid,.km-balanced>.km-style-standalone{flex:1 1 0!important;min-height:80px!important;max-height:none!important;overflow-y:auto!important;overflow-x:hidden!important}
+ .km-balanced h1{line-height:1.2!important;margin-bottom:0!important}
+}
+@media(max-width:700px){.km-detail-right.km-balanced{contain:none;height:auto!important;overflow:visible!important}.km-balanced>.km-style-slot{flex:0 0 auto!important;min-height:0!important}.km-balanced>.km-style-standalone{max-height:290px!important}}
+
 @media(max-width:950px){.km-detail-layout{gap:24px!important}.km-style-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.km-qc-grid{gap:12px!important}}
 @media(max-width:700px){.km-detail-layout{grid-template-columns:minmax(0,1fr)!important;gap:22px!important}.km-qc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.km-style-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;max-height:290px!important}.km-seller-strip>*{flex-basis:68px!important;min-width:68px!important;width:68px!important}.km-qc-section{margin-top:24px!important;padding-top:24px!important}}
 `;
@@ -28,7 +50,7 @@
   const sell='.seller-thumbs,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
   const styleSection='.product-styles,.gallery-styles,.style-photos,.pages-style-photos,.style-section,.variant-section,.style-gallery,.product-variants';
   const styleGrid='.pages-style-grid,.style-grid,.styles-grid,.variant-grid,.style-thumbs,.variant-thumbs,.qc-grid,.qcgrid,.style-photos-grid';
-  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list';
+  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list,.qc>.grid,.reference-grid';
   const section='.qc-section,.qc-panel,.qc-gallery,.qc,.reference-section,section';
   const isReact=()=>!!doc.querySelector('[id="__next"],script[src*="/_next/"],script[src*="/assets/index-"]');
   const tag=(el,cls)=>{if(el)el.classList.add(cls)};
@@ -43,18 +65,18 @@
     const right=kids.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info'))||kids.find(x=>x.querySelector('h1,.detail-price,.big-price,.price'));
     const left=kids.find(x=>x!==right&&(x.matches('img')||x.querySelector('img')));
     if(!left||!right)return;
-    tag(root,'km-detail-layout');tag(left,'km-detail-left');tag(right,'km-detail-right');
-    let main=left.matches('img')?left:left.querySelector('#detail-main,#main-photo,#main-image,#detail-image,.detail-main-img,.cover,.detail-main-image img,.gallery-main img,.detail-image img,.detail-media img,.main-photo img')||left.querySelector('img');
+    tag(root,'km-detail-layout');tag(left,'km-detail-left');tag(right,'km-detail-right');tag(right,'km-balanced');
+    let main=left.matches('img')?left:left.querySelector('#detail-main,#main-photo,#main-image,#detail-image,.detail-main-img,.cover,.detail-main-image img,.gallery-main img,.detail-image img,.detail-media img,.main-photo img,.mainphoto img')||left.querySelector('img');
     if(main&&main.tagName!=='IMG')main=main.querySelector('img');
-    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame'))tag(parent,'km-main-frame')}
+    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto'))tag(parent,'km-main-frame')}
     const strip=left.querySelector(sell);
     if(strip){tag(strip,'km-seller-strip');
-      if(!isReact()&&!left.querySelector('.seller-gallery-label,.gallery-label,.gallery-top,.km-seller-title')&&!strip.previousElementSibling?.matches('h2,h3')){
+      if(!isReact()&&!left.querySelector('.seller-gallery-label,.gallery-label,.gallery-top,.km-seller-title,.seller-gallery')&&!strip.previousElementSibling?.matches('h2,h3')){
         const l=(doc.documentElement.lang||'en').toLowerCase().split('-')[0];
         const words={en:'Seller photos',es:'Fotos del vendedor',fr:'Photos du vendeur',de:'Verkäuferfotos',it:'Foto del venditore',pt:'Fotos do vendedor',nl:'Verkopersfoto’s',pl:'Zdjęcia sprzedawcy',ru:'Фото продавца',uk:'Фото продавця',tr:'Satıcı fotoğrafları',ar:'صور البائع',ja:'出品者の写真',ko:'판매자 사진',zh:'卖家图片',vi:'Ảnh người bán',th:'รูปภาพผู้ขาย',id:'Foto penjual',ms:'Foto penjual',sv:'Säljarfoton',da:'Sælgerfotos',no:'Selgerbilder',fi:'Myyjän kuvat',cs:'Fotografie prodejce',ro:'Fotografiile vânzătorului',el:'Φωτογραφίες πωλητή',he:'תמונות המוכר',hi:'विक्रेता की तस्वीरें',hu:'Eladói fotók'};
         const heading=doc.createElement('h2');heading.className='km-seller-title';heading.textContent=words[l]||words.en;strip.before(heading);
       }
-      if(!isReact()&&strip.children.length>1&&!left.querySelector('.gallery-controls,.gallery-prev,.gallery-next,.km-seller-nav,[data-prev],[data-next]')){
+      if(!isReact()&&strip.children.length>1&&!left.querySelector('.gallery-controls,.gallery-prev,.gallery-next,.gallery-scroll,.km-seller-nav,[data-prev],[data-next]')){
         const nav=doc.createElement('div');nav.className='km-seller-nav';
         for(const [d,label] of [[-1,'‹'],[1,'›']]){const b=doc.createElement('button');b.type='button';b.textContent=label;b.title=label;b.setAttribute('aria-label',label);b.addEventListener('click',()=>strip.scrollBy({left:d*Math.max(strip.clientWidth*.75,80),behavior:'smooth'}));nav.append(b)}
         strip.after(nav);
@@ -64,6 +86,25 @@
       const grid=s.querySelector(styleGrid);if(!grid||!grid.querySelector('img'))continue;
       tag(s,'km-style-section');tag(grid,'km-style-grid');
       if(!right.contains(s)&&!isReact()&&!s.contains(root)&&!s.closest('.km-detail-left'))right.append(s);
+    }
+    // On the original OrientDig layout the style rail is a direct child rather than a section.
+    if(!right.querySelector('.km-style-grid')){
+      const orientGrid=right.querySelector(':scope > .thumbs');
+      if(orientGrid?.querySelector('img')){
+        tag(orientGrid,'km-style-grid');tag(orientGrid,'km-style-standalone');
+        if(orientGrid.previousElementSibling?.matches('h2,h3'))tag(orientGrid.previousElementSibling,'km-style-heading');
+      }
+    }
+    const actualStyle=right.querySelector('.km-style-grid');
+    if(actualStyle){
+      tag(right,'km-balanced');
+      let slot=actualStyle;while(slot.parentElement!==right&&slot.parentElement)slot=slot.parentElement;
+      tag(slot,'km-style-slot');
+      // Do not show the descriptive/footer blocks after the style gallery. Interactive
+      // purchase/utility controls remain available before the style block through CSS ordering.
+      const textOnly=e=>e.matches('p,small,div,aside,footer,section,span,dl,details')&&!e.matches('details')&&!e.querySelector('a,button,input,select,textarea,img,h1,[role="button"],[tabindex]')&&!e.matches('[role="button"],[tabindex]');
+      for(let e=slot.nextElementSibling;e;e=e.nextElementSibling){if(textOnly(e))tag(e,'km-style-follow')}
+      for(let e=actualStyle.nextElementSibling;e;e=e.nextElementSibling){if(textOnly(e))tag(e,'km-style-follow')}
     }
     for(const grid of doc.querySelectorAll(qcGrid)){
       if(grid.closest(styleSection)||grid.classList.contains('km-style-grid')||!grid.querySelector('img'))continue;
