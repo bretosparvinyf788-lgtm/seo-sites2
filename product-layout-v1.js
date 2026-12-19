@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v5';
+  const id='km-product-layout-v6';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -116,6 +116,31 @@
  .km-style-grid,.km-style-slot .km-style-grid,.km-balanced>.km-style-standalone{grid-template-columns:repeat(4,minmax(0,1fr))!important;flex:0 0 auto!important;max-height:260px!important;overflow-y:auto!important}
  .km-qc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
 }
+/* Independent mobile dimensions, based on the actual usable viewport (not theme padding). */
+@media(max-width:800px){
+ :root{--km-content-width:min(560px,calc(var(--km-viewport-width,100vw) - 32px));--km-rail-edge:58px;--km-column-gap:20px;--km-mobile-style-edge:calc((var(--km-content-width) - 24px)/4);--km-mobile-qc-edge:calc((var(--km-content-width) - 10px)/2)}
+ .km-detail-layout{width:var(--km-content-width)!important;margin-inline:calc((100% - var(--km-content-width))/2)!important;gap:20px!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto!important;box-sizing:border-box!important}
+ .km-detail-layout>.km-detail-left,.km-detail-layout>.km-detail-right{width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;box-sizing:border-box!important}
+ .km-detail-layout>.km-detail-left{gap:8px!important;overflow:hidden!important}
+ .km-detail-left>.km-photo-slot,.km-detail-left>.km-main-frame,.km-detail-left>.km-main-image{width:100%!important;height:var(--km-content-width)!important;min-height:var(--km-content-width)!important;max-height:var(--km-content-width)!important;aspect-ratio:1/1!important;box-sizing:border-box!important;border:0!important;padding:0!important;margin:0!important;border-radius:8px!important}
+ .km-detail-left .km-photo-slot .km-main-image,.km-detail-left .km-main-frame .km-main-image,.km-detail-left>.km-main-image{width:100%!important;height:var(--km-content-width)!important;min-height:0!important;max-height:var(--km-content-width)!important;max-width:100%!important;object-fit:contain!important;aspect-ratio:1/1!important;margin:0!important;padding:0!important;border:0!important;box-sizing:border-box!important;border-radius:8px!important}
+ .km-detail-left .km-seller-strip{height:66px!important;min-height:66px!important;max-height:66px!important;gap:8px!important;overflow-x:auto!important;overflow-y:hidden!important;scroll-snap-type:x proximity;scrollbar-width:thin;overscroll-behavior-x:contain}
+ .km-detail-left .km-seller-strip>*{width:58px!important;height:58px!important;min-width:58px!important;max-width:58px!important;flex:0 0 58px!important;box-sizing:border-box!important}
+ .km-detail-right.km-balanced{gap:10px!important;min-height:0!important;height:auto!important;max-height:none!important;overflow:visible!important;contain:none!important}
+ .km-detail-right .km-clean-title{font-size:22px!important;line-height:1.3!important;margin:0!important;overflow-wrap:anywhere!important}
+ .km-detail-right .km-clean-price{font-size:21px!important;line-height:1.3!important;margin:0!important}
+ .km-detail-right .km-clean-control{width:100%!important;max-width:100%!important;height:46px!important;min-height:46px!important;max-height:46px!important;padding:6px 12px!important;font-size:14px!important;line-height:1.25!important;box-sizing:border-box!important;border-radius:7px!important;white-space:normal!important;overflow-wrap:anywhere!important}
+ .km-balanced>.km-style-slot,.km-balanced>.km-style-standalone{width:100%!important;max-width:100%!important;padding-inline:0!important;padding-top:12px!important;margin-top:8px!important;gap:8px!important;box-sizing:border-box!important}
+ .km-style-section{padding:0!important;margin:0!important}
+ .km-style-section h2,.km-style-section h3,.km-style-heading{font-size:16px!important;line-height:1.3!important;margin:0!important}
+ .km-style-grid,.km-style-slot .km-style-grid,.km-balanced>.km-style-standalone{width:100%!important;max-width:100%!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:var(--km-mobile-style-edge)!important;gap:8px!important;padding:0!important;max-height:calc(var(--km-mobile-style-edge)*2 + 8px)!important;overflow-y:auto!important;overflow-x:hidden!important;box-sizing:border-box!important;scrollbar-width:thin;overscroll-behavior-y:contain}
+ .km-style-grid>*{height:var(--km-mobile-style-edge)!important;min-height:0!important;max-height:var(--km-mobile-style-edge)!important;width:100%!important;padding:0!important;margin:0!important;box-sizing:border-box!important;overflow:hidden!important;border:0!important;border-radius:6px!important}
+ .km-style-grid img{height:100%!important;width:100%!important;object-fit:contain!important;border-radius:6px!important}
+ .km-qc-section{margin-top:24px!important;padding-top:16px!important;padding-inline:0!important;box-sizing:border-box!important}
+ .km-qc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;grid-auto-rows:minmax(calc(var(--km-mobile-qc-edge)*0.75),auto)!important;padding:0!important;align-content:start!important;box-sizing:border-box!important}
+ .km-qc-grid>.km-qc-tile{display:block!important;width:100%!important;height:calc(var(--km-mobile-qc-edge)*0.75)!important;min-height:0!important;max-height:calc(var(--km-mobile-qc-edge)*0.75)!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important;box-sizing:border-box!important;border-radius:7px!important}
+ .km-qc-grid>.km-qc-tile img,.km-qc-grid>img.km-qc-tile{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;aspect-ratio:4/3!important;object-fit:contain!important;border-radius:7px!important}
+}
 
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
@@ -196,6 +221,7 @@
   function apply(){
     pending=false;
     if(!isProduct()||!doc.head||!doc.body)return;
+    updateViewport();
     if(!doc.getElementById(id)){const st=doc.createElement('style');st.id=id;st.textContent=css;doc.head.append(st)}
     // Prefer the innermost valid two-column layout; outer .detail wrappers may also contain QC.
     const eligiblePhotoPanel=x=>!x.matches('.qc,.qc-section,.qc-gallery,.detail-qc,.reference-section,.qc-panel')&&!x.querySelector('h1')&&(x.matches('img')||x.querySelector('img'));
@@ -262,10 +288,12 @@
     for(const section of doc.querySelectorAll('main .decision-section,main .agent-picker,main .other-agents,main .other-platforms,main .agent-links,main .platform-picker,main .other-agent-picker'))if(!section.contains(root)&&!section.contains(right)&&!section.querySelector('.km-clean-buy'))tag(section,'km-clean-hidden');
     for(const grid of doc.querySelectorAll(qcGrid)){
       if(grid.closest(styleSection)||grid.classList.contains('km-style-grid')||!grid.querySelector('img'))continue;
+      for(const child of grid.children){child.classList.toggle('km-qc-tile',child.matches('img')||child.querySelectorAll('img').length===1)}
       tag(grid,'km-qc-grid');const sec=grid.parentElement?.closest(section)||grid.closest(section);if(sec&&!sec.contains(root))tag(sec,'km-qc-section');else {let e=grid.previousElementSibling;for(let n=0;e&&n<3;n++,e=e.previousElementSibling){if(e.matches('h2,h3,.qc-heading,.section-heading,.section-title')){tag(e,'km-qc-heading-axis');break}if(e.matches('p'))tag(e,'km-qc-heading-axis')}}
     }
   }
   function schedule(){if(isProduct()&&!pending){pending=true;requestAnimationFrame(apply)}}
-  function start(){schedule();new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
+  function updateViewport(){const w=doc.documentElement.clientWidth;if(w>0){const v=w+'px';if(doc.documentElement.style.getPropertyValue('--km-viewport-width')!==v)doc.documentElement.style.setProperty('--km-viewport-width',v)}}
+  function start(){schedule();window.addEventListener('resize',()=>{if(isProduct()){updateViewport();schedule()}},{passive:true});new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
