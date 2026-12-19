@@ -10,3 +10,5 @@ test -f public/sitemap.xml
 python3 orient-sync.py
 
 node ../product-layout-build.mjs public
+
+printf "%s\n" "Product clean layout revision 20261219e"

@@ -43,9 +43,9 @@ if(legacy&&location.search&&!window.__pagesRendered&&!window.__pagesRendering){w
 })();
 
 ;(()=>{
-  const isProduct=()=>/\/(?:product|products)\/\d+(?:\/|$)/i.test(location.pathname);
+  const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v2';
+  const id='km-product-layout-v4';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -89,30 +89,125 @@ if(legacy&&location.search&&!window.__pagesRendered&&!window.__pagesRendering){w
 
 @media(max-width:950px){.km-detail-layout{gap:24px!important}.km-style-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}.km-qc-grid{gap:12px!important}}
 @media(max-width:700px){.km-detail-layout{grid-template-columns:minmax(0,1fr)!important;gap:22px!important}.km-qc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.km-style-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;max-height:290px!important}.km-seller-strip>*{flex-basis:68px!important;min-width:68px!important;width:68px!important}.km-qc-section{margin-top:24px!important;padding-top:24px!important}}
+/* Minimal product details: gallery, title, price, own-platform action, copy and styles. */
+.km-detail-layout{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px!important;margin-inline:auto!important;max-width:1160px!important;width:100%;box-sizing:border-box}
+.km-detail-left,.km-detail-right{box-sizing:border-box}
+.km-clean-hidden{display:none!important}
+.km-detail-left .km-seller-title,.km-detail-left .seller-gallery-label,.km-detail-left .gallery-source,.km-detail-left .gallery-label,.km-detail-left .km-seller-nav{display:none!important}
+.km-detail-left .km-seller-strip{margin-top:8px!important;padding-bottom:4px!important}
+.km-seller-strip>*{flex-basis:64px!important;width:64px!important;min-width:64px!important;max-width:64px!important}
+.km-detail-right.km-balanced{gap:12px!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.km-clean-title{order:0!important;line-height:1.25!important;font-size:clamp(20px,2.15vw,32px)!important}
+.km-clean-price{order:1!important;font-size:clamp(19px,1.9vw,27px)!important;font-weight:650!important}
+.km-clean-buy-wrap{order:2!important}
+.km-clean-copy-wrap{order:3!important}
+.km-clean-action{width:100%!important;max-width:100%!important;min-width:0!important;display:flex!important;flex-direction:column!important;gap:10px!important;box-sizing:border-box;font-size:0!important;padding:0!important;border:0!important;background:transparent!important;line-height:0!important}
+.km-clean-action *:not(.km-clean-control):not(.km-clean-control *):not(:has(.km-clean-control)){display:none!important}
+.km-clean-control{width:100%!important;max-width:none!important;min-height:44px!important;padding:10px 14px!important;box-sizing:border-box;display:flex!important;justify-content:center!important;align-items:center!important;gap:6px!important;font-size:14px!important;line-height:1.35!important;text-align:center!important;border-radius:7px!important;white-space:normal!important;text-decoration:none!important;cursor:pointer}
+.km-clean-control *{font-size:inherit!important;line-height:inherit!important}
+.km-clean-copy{border:1px solid rgba(127,127,127,.38)!important;background:transparent!important;color:inherit!important}
+.km-clean-buy:not([class*="primary"]):not([class*="yellow"]):not([class*="solid"]){border:1px solid currentColor}
+.km-balanced>.km-style-slot,.km-balanced>.km-style-standalone{order:100!important;border-top:1px solid rgba(127,127,127,.24)!important;padding-top:14px!important;margin-top:6px!important}
+.km-style-grid{gap:8px!important}
+.km-style-grid>*{padding:0!important;border-radius:6px!important}
+.km-style-grid img{border-radius:6px!important}
+.km-qc-section{max-width:1160px!important;width:100%;margin-inline:auto!important;box-sizing:border-box}
+.km-qc-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+.km-qc-grid img{aspect-ratio:4/3!important;object-fit:contain!important}
+@media(max-width:700px){.km-detail-layout{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}.km-detail-right.km-balanced{gap:10px!important}.km-qc-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.km-seller-strip>*{flex-basis:58px!important;width:58px!important;min-width:58px!important;max-width:58px!important}}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
-  const sell='.seller-thumbs,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
+  const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
   const styleSection='.product-styles,.gallery-styles,.style-photos,.pages-style-photos,.style-section,.variant-section,.style-gallery,.product-variants';
-  const styleGrid='.pages-style-grid,.style-grid,.styles-grid,.variant-grid,.style-thumbs,.variant-thumbs,.qc-grid,.qcgrid,.style-photos-grid';
-  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list,.qc>.grid,.reference-grid';
+  const styleGrid='.pages-style-grid,.style-grid,.styles-grid,.variant-grid,.style-thumbs,.variant-thumbs,.qc-grid,.qcgrid,.style-photos-grid,.qc-gallery';
+  const qcGrid='.qc-grid,.qcgrid,.qc-images,.qc-photos,.qc-photo-grid,.qc-list,.qc>.grid,.reference-grid,.section>.refs,.detail-qc>.cards,.qc-panel>.qc-gallery';
   const section='.qc-section,.qc-panel,.qc-gallery,.qc,.reference-section,section';
   const isReact=()=>!!doc.querySelector('[id="__next"],script[src*="/_next/"],script[src*="/assets/index-"]');
   const tag=(el,cls)=>{if(el)el.classList.add(cls)};
+  const platformByDomain={
+    hipobuy:['hipobuy.com'],usfans:['usfans.com'],litbuy:['litbuy.com'],joyagoo:['joyagoo.com'],
+    oopbuy:['oopbuy.com'],cssbuy:['cssbuy.com','cssb.uy'],lovegobuy:['lovegobuy.com'],
+    kakobuy:['kakobuy.com','ikako.vip'],superbuy:['superbuy.com'],sugargoo:['sugargoo.com'],
+    vigorbuy:['vigorbuy.com'],orientdig:['orientdig.com'],ootdbuy:['ootdbuy.com'],
+    lolobuy:['lolobuy.com'],pikobuy:['pikobuy.com']
+  };
+  const copyLabels={en:['Copy Weidian link','Copied'],zh:['复制微店链接','已复制'],de:['Weidian-Link kopieren','Kopiert'],fr:['Copier le lien Weidian','Copié'],es:['Copiar enlace de Weidian','Copiado'],it:['Copia link Weidian','Copiato'],pt:['Copiar link Weidian','Copiado'],nl:['Weidian-link kopiëren','Gekopieerd'],pl:['Kopiuj link Weidian','Skopiowano'],ru:['Копировать ссылку Weidian','Скопировано'],uk:['Копіювати посилання Weidian','Скопійовано'],tr:['Weidian bağlantısını kopyala','Kopyalandı'],ar:['نسخ رابط Weidian','تم النسخ'],ja:['Weidianリンクをコピー','コピー済み'],ko:['Weidian 링크 복사','복사됨'],vi:['Sao chép liên kết Weidian','Đã sao chép'],th:['คัดลอกลิงก์ Weidian','คัดลอกแล้ว'],id:['Salin tautan Weidian','Disalin'],ms:['Salin pautan Weidian','Disalin'],sv:['Kopiera Weidian-länk','Kopierad'],da:['Kopiér Weidian-link','Kopieret'],no:['Kopier Weidian-lenke','Kopiert'],fi:['Kopioi Weidian-linkki','Kopioitu'],cs:['Kopírovat odkaz Weidian','Zkopírováno'],ro:['Copiază linkul Weidian','Copiat'],el:['Αντιγραφή συνδέσμου Weidian','Αντιγράφηκε'],he:['העתקת קישור Weidian','הועתק'],hu:['Weidian-link másolása','Másolva']};
+  const directChild=(el,right)=>{while(el&&el.parentElement!==right){el=el.parentElement}return el};
+  const ownPurchase=(a,hosts)=>{
+    try{const u=new URL(a.getAttribute('href'),location.href),h=u.hostname.toLowerCase();
+      return hosts.some(x=>h===x||h.endsWith('.'+x))&&!/register|sign.?up|login|passport|member\/register/i.test(u.pathname+u.search)&&(/product|goods|item|\/buy\b|url=|productlink|producturl/i.test(u.pathname+u.search)||a.matches('.purchase,.purchase-cta,.buy-button,.primary-button'));
+    }catch{return false}
+  };
+  const copyControl=e=>e.matches('.km-copy-fallback,.copy,.copy-button,.copy-link,.copy-btn,[data-copy],[data-copy-url],[data-action*="copy"],[data-action*="clipboard"]')||/copy|clipboard|复制|copiar|copi[ae]|kopie|kopir|скоп|копир|คัดลอก|sao chép|salin|نسخ|コピー|복사|kopyala|kopiuj|másol/i.test([e.getAttribute('aria-label'),e.getAttribute('title'),e.textContent].join(' '));
+  function weidianSource(right,buy){
+    for(const a of [...right.querySelectorAll('a[href*="weidian.com/item.html"]')].filter(x=>{try{return new URL(x.href).hostname.endsWith('weidian.com')}catch{return false}}).concat(buy?[buy]:[])){
+      if(a.closest('.km-style-grid'))continue;
+      let h=a.getAttribute('href')||'';for(let i=0;i<2;i++){try{h=decodeURIComponent(h)}catch{break}}
+      const m=h.match(/weidian\.com\/item\.html[^\s#]*?[?&]itemID=(\d{8,12})/i);
+      if(m)return 'https://weidian.com/item.html?itemID='+m[1];
+    }
+    if(buy){const u=new URL(buy.href),p=u.pathname,s=u.searchParams;let m=p.match(/(?:item-micro-|product\/(?:weidian|2|3)\/)(\d{8,12})(?:\D|$)/i);
+      if(!m&&/weidian/i.test(u.href)){const k=s.get('id')||s.get('itemID')||s.get('productId');if(/^\d{8,12}$/.test(k||''))m=[k,k]}
+      if(m)return 'https://weidian.com/item.html?itemID='+m[1];}
+    // An explicit marketplace identifier is safe; do not use the local catalog ID.
+    for(const e of right.querySelectorAll('dl,.source-id,.detail-reference,.listing-ref,.detail-facts,.detail-data,.detail-meta,.notice')){
+      const t=e.textContent||'',m=t.match(/(?:Weidian\s*(?:item\s*)?ID|Marketplace\s*(?:item\s*)?ID|微店商品ID|微店ID)\s*[:：#]?\s*(\d{8,12})/i);
+      if(m)return 'https://weidian.com/item.html?itemID='+m[1];
+    }
+    return '';
+  }
+  function cleanInfo(right){
+    const hostname=location.hostname.replace(/^www\./,'');
+    const hosts=Object.entries(platformByDomain).find(([k])=>hostname.startsWith(k))?.[1]||[];
+    if(!hosts.length)return;
+    let h=right.querySelector('h1');
+    if(!h){const external=right.closest('main')?.querySelector('h1');if(external&&!right.contains(external)){h=doc.createElement('h1');h.className='km-local-title';h.textContent=external.textContent;right.prepend(h);tag(external,'km-clean-hidden')}}
+    if(!h)return;
+    const price=right.querySelector('.detail-price,.big-price,.price,.money,.product-price,.price-value,[data-price]')||
+      [...right.children].find(e=>e!==h&&e.matches('p,span,div')&&e.textContent.trim().length<40&&/(?:USD|EUR|GBP|CNY|JPY|CAD|AUD|[$€£¥₹₽]|美元|人民币)\s*\d|\d[\d., ]*\s*(?:USD|EUR|GBP|CNY|JPY|CAD|AUD|[$€£¥₹₽]|美元)/i.test(e.textContent));
+    const style=right.querySelector('.km-style-grid');
+    const buy=[...right.querySelectorAll('a[href]')].find(a=>!style?.contains(a)&&ownPurchase(a,hosts));
+    let copy=[...right.querySelectorAll('button,a[role="button"],[data-copy],[data-copy-url]')].find(e=>!style?.contains(e)&&copyControl(e)&&!e.matches('.km-copy-fallback'));
+    const source=weidianSource(right,buy);
+    if(source){
+      copy=right.querySelector('.km-copy-fallback');
+      if(!copy){copy=doc.createElement('button');copy.type='button';copy.className='km-copy-fallback';right.append(copy);
+        copy.addEventListener('click',async()=>{const url=copy.dataset.source,lang=(doc.documentElement.lang||'en').split('-')[0],labels=copyLabels[lang]||copyLabels.en;try{await navigator.clipboard.writeText(url);copy.textContent=labels[1];setTimeout(()=>{if(copy.isConnected)copy.textContent=labels[0]},1500)}catch{window.prompt(labels[0],url)}});
+      }
+      copy.dataset.source=source;const l=(doc.documentElement.lang||'en').split('-')[0];if(!copy.textContent)copy.textContent=(copyLabels[l]||copyLabels.en)[0];
+    }
+    // Keep only the existing title, verified price, this site's purchase link, original link copy,
+    // and the existing style gallery. Never infer an affiliate target from another agent's link.
+    for(const e of right.querySelectorAll('.km-clean-control')){if(e!==buy&&e!==copy){e.classList.remove('km-clean-control','km-clean-buy','km-clean-copy');}}
+    const allowed=new Map();
+    function mark(e,cls,wrapClass){if(!e)return;const top=directChild(e,right);if(!top)return;tag(e,cls);allowed.set(top,true);if(wrapClass){tag(top,wrapClass);if(top!==e)tag(top,'km-clean-action');}}
+    mark(h,'km-clean-title');mark(price,'km-clean-price');
+    mark(buy,'km-clean-control','km-clean-buy-wrap');if(buy)tag(buy,'km-clean-buy');
+    mark(copy,'km-clean-control','km-clean-copy-wrap');if(copy)tag(copy,'km-clean-copy');
+    if(style){let slot=directChild(style,right);if(slot)allowed.set(slot,true);if(style.previousElementSibling?.matches('h2,h3')&&style.parentElement===right)allowed.set(style.previousElementSibling,true)}
+    for(const e of right.children){if(e.matches('script,style'))continue;if(allowed.has(e)){e.classList.remove('km-clean-hidden');}else tag(e,'km-clean-hidden')}
+    // Inside shared button wrappers, keep the permitted actions only.
+    for(const e of right.querySelectorAll('.km-clean-action'))for(const x of e.querySelectorAll('a[href],button,select,input,summary'))if(x!==buy&&x!==copy&&!x.contains(buy)&&!x.contains(copy))tag(x,'km-clean-hidden');
+  }
+
   let pending=false;
   function apply(){
     pending=false;
     if(!isProduct()||!doc.head||!doc.body)return;
     if(!doc.getElementById(id)){const st=doc.createElement('style');st.id=id;st.textContent=css;doc.head.append(st)}
-    const root=[...doc.querySelectorAll(layouts)].find(n=>{const children=[...n.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));return children.length>=2&&children.some(x=>x.matches('img')||x.querySelector('img'))&&children.some(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info')||x.querySelector('h1,.detail-price,.big-price,.price'))});
+    // Prefer the innermost valid two-column layout; outer .detail wrappers may also contain QC.
+    const eligiblePhotoPanel=x=>!x.matches('.qc,.qc-section,.qc-gallery,.detail-qc,.reference-section,.qc-panel')&&!x.querySelector('h1')&&(x.matches('img')||x.querySelector('img'));
+    const root=[...doc.querySelectorAll(layouts)].reverse().find(n=>{const children=[...n.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));const info=children.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info')||x.querySelector('h1,.detail-price,.big-price,.price,.money'));return !!info&&children.some(x=>x!==info&&eligiblePhotoPanel(x));});
     if(!root)return;
     const kids=[...root.children].filter(x=>!['SCRIPT','STYLE'].includes(x.tagName));
-    const right=kids.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info'))||kids.find(x=>x.querySelector('h1,.detail-price,.big-price,.price'));
-    const left=kids.find(x=>x!==right&&(x.matches('img')||x.querySelector('img')));
+    const right=kids.find(x=>x.matches('.detail-info,.detailcopy,.detail-copy,.product-info'))||kids.find(x=>x.querySelector('h1,.detail-price,.big-price,.price,.money'));
+    const left=kids.find(x=>x!==right&&eligiblePhotoPanel(x));
     if(!left||!right)return;
     tag(root,'km-detail-layout');tag(left,'km-detail-left');tag(right,'km-detail-right');tag(right,'km-balanced');
     let main=left.matches('img')?left:left.querySelector('#detail-main,#main-photo,#main-image,#detail-image,.detail-main-img,.cover,.detail-main-image img,.gallery-main img,.detail-image img,.detail-media img,.main-photo img,.mainphoto img')||left.querySelector('img');
     if(main&&main.tagName!=='IMG')main=main.querySelector('img');
-    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto'))tag(parent,'km-main-frame')}
+    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto,.detail-primary'))tag(parent,'km-main-frame')}
     const strip=left.querySelector(sell);
     if(strip){tag(strip,'km-seller-strip');
       if(!isReact()&&!left.querySelector('.seller-gallery-label,.gallery-label,.gallery-top,.km-seller-title,.seller-gallery')&&!strip.previousElementSibling?.matches('h2,h3')){
@@ -131,12 +226,19 @@ if(legacy&&location.search&&!window.__pagesRendered&&!window.__pagesRendering){w
       tag(s,'km-style-section');tag(grid,'km-style-grid');
       if(!right.contains(s)&&!isReact()&&!s.contains(root)&&!s.closest('.km-detail-left'))right.append(s);
     }
-    // On the original OrientDig layout the style rail is a direct child rather than a section.
+    // Litbuy/KakoBuy use direct style rails; Oopbuy/Sugargoo use a dedicated
+    // photo-group/detail-strip inside the right-hand column.
     if(!right.querySelector('.km-style-grid')){
-      const orientGrid=right.querySelector(':scope > .thumbs');
-      if(orientGrid?.querySelector('img')){
-        tag(orientGrid,'km-style-grid');tag(orientGrid,'km-style-standalone');
-        if(orientGrid.previousElementSibling?.matches('h2,h3'))tag(orientGrid.previousElementSibling,'km-style-heading');
+      const nested=right.querySelector('.photo-group .thumbs,.detail-strip .thumbs');
+      if(nested?.querySelector('img')){
+        const group=nested.closest('.photo-group,.detail-strip');
+        tag(group,'km-style-section');tag(nested,'km-style-grid');
+      }else{
+        const standalone=right.querySelector(':scope > .thumbs,:scope > .gallery-thumbs--style');
+        if(standalone?.querySelector('img')){
+          tag(standalone,'km-style-grid');tag(standalone,'km-style-standalone');
+          if(standalone.previousElementSibling?.matches('h2,h3'))tag(standalone.previousElementSibling,'km-style-heading');
+        }
       }
     }
     const actualStyle=right.querySelector('.km-style-grid');
@@ -150,9 +252,11 @@ if(legacy&&location.search&&!window.__pagesRendered&&!window.__pagesRendering){w
       for(let e=slot.nextElementSibling;e;e=e.nextElementSibling){if(textOnly(e))tag(e,'km-style-follow')}
       for(let e=actualStyle.nextElementSibling;e;e=e.nextElementSibling){if(textOnly(e))tag(e,'km-style-follow')}
     }
+    cleanInfo(right);
+    for(const section of doc.querySelectorAll('main .decision-section,main .agent-picker,main .other-agents,main .other-platforms,main .agent-links,main .platform-picker,main .other-agent-picker'))if(!section.contains(root)&&!section.contains(right)&&!section.querySelector('.km-clean-buy'))tag(section,'km-clean-hidden');
     for(const grid of doc.querySelectorAll(qcGrid)){
       if(grid.closest(styleSection)||grid.classList.contains('km-style-grid')||!grid.querySelector('img'))continue;
-      tag(grid,'km-qc-grid');const sec=grid.closest(section);if(sec&&!sec.contains(root))tag(sec,'km-qc-section');
+      tag(grid,'km-qc-grid');const sec=grid.parentElement?.closest(section)||grid.closest(section);if(sec&&!sec.contains(root))tag(sec,'km-qc-section');
     }
   }
   function schedule(){if(isProduct()&&!pending){pending=true;requestAnimationFrame(apply)}}

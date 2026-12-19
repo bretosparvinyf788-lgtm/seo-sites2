@@ -67,4 +67,4 @@ console.log(JSON.stringify({ products: products.length, files, ...localized }));
 import {applyProductLayout} from '../product-layout-build.mjs';
 applyProductLayout('dist');
 
-console.log("Product detail layout revision: 20261219b");
+console.log("Product detail layout revision: 20261219e");
