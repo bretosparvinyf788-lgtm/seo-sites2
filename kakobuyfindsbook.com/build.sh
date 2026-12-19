@@ -15,3 +15,5 @@ grep -Fq "  analyticsEnabled: true," dist/config.js
 
 
 node ../product-layout-build.mjs dist
+
+printf "%s\n" "Product detail layout revision: 20261219b"
