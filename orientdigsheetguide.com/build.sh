@@ -7,3 +7,4 @@ tar -xzf site.tar.gz
 rm site.tar.gz
 test -f public/index.html
 test -f public/sitemap.xml
+python3 orient-sync.py
