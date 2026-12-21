@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v11';
+  const id='km-product-layout-v12';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -246,6 +246,34 @@
  .km-detail-layout .km-detail-right .km-style-grid img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
 }
 
+
+/* Two visible rows only; allocate remaining space above the purchase controls. */
+.km-detail-layout>.km-detail-right.km-balanced>.km-clean-price-top:not(.km-clean-title-top){order:1!important}
+.km-detail-layout>.km-detail-right.km-balanced>.km-clean-title-top{order:0!important}
+.km-detail-layout>.km-detail-right.km-balanced>.km-clean-title-top .km-clean-price{margin-top:12px!important}
+@media(min-width:801px){
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-price-top:not(.km-clean-title-top){margin-top:auto!important;margin-bottom:0!important;flex-shrink:0!important}
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-buy-wrap:not(.km-clean-title-top):not(.km-clean-price-top){margin-top:auto!important;margin-bottom:0!important;flex-shrink:0!important}
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-title-top,
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-copy-wrap{flex-shrink:0!important}
+ .km-detail-layout>.km-balanced>.km-style-slot:not(.km-style-standalone),
+ .km-detail-layout .km-style-slot .km-style-chain,
+ .km-detail-layout .km-style-slot .km-style-section{
+  flex:0 0 auto!important;height:var(--km-style-box,144px)!important;min-height:0!important;max-height:var(--km-style-box,144px)!important;overflow:hidden!important
+ }
+ .km-detail-layout .km-detail-right .km-style-slot .km-style-grid,
+ .km-detail-layout .km-balanced>.km-style-standalone{
+  flex:0 0 auto!important;height:var(--km-style-box,144px)!important;min-height:0!important;max-height:var(--km-style-box,144px)!important;
+  grid-template-columns:repeat(var(--km-style-cols,3),minmax(0,1fr))!important;
+  grid-auto-rows:var(--km-style-row,68px)!important;scroll-snap-type:y proximity;
+ }
+}
+@media(max-width:800px){
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-price-top:not(.km-clean-title-top){margin-top:4px!important}
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-buy-wrap:not(.km-clean-price-top):not(.km-clean-title-top){margin-top:10px!important}
+ .km-detail-layout .km-detail-right .km-style-grid,.km-detail-layout .km-balanced>.km-style-standalone{max-height:calc(var(--km-rail-edge)*2 + 8px)!important}
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -312,7 +340,7 @@
     for(const e of right.querySelectorAll('.km-clean-control')){if(e!==buy&&e!==copy){e.classList.remove('km-clean-control','km-clean-buy','km-clean-copy');}}
     const allowed=new Map();
     function mark(e,cls,wrapClass){if(!e)return;const top=directChild(e,right);if(!top)return;tag(e,cls);allowed.set(top,true);if(wrapClass){tag(top,wrapClass);if(top!==e)tag(top,'km-clean-action');}}
-    mark(h,'km-clean-title');mark(price,'km-clean-price');
+    mark(h,'km-clean-title');mark(price,'km-clean-price');tag(directChild(h,right),'km-clean-title-top');if(price)tag(directChild(price,right),'km-clean-price-top');
     mark(buy,'km-clean-control','km-clean-buy-wrap');if(buy)tag(buy,'km-clean-buy');
     mark(copy,'km-clean-control','km-clean-copy-wrap');if(copy)tag(copy,'km-clean-copy');
     if(style){let slot=directChild(style,right);if(slot)allowed.set(slot,true);if(style.previousElementSibling?.matches('h2,h3')&&style.parentElement===right)allowed.set(style.previousElementSibling,true)}
@@ -324,24 +352,23 @@
 
   function fillStyleRows(grid){
     if(!grid||window.innerWidth<=800)return;
-    const width=grid.clientWidth,height=grid.clientHeight;
+    const right=grid.closest('.km-detail-right'),slot=right&&directChild(grid,right);
+    if(!right||!slot)return;
     const count=[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length;
-    if(!count||width<32||height<24)return;
-    const gap=8,maxCols=Math.min(6,count),minCols=count>=12?Math.min(maxCols,Math.max(3,Math.floor(width/90))):1;
-    let best=null;
-    for(let cols=minCols;cols<=maxCols;cols++){
-      const cell=(width-gap*(cols-1))/cols;
-      if(cell<28)continue;
-      const total=Math.ceil(count/cols);
-      const rows=Math.min(total,Math.max(1,Math.round((height+gap)/(cell+gap))));
-      const row=(height-gap*(rows-1))/rows;
-      if(row<24)continue;
-      const score=Math.abs(Math.log(row/cell))+0.035*(maxCols-cols)+(total===rows?0.18*(cols*rows-count)/(cols*rows):0);
-      if(!best||score<best.score)best={cols,rows,row,score};
-    }
-    if(!best)return;
-    const values={'--km-style-cols':String(best.cols),'--km-style-row':best.row.toFixed(3)+'px'};
-    for(const [key,value] of Object.entries(values))if(grid.style.getPropertyValue(key)!==value)grid.style.setProperty(key,value);
+    const width=grid.clientWidth||right.clientWidth;
+    if(!count||width<32)return;
+    const style=getComputedStyle(right), gap=8, flexGap=parseFloat(style.rowGap)||10;
+    const visible=[...right.children].filter(e=>{const s=getComputedStyle(e);return s.display!=='none'&&s.position!=='absolute'&&s.position!=='fixed'&&!e.matches('script,style')});
+    const other=visible.filter(e=>e!==slot).reduce((v,e)=>v+e.getBoundingClientRect().height,0);
+    const free=right.clientHeight-(parseFloat(style.paddingTop)||0)-(parseFloat(style.paddingBottom)||0)-other-flexGap*Math.max(0,visible.length-1)-4;
+    const cols=count<=2?count:count<=4?2:Math.min(3,count);
+    const rows=Math.min(2,Math.ceil(count/cols));
+    // Reserve breathing room above price and purchase; never expose a third partial row.
+    const cell=(width-gap*(cols-1))/cols;
+    const maxRow=Math.min(cell*1.08,(free-36-gap*(rows-1))/rows);
+    const row=Math.max(48,Math.floor(maxRow*100)/100),box=row*rows+gap*(rows-1);
+    const values={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px'};
+    for(const [key,value] of Object.entries(values))if(right.style.getPropertyValue(key)!==value)right.style.setProperty(key,value);
   }
   let pending=false;
   const observedGalleries=new WeakSet();
