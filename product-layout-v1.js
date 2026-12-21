@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v15';
+  const id='km-product-layout-v16';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -310,6 +310,30 @@
   margin-top:0!important;margin-bottom:0!important
  }
  .km-detail-layout.km-no-seller-rail>.km-detail-right.km-balanced{padding-bottom:0!important}
+}
+
+
+/* The shortened desktop viewer must resize every nested image wrapper, not
+   merely clip the square image inside its outer frame. */
+@media(min-width:801px){
+ .km-detail-layout>.km-detail-left>.km-photo-slot:not(img),
+ .km-detail-layout>.km-detail-left>.km-main-frame:not(img){
+  display:block!important;grid-template-rows:minmax(0,1fr)!important;align-content:stretch!important
+ }
+ .km-detail-layout>.km-detail-left .km-photo-slot .km-photo-inner,
+ .km-detail-layout>.km-detail-left .km-main-frame .km-photo-inner,
+ .km-detail-layout>.km-detail-left .km-photo-slot .km-main-frame{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;
+  min-width:0!important;max-width:100%!important;aspect-ratio:auto!important;box-sizing:border-box!important
+ }
+ .km-detail-layout>.km-detail-left .km-photo-slot:not(img) .km-main-image,
+ .km-detail-layout>.km-detail-left .km-main-frame:not(img) .km-main-image{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;
+  max-width:100%!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important
+ }
+ .km-detail-layout>.km-detail-left>.km-main-image{
+  aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important
+ }
 }
 
 `;

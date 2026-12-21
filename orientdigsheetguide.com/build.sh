@@ -11,4 +11,4 @@ python3 orient-sync.py
 
 node ../product-layout-build.mjs public
 
-printf "%s\n" "Product clean layout revision 20261221r-natural-detail"
+printf "%s\n" "Product clean layout revision 20261221s-contained-viewer"
