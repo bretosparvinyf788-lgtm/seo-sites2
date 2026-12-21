@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v17';
+  const id='km-product-layout-v18';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -453,16 +453,16 @@
   function fillStyleRows(grid,root,left,right,main){
     if(!root||!left||!right||!main)return;
     const loaded=main.complete&&main.naturalWidth>0&&main.naturalHeight>0;
-    const ratio=loaded?main.naturalWidth/main.naturalHeight:1;
+    const previous=photoLayoutWidths.get(root);
+    const ratio=loaded?main.naturalWidth/main.naturalHeight:(previous?.ratio||1);
     if(window.innerWidth<=800){
       const w=left.clientWidth;if(w>0)put(root,'--km-mobile-photo-height',Math.ceil(w/ratio)+'px');
       return;
     }
-    // Choose the initial main image's proportion once per product so changing
-    // a thumbnail changes only the viewer height, not the page's column width.
+    // Refit when the selected photo's intrinsic ratio changes.
     let basis=photoLayoutWidths.get(root);
-    if(!basis||basis.path!==location.pathname||(!basis.loaded&&loaded)){
-      basis={path:location.pathname,loaded,width:Math.max(310,Math.min(420,Math.round(360*ratio)))};
+    if(!basis||basis.path!==location.pathname||(loaded&&Math.abs((basis.ratio||1)-ratio)>0.005)||(!basis.loaded&&loaded)){
+      basis={path:location.pathname,loaded,ratio,width:Math.max(310,Math.min(420,Math.round(360*ratio)))};
       photoLayoutWidths.set(root,basis);
     }
     const available=Math.max(310,Math.floor((doc.documentElement.clientWidth-68)/2));
@@ -531,7 +531,11 @@
     }
     const picture=main.closest('picture');
     if(picture)for(const source of picture.querySelectorAll('source[srcset]'))save(source,'srcset',null);
+    const refit=()=>{if(main.isConnected&&grid.isConnected&&imageURL(main.getAttribute('src'))===url)fillStyleRows(grid,root,left,grid.closest('.km-detail-right'),main)};
+    main.addEventListener('load',refit,{once:true});
     save(main,'srcset',null);save(main,'sizes',null);save(main,'src',url);
+    if(typeof main.decode==='function')main.decode().then(refit,()=>schedule());
+    requestAnimationFrame(refit);schedule();
     if(img.alt)save(main,'alt',img.alt);
     tile.classList.add('km-style-selected');tile.setAttribute('aria-current','true');
     activeStylePreview={root,left,main,tile,attrs};
@@ -569,6 +573,8 @@
     }
   }
 
+  const observedMainImages=new WeakSet();
+  const mainSourceObserver=new MutationObserver(schedule);
   let pending=false;
   const observedGalleries=new WeakSet();
   const galleryObserver=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;
@@ -588,7 +594,7 @@
     tag(root,'km-detail-layout');tag(left,'km-detail-left');tag(right,'km-detail-right');tag(right,'km-balanced');
     let main=left.matches('img')?left:left.querySelector('#detail-main,#main-photo,#main-image,#detail-image,.detail-main-img,.cover,.detail-main-image img,.gallery-main img,.detail-image img,.detail-media img,.main-photo img,.mainphoto img')||left.querySelector('img');
     if(main&&main.tagName!=='IMG')main=main.querySelector('img');
-    if(main){tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto,.detail-primary'))tag(parent,'km-main-frame')}
+    if(main){if(!observedMainImages.has(main)){observedMainImages.add(main);main.addEventListener('load',schedule);mainSourceObserver.observe(main,{attributes:true,attributeFilter:['src','srcset']});}tag(main,'km-main-image');const parent=main.parentElement;if(parent!==left&&parent!==root&&parent.matches('.gallery-main,.detail-image,.detail-media,.detail-main-image,.main-photo,.gallery-cover,.image-frame,.mainphoto,.detail-primary'))tag(parent,'km-main-frame')}
     const strip=left.querySelector(sell);
     const photoTop=main&&directChild(main,left),railTop=strip&&directChild(strip,left);
     if(photoTop&&photoTop!==railTop){tag(photoTop,'km-photo-slot');if(photoTop!==main)tag(photoTop,'km-main-frame');for(let x=main.parentElement;x&&x!==photoTop&&photoTop.contains(x);x=x.parentElement)tag(x,'km-photo-inner')}
@@ -655,6 +661,6 @@
   }
   function schedule(){if(isProduct()&&!pending){pending=true;requestAnimationFrame(apply)}}
   function updateViewport(){const w=doc.documentElement.clientWidth;if(w>0){const v=w+'px';if(doc.documentElement.style.getPropertyValue('--km-viewport-width')!==v)doc.documentElement.style.setProperty('--km-viewport-width',v)}}
-  function start(){window.addEventListener('click',onGalleryClick,true);window.addEventListener('keydown',onStyleKey,true);window.addEventListener('load',e=>{if(e.target?.matches?.('.km-main-image'))schedule()},true);schedule();window.addEventListener('resize',()=>{if(isProduct()){updateViewport();schedule()}},{passive:true});new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
+  function start(){window.addEventListener('click',onGalleryClick,true);window.addEventListener('keydown',onStyleKey,true);doc.addEventListener('load',e=>{if(e.target?.matches?.('.km-main-image'))schedule()},true);schedule();window.addEventListener('resize',()=>{if(isProduct()){updateViewport();schedule()}},{passive:true});new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
