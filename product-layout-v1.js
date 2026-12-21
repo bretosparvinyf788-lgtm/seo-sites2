@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v13';
+  const id='km-product-layout-v14';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -280,6 +280,19 @@
 .km-detail-layout .km-style-grid>.km-style-selected{outline:2px solid currentColor!important;outline-offset:-2px!important}
 .km-detail-layout .km-style-grid>*:focus-visible{outline:2px solid currentColor!important;outline-offset:-2px!important}
 
+
+/* Compact, consistently square style thumbnails; never scale a sparse gallery up. */
+@media(min-width:801px){
+ .km-detail-layout .km-detail-right .km-style-slot .km-style-grid,
+ .km-detail-layout .km-balanced>.km-style-standalone{
+  grid-template-columns:repeat(var(--km-style-cols,5),var(--km-style-row,88px))!important;
+  grid-auto-rows:var(--km-style-row,88px)!important;justify-content:start!important;align-content:start!important;
+ }
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-copy-wrap:not(.km-clean-buy-wrap):not(.km-clean-title-top):not(.km-clean-price-top){
+  margin-top:var(--km-copy-space,0px)!important;margin-bottom:0!important
+ }
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -363,17 +376,18 @@
     const count=[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length;
     const width=grid.clientWidth||right.clientWidth;
     if(!count||width<32)return;
-    const style=getComputedStyle(right), gap=8, flexGap=parseFloat(style.rowGap)||10;
+    const style=getComputedStyle(right),gap=8,flexGap=parseFloat(style.rowGap)||10;
     const visible=[...right.children].filter(e=>{const s=getComputedStyle(e);return s.display!=='none'&&s.position!=='absolute'&&s.position!=='fixed'&&!e.matches('script,style')});
     const other=visible.filter(e=>e!==slot).reduce((v,e)=>v+e.getBoundingClientRect().height,0);
     const free=right.clientHeight-(parseFloat(style.paddingTop)||0)-(parseFloat(style.paddingBottom)||0)-other-flexGap*Math.max(0,visible.length-1)-4;
-    const cols=count<=2?count:count<=4?2:Math.min(3,count);
+    // Five approximately 88px tiles fit the standard desktop width; fewer
+    // images keep their compact size instead of stretching to fill a row.
+    const row=Math.max(48,Math.min(88,Math.floor((free-36-gap)/2)));
+    const cols=Math.max(1,Math.min(6,Math.floor((width+gap)/(row+gap))));
     const rows=Math.min(2,Math.ceil(count/cols));
-    // Reserve breathing room above price and purchase; never expose a third partial row.
-    const cell=(width-gap*(cols-1))/cols;
-    const maxRow=Math.min(cell*1.08,(free-36-gap*(rows-1))/rows);
-    const row=Math.max(48,Math.floor(maxRow*100)/100),box=row*rows+gap*(rows-1);
-    const values={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px'};
+    const box=row*rows+gap*(rows-1);
+    const copySpace=Math.max(0,Math.min(26,Math.floor((free-box)*0.18)));
+    const values={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px','--km-copy-space':copySpace+'px'};
     for(const [key,value] of Object.entries(values))if(right.style.getPropertyValue(key)!==value)right.style.setProperty(key,value);
   }
 
