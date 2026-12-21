@@ -4,7 +4,7 @@ import originalSellerImages from '../app/seller-images.json';
 export const cats=[{id:2,slug:'shoes',name:'Shoes / slippers'},{id:3,slug:'t-shirts',name:'T-shirts'},{id:4,slug:'fashion-clothing',name:'Fashion clothing'},{id:5,slug:'hoodies',name:'Hoodies'},{id:6,slug:'pants',name:'Pants / trousers'},{id:7,slug:'belts',name:'Leather belts'},{id:8,slug:'bags',name:'Fashion bags'},{id:9,slug:'perfume',name:'Perfume'},{id:10,slug:'electronics',name:'Electronics'},{id:11,slug:'other',name:'Other stuff'}];
 export type Product={id:string;title:string;image:string;price:string;tid:number;english?:string};
 export const products:Product[]=snapshot.items.map(p=>({id:p.id,title:p.title,image:p.gallery[0]||p.image,price:p.price==null?'':'$'+p.price.toFixed(2),tid:p.cat,english:p.english}));
-export const details=snapshot.items.map(p=>({...products.find(x=>x.id===p.id)!,images:[p.image,...p.qc],agent:p.weidian?'https://www.cssbuy.com/item-micro-'+p.weidian+'.html':''}));
+export const details=snapshot.items.map(p=>({...products.find(x=>x.id===p.id)!,images:p.qc.filter(src=>src!==p.image&&!p.gallery.includes(src)),agent:p.weidian?'https://www.cssbuy.com/item-micro-'+p.weidian+'.html':''}));
 export const sellerImages=snapshot.items.filter(p=>p.gallery.length).map(p=>({id:p.id,wid:p.weidian,images:p.gallery}));
 export const featured=originalDetails.map(d=>({...products.find(p=>p.id===d.id)!,title:d.title,english:d.english}));
 

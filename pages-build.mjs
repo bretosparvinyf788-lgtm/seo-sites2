@@ -23,6 +23,11 @@ const assetsFrom=async(worker,paths)=>{for(const p of paths){const r=await worke
 const homeFrom=async worker=>{const r=await worker.fetch(new Request('https://'+domain+'/'),process.env,{});if(r.ok&&r.headers.get('content-type')?.includes('text/html'))write(out+'/index.html',await r.text());else throw new Error('Homepage build failed: '+r.status)};
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
 if(domain==='cssbuyfindshub.com'){
+ // The CSSBuy SSR source imports common/catalogue.json directly. Materialize the
+ // verified snapshot before Vite, keeping only the fields the SSR consumes.
+ const cssData=readCatalogue();
+ const compact={...cssData,items:cssData.items.map(({id,title,image,price,cat,weidian,english,gallery,qc})=>({id,title,image,price,cat,weidian,english,gallery,qc,styles:[]})),seller:{},aliases:{}};
+ fs.writeFileSync(path.join(root,'common/catalogue.json'),JSON.stringify(compact));
  if(!process.env.PAGES_REUSE_DEPENDENCIES)run('npx',['--yes','pnpm@11.25.0','install','--frozen-lockfile']);
  run('node',['scripts/build-cloudflare-pages.mjs']);
  await renderPagesHome(domain,out);

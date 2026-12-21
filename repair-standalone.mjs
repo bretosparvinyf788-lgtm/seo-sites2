@@ -26,6 +26,9 @@ function appendMaps(out,ids,base='product'){
 export function repairStandalone(out='dist',mode='embedded',catalog){
  const catfile=path.join(out,'catalog.json'),rows=catalog||read(catfile),master=byWd(),oldIds=new Set(rows.map(p=>String(p.id)));
  const existing=new Set(rows.map(p=>String(p.weidianId||p.id))), added=[];
+ const countFiles=dir=>fs.readdirSync(dir,{withFileTypes:true}).reduce((n,e)=>n+(e.isDirectory()?countFiles(path.join(dir,e.name)):1),0);
+ const missingCount=[...master.keys()].filter(id=>!existing.has(id)).length;
+ const embeddedOnly=mode==='embedded'&&countFiles(out)+missingCount*3+120>20000;
  const route=mode==='sugar'?'products':'product';
  const template=mode==='oop'?null:fs.readFileSync(path.join(out,route,sampleId,'index.html'),'utf8');
  const sugarMedia=mode==='sugar'?read(path.join(out,'media.json')):null;
@@ -41,9 +44,11 @@ export function repairStandalone(out='dist',mode='embedded',catalog){
   else if(mode==='simple'){
    write(path.join(out,'data/galleries',id+'.json'),json({...gallery,styles:p.styles||[],qc:p.qc||[]}));
   }else if(mode==='embedded'||mode==='usfans'){
-   write(path.join(out,'data/products',id+'.json'),json(row));
-   if(mode==='embedded')write(path.join(out,'data/galleries',id+'.json.gz'),gzipSync(json(gallery)));
-   else write(path.join(out,'data/galleries',id+'.json'),json(gallery));
+   if(!embeddedOnly){
+    write(path.join(out,'data/products',id+'.json'),json(row));
+    if(mode==='embedded')write(path.join(out,'data/galleries',id+'.json.gz'),gzipSync(json(gallery)));
+    else write(path.join(out,'data/galleries',id+'.json'),json(gallery));
+   }
   }else throw Error('Unknown site mode '+mode);
   if(template&&mode==='sugar'){
    let h=template.replaceAll(sampleId,id).replace(/<title>[^<]*?(\s\|\s[^<]+)<\/title>/,(_,suffix)=>'<title>'+esc(name)+suffix+'</title>');
