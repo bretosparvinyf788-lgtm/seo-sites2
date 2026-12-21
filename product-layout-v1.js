@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v10';
+  const id='km-product-layout-v11';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -222,6 +222,30 @@
  .km-detail-layout .km-detail-right .km-style-grid{flex:0 0 auto!important;height:auto!important;max-height:calc(var(--km-rail-edge)*2 + 8px)!important;overflow-y:auto!important}
 }
 
+
+/* Keep the style gallery flush with the final control and fill its available height. */
+.km-detail-layout .km-detail-right .km-style-grid:not(.km-style-standalone){margin:0!important}
+.km-detail-layout>.km-balanced>.km-style-standalone{margin:4px 0 0!important}
+@media(min-width:801px){
+ .km-detail-layout>.km-detail-right.km-balanced{overflow-y:auto!important;overflow-x:hidden!important}
+ .km-detail-layout>.km-balanced>.km-style-slot:not(.km-style-standalone),
+ .km-detail-layout .km-style-slot .km-style-chain,
+ .km-detail-layout .km-style-slot .km-style-section{flex:1 1 0!important;min-height:0!important;height:auto!important;max-height:none!important;overflow:hidden!important}
+ .km-detail-layout .km-detail-right .km-style-slot .km-style-grid,
+ .km-detail-layout .km-balanced>.km-style-standalone{
+  flex:1 1 0!important;min-height:0!important;height:auto!important;max-height:none!important;
+  grid-template-columns:repeat(var(--km-style-cols,6),minmax(0,1fr))!important;
+  grid-auto-rows:var(--km-style-row,var(--km-rail-edge))!important;
+  align-content:start!important;align-items:stretch!important;justify-content:stretch!important;
+  padding:0!important;overflow-y:auto!important;scrollbar-gutter:stable;
+ }
+ .km-detail-layout .km-detail-right .km-style-grid>*{
+  width:100%!important;min-width:0!important;max-width:100%!important;height:100%!important;
+  min-height:0!important;max-height:100%!important;aspect-ratio:auto!important;align-self:stretch!important;
+ }
+ .km-detail-layout .km-detail-right .km-style-grid img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -297,6 +321,28 @@
     for(const e of right.querySelectorAll('.km-clean-action'))for(const x of e.querySelectorAll('a[href],button,select,input,summary'))if(x!==buy&&x!==copy&&!x.contains(buy)&&!x.contains(copy))tag(x,'km-clean-hidden');
   }
 
+
+  function fillStyleRows(grid){
+    if(!grid||window.innerWidth<=800)return;
+    const width=grid.clientWidth,height=grid.clientHeight;
+    const count=[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length;
+    if(!count||width<32||height<24)return;
+    const gap=8,maxCols=Math.min(6,count),minCols=count>=12?Math.min(maxCols,Math.max(3,Math.floor(width/90))):1;
+    let best=null;
+    for(let cols=minCols;cols<=maxCols;cols++){
+      const cell=(width-gap*(cols-1))/cols;
+      if(cell<28)continue;
+      const total=Math.ceil(count/cols);
+      const rows=Math.min(total,Math.max(1,Math.round((height+gap)/(cell+gap))));
+      const row=(height-gap*(rows-1))/rows;
+      if(row<24)continue;
+      const score=Math.abs(Math.log(row/cell))+0.035*(maxCols-cols)+(total===rows?0.18*(cols*rows-count)/(cols*rows):0);
+      if(!best||score<best.score)best={cols,rows,row,score};
+    }
+    if(!best)return;
+    const values={'--km-style-cols':String(best.cols),'--km-style-row':best.row.toFixed(3)+'px'};
+    for(const [key,value] of Object.entries(values))if(grid.style.getPropertyValue(key)!==value)grid.style.setProperty(key,value);
+  }
   let pending=false;
   const observedGalleries=new WeakSet();
   const galleryObserver=typeof ResizeObserver==='function'?new ResizeObserver(schedule):null;
@@ -369,6 +415,7 @@
     }
     cleanInfo(right);
     if(actualStyle){
+      fillStyleRows(actualStyle);
       if(galleryObserver){for(const x of [right,actualStyle,actualStyle.parentElement]){if(x&&!observedGalleries.has(x)){observedGalleries.add(x);galleryObserver.observe(x)}}}
     }
     for(const section of doc.querySelectorAll('main .decision-section,main .agent-picker,main .other-agents,main .other-platforms,main .agent-links,main .platform-picker,main .other-agent-picker'))if(!section.contains(root)&&!section.contains(right)&&!section.querySelector('.km-clean-buy'))tag(section,'km-clean-hidden');
