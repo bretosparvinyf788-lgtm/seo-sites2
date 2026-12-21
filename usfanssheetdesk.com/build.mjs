@@ -68,4 +68,4 @@ console.log(`Prepared ${c.length} products, ${manifest.galleries} verified galle
 import {applyProductLayout} from '../product-layout-build.mjs';
 applyProductLayout('dist');
 
-console.log("Product detail layout revision: 20261221s-contained-viewer");
+console.log("Product detail layout revision: 20261221t-full-width-photos");

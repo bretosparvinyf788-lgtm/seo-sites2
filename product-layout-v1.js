@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v16';
+  const id='km-product-layout-v17';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -336,6 +336,42 @@
  }
 }
 
+
+/* Keep each main photo edge-to-edge horizontally without cropping. On desktop
+   the two columns use a photo-proportional width; the viewer grows vertically
+   for portrait images, rather than introducing white side bars. */
+@media(min-width:801px){
+ .km-detail-layout{
+  width:var(--km-balanced-desktop-width,var(--km-content-width))!important;
+  margin-inline:calc((100% - var(--km-balanced-desktop-width,var(--km-content-width)))/2)!important;
+ }
+ .km-qc-heading-axis,.km-qc-section,.km-qc-grid{
+  width:var(--km-balanced-desktop-width,var(--km-content-width))!important;
+  margin-inline:calc((100% - var(--km-balanced-desktop-width,var(--km-content-width)))/2)!important;
+ }
+}
+@media(max-width:800px){
+ .km-detail-layout>.km-detail-left>.km-photo-slot,
+ .km-detail-layout>.km-detail-left>.km-main-frame,
+ .km-detail-layout>.km-detail-left>.km-main-image{
+  height:var(--km-mobile-photo-height,var(--km-content-width))!important;
+  min-height:var(--km-mobile-photo-height,var(--km-content-width))!important;
+  max-height:var(--km-mobile-photo-height,var(--km-content-width))!important;
+  aspect-ratio:auto!important;
+ }
+ .km-detail-layout>.km-detail-left>.km-photo-slot:not(img),
+ .km-detail-layout>.km-detail-left>.km-main-frame:not(img){display:block!important}
+ .km-detail-layout>.km-detail-left .km-photo-slot .km-photo-inner,
+ .km-detail-layout>.km-detail-left .km-main-frame .km-photo-inner,
+ .km-detail-layout>.km-detail-left .km-photo-slot .km-main-frame{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;aspect-ratio:auto!important
+ }
+ .km-detail-layout>.km-detail-left .km-photo-slot:not(img) .km-main-image,
+ .km-detail-layout>.km-detail-left .km-main-frame:not(img) .km-main-image{
+  width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;aspect-ratio:auto!important;object-fit:contain!important
+ }
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -412,32 +448,47 @@
   }
 
 
-  function fillStyleRows(grid){
-    if(!grid||window.innerWidth<=800)return;
-    const right=grid.closest('.km-detail-right'),slot=right&&directChild(grid,right),root=right?.closest('.km-detail-layout');
-    const left=root?.querySelector('.km-detail-left');
-    if(!right||!slot||!root||!left)return;
-    const count=[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length;
-    const width=grid.clientWidth||right.clientWidth;
-    if(!count||width<32)return;
-    const style=getComputedStyle(right),gap=8,flexGap=parseFloat(style.rowGap)||10;
+  const photoLayoutWidths=new WeakMap();
+  const put=(node,key,value)=>{if(node.style.getPropertyValue(key)!==value)node.style.setProperty(key,value)};
+  function fillStyleRows(grid,root,left,right,main){
+    if(!root||!left||!right||!main)return;
+    const loaded=main.complete&&main.naturalWidth>0&&main.naturalHeight>0;
+    const ratio=loaded?main.naturalWidth/main.naturalHeight:1;
+    if(window.innerWidth<=800){
+      const w=left.clientWidth;if(w>0)put(root,'--km-mobile-photo-height',Math.ceil(w/ratio)+'px');
+      return;
+    }
+    // Choose the initial main image's proportion once per product so changing
+    // a thumbnail changes only the viewer height, not the page's column width.
+    let basis=photoLayoutWidths.get(root);
+    if(!basis||basis.path!==location.pathname||(!basis.loaded&&loaded)){
+      basis={path:location.pathname,loaded,width:Math.max(310,Math.min(420,Math.round(360*ratio)))};
+      photoLayoutWidths.set(root,basis);
+    }
+    const available=Math.max(310,Math.floor((doc.documentElement.clientWidth-68)/2));
+    const col=Math.min(basis.width,available),total=col*2+28;
+    put(root,'--km-balanced-desktop-width',total+'px');
+    put(doc.documentElement,'--km-balanced-desktop-width',total+'px');
+    const count=grid?[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length:0;
+    const width=grid?.clientWidth||Math.max(1,col-8),gap=8;
+    const row=Math.min(88,Math.max(48,Math.floor((width-gap*3)/4)));
+    const cols=Math.max(1,Math.min(6,Math.floor((width+gap)/(row+gap))));
+    const rows=Math.min(2,Math.ceil(count/cols)),box=rows?row*rows+gap*(rows-1):0;
+    const slot=grid&&directChild(grid,right),style=getComputedStyle(right),flexGap=parseFloat(style.rowGap)||10;
     const visible=[...right.children].filter(e=>{const s=getComputedStyle(e);return s.display!=='none'&&s.position!=='absolute'&&s.position!=='fixed'&&!e.matches('script,style')});
     const other=visible.filter(e=>e!==slot).reduce((v,e)=>v+e.getBoundingClientRect().height,0);
-    const row=Math.min(88,Math.max(48,Math.floor(width)));
-    const cols=Math.max(1,Math.min(6,Math.floor((width+gap)/(row+gap))));
-    const rows=Math.min(2,Math.ceil(count/cols)),box=row*rows+gap*(rows-1);
     const hasRail=!!left.querySelector('.km-seller-strip');
     root.classList.toggle('km-no-seller-rail',!hasRail);
     const rail=hasRail?80:0,reserve=hasRail?8:0;
-    const natural=other+box+flexGap*Math.max(0,visible.length-1)+4+reserve+34;
-    // A landscape viewer on desktop avoids 80–100px blank bands inside the
-    // information column. Sparse products can use a slightly shorter frame.
-    const minPhoto=Math.round(left.clientWidth*(rows===2?0.70:0.55));
-    const panel=Math.ceil(Math.max(natural,minPhoto+rail)),photo=Math.max(180,panel-rail);
-    const rootValues={'--km-detail-height':panel+'px','--km-photo-height':photo+'px'};
-    const rightValues={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px','--km-copy-space':'0px'};
-    for(const [key,value] of Object.entries(rootValues))if(root.style.getPropertyValue(key)!==value)root.style.setProperty(key,value);
-    for(const [key,value] of Object.entries(rightValues))if(right.style.getPropertyValue(key)!==value)right.style.setProperty(key,value);
+    const natural=other+box+flexGap*Math.max(0,visible.length-1)+(grid?4:0)+reserve+34;
+    // At least the natural image height at the full inner width: the photo
+    // can never be forced narrower by a too-short frame.
+    const photoMin=Math.ceil(col/ratio)+2;
+    const panel=Math.ceil(Math.max(natural,photoMin+rail)),photo=panel-rail;
+    put(root,'--km-detail-height',panel+'px');put(root,'--km-photo-height',photo+'px');
+    if(grid){
+      put(right,'--km-style-cols',String(cols));put(right,'--km-style-row',row+'px');put(right,'--km-style-box',box+'px');put(right,'--km-copy-space','0px');
+    }
   }
 
   let activeStylePreview=null;
@@ -589,9 +640,10 @@
       for(let e=actualStyle.nextElementSibling;e;e=e.nextElementSibling){if(textOnly(e))tag(e,'km-style-follow')}
     }
     cleanInfo(right);
+    fillStyleRows(actualStyle,root,left,right,main);
     if(actualStyle){
       prepareStyleTiles(actualStyle);
-      fillStyleRows(actualStyle);
+
       if(galleryObserver){for(const x of [right,actualStyle,actualStyle.parentElement]){if(x&&!observedGalleries.has(x)){observedGalleries.add(x);galleryObserver.observe(x)}}}
     }
     for(const section of doc.querySelectorAll('main .decision-section,main .agent-picker,main .other-agents,main .other-platforms,main .agent-links,main .platform-picker,main .other-agent-picker'))if(!section.contains(root)&&!section.contains(right)&&!section.querySelector('.km-clean-buy'))tag(section,'km-clean-hidden');
@@ -603,6 +655,6 @@
   }
   function schedule(){if(isProduct()&&!pending){pending=true;requestAnimationFrame(apply)}}
   function updateViewport(){const w=doc.documentElement.clientWidth;if(w>0){const v=w+'px';if(doc.documentElement.style.getPropertyValue('--km-viewport-width')!==v)doc.documentElement.style.setProperty('--km-viewport-width',v)}}
-  function start(){window.addEventListener('click',onGalleryClick,true);window.addEventListener('keydown',onStyleKey,true);schedule();window.addEventListener('resize',()=>{if(isProduct()){updateViewport();schedule()}},{passive:true});new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
+  function start(){window.addEventListener('click',onGalleryClick,true);window.addEventListener('keydown',onStyleKey,true);window.addEventListener('load',e=>{if(e.target?.matches?.('.km-main-image'))schedule()},true);schedule();window.addEventListener('resize',()=>{if(isProduct()){updateViewport();schedule()}},{passive:true});new MutationObserver(schedule).observe(doc.documentElement,{childList:true,subtree:true});}
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
