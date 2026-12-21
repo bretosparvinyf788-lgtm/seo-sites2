@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v14';
+  const id='km-product-layout-v15';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -293,6 +293,25 @@
  }
 }
 
+
+/* Match the desktop image frame to the natural height of the purchase panel.
+   The image itself remains contained and its intrinsic aspect is untouched. */
+@media(min-width:801px){
+ .km-detail-layout>.km-detail-left>.km-photo-slot,
+ .km-detail-layout>.km-detail-left>.km-main-frame,
+ .km-detail-layout>.km-detail-left>.km-main-image{
+  height:var(--km-photo-height,var(--km-photo-edge))!important;
+  min-height:var(--km-photo-height,var(--km-photo-edge))!important;
+  max-height:var(--km-photo-height,var(--km-photo-edge))!important;
+  aspect-ratio:auto!important;
+ }
+ .km-detail-layout>.km-detail-left .km-main-image{object-fit:contain!important}
+ .km-detail-layout>.km-detail-right.km-balanced>.km-clean-copy-wrap:not(.km-clean-buy-wrap):not(.km-clean-title-top):not(.km-clean-price-top){
+  margin-top:0!important;margin-bottom:0!important
+ }
+ .km-detail-layout.km-no-seller-rail>.km-detail-right.km-balanced{padding-bottom:0!important}
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -371,24 +390,30 @@
 
   function fillStyleRows(grid){
     if(!grid||window.innerWidth<=800)return;
-    const right=grid.closest('.km-detail-right'),slot=right&&directChild(grid,right);
-    if(!right||!slot)return;
+    const right=grid.closest('.km-detail-right'),slot=right&&directChild(grid,right),root=right?.closest('.km-detail-layout');
+    const left=root?.querySelector('.km-detail-left');
+    if(!right||!slot||!root||!left)return;
     const count=[...grid.children].filter(e=>e.matches('img')||e.querySelector('img')).length;
     const width=grid.clientWidth||right.clientWidth;
     if(!count||width<32)return;
     const style=getComputedStyle(right),gap=8,flexGap=parseFloat(style.rowGap)||10;
     const visible=[...right.children].filter(e=>{const s=getComputedStyle(e);return s.display!=='none'&&s.position!=='absolute'&&s.position!=='fixed'&&!e.matches('script,style')});
     const other=visible.filter(e=>e!==slot).reduce((v,e)=>v+e.getBoundingClientRect().height,0);
-    const free=right.clientHeight-(parseFloat(style.paddingTop)||0)-(parseFloat(style.paddingBottom)||0)-other-flexGap*Math.max(0,visible.length-1)-4;
-    // Five approximately 88px tiles fit the standard desktop width; fewer
-    // images keep their compact size instead of stretching to fill a row.
-    const row=Math.max(48,Math.min(88,Math.floor((free-36-gap)/2)));
+    const row=Math.min(88,Math.max(48,Math.floor(width)));
     const cols=Math.max(1,Math.min(6,Math.floor((width+gap)/(row+gap))));
-    const rows=Math.min(2,Math.ceil(count/cols));
-    const box=row*rows+gap*(rows-1);
-    const copySpace=Math.max(0,Math.min(26,Math.floor((free-box)*0.18)));
-    const values={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px','--km-copy-space':copySpace+'px'};
-    for(const [key,value] of Object.entries(values))if(right.style.getPropertyValue(key)!==value)right.style.setProperty(key,value);
+    const rows=Math.min(2,Math.ceil(count/cols)),box=row*rows+gap*(rows-1);
+    const hasRail=!!left.querySelector('.km-seller-strip');
+    root.classList.toggle('km-no-seller-rail',!hasRail);
+    const rail=hasRail?80:0,reserve=hasRail?8:0;
+    const natural=other+box+flexGap*Math.max(0,visible.length-1)+4+reserve+34;
+    // A landscape viewer on desktop avoids 80–100px blank bands inside the
+    // information column. Sparse products can use a slightly shorter frame.
+    const minPhoto=Math.round(left.clientWidth*(rows===2?0.70:0.55));
+    const panel=Math.ceil(Math.max(natural,minPhoto+rail)),photo=Math.max(180,panel-rail);
+    const rootValues={'--km-detail-height':panel+'px','--km-photo-height':photo+'px'};
+    const rightValues={'--km-style-cols':String(cols),'--km-style-row':row+'px','--km-style-box':box+'px','--km-copy-space':'0px'};
+    for(const [key,value] of Object.entries(rootValues))if(root.style.getPropertyValue(key)!==value)root.style.setProperty(key,value);
+    for(const [key,value] of Object.entries(rightValues))if(right.style.getPropertyValue(key)!==value)right.style.setProperty(key,value);
   }
 
   let activeStylePreview=null;
