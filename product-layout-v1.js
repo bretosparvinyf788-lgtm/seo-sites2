@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v9';
+  const id='km-product-layout-v10';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -191,6 +191,37 @@
  .km-detail-layout .km-detail-right .km-style-slot .km-style-grid.km-fit-rows,.km-detail-layout .km-balanced>.km-style-standalone.km-fit-rows{flex:0 0 auto!important;height:var(--km-style-fit)!important;max-height:var(--km-style-fit)!important}
 }
 
+/* Compact purchase-to-style spacing; retain the equal-height gallery panels. */
+.km-detail-layout>.km-detail-right.km-balanced{gap:10px!important}
+.km-detail-layout>.km-balanced>.km-style-slot,
+.km-detail-layout>.km-balanced>.km-style-standalone{
+ margin-top:4px!important;margin-bottom:0!important;padding:0!important;border-top:0!important;
+ justify-content:flex-start!important;gap:0!important
+}
+.km-detail-layout .km-style-slot .km-style-chain,
+.km-detail-layout .km-style-slot .km-style-section{
+ justify-content:flex-start!important;gap:0!important;padding:0!important;margin:0!important
+}
+.km-detail-layout .km-style-slot h2,.km-detail-layout .km-style-slot h3,
+.km-detail-layout .km-style-slot .product-styles-head,.km-detail-layout .km-style-heading{
+ position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;
+ padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important
+}
+@media(min-width:801px){
+ .km-detail-layout>.km-balanced>.km-style-slot:not(.km-style-standalone){
+  flex:1 1 0!important;min-height:var(--km-rail-edge)!important;overflow:hidden!important
+ }
+ .km-detail-layout .km-detail-right .km-style-slot .km-style-grid,
+ .km-detail-layout .km-balanced>.km-style-standalone{
+  flex:1 1 0!important;height:auto!important;min-height:var(--km-rail-edge)!important;max-height:none!important;
+  align-content:start!important;overflow-y:auto!important
+ }
+}
+@media(max-width:800px){
+ .km-detail-layout>.km-balanced>.km-style-slot,.km-detail-layout>.km-balanced>.km-style-standalone{flex:0 0 auto!important;min-height:0!important}
+ .km-detail-layout .km-detail-right .km-style-grid{flex:0 0 auto!important;height:auto!important;max-height:calc(var(--km-rail-edge)*2 + 8px)!important;overflow-y:auto!important}
+}
+
 `;
   const layouts='.detail-layout,.product-detail,.detail-grid,.detail';
   const sell='.seller-thumbs,.seller-gallery .thumbs,.seller-gallery .gallery-track,.gallery-strip,.thumbnails,.thumbs,.detail-thumbs,.seller-gallery-strip,.gallery-thumbs,[data-seller-thumbs]';
@@ -338,16 +369,6 @@
     }
     cleanInfo(right);
     if(actualStyle){
-      actualStyle.classList.remove('km-fit-rows');
-      actualStyle.style.removeProperty('--km-style-fit');
-      if(matchMedia('(min-width:801px)').matches){
-        const metrics=getComputedStyle(actualStyle),edge=parseFloat(metrics.gridAutoRows),gap=parseFloat(metrics.rowGap)||0,available=actualStyle.getBoundingClientRect().height;
-        if(edge>0&&available>=edge-1&&actualStyle.scrollHeight>available+0.5){
-          const rows=Math.max(1,Math.floor((available+gap+0.1)/(edge+gap)));
-          actualStyle.style.setProperty('--km-style-fit',(rows*edge+(rows-1)*gap)+'px');
-          actualStyle.classList.add('km-fit-rows');
-        }
-      }
       if(galleryObserver){for(const x of [right,actualStyle,actualStyle.parentElement]){if(x&&!observedGalleries.has(x)){observedGalleries.add(x);galleryObserver.observe(x)}}}
     }
     for(const section of doc.querySelectorAll('main .decision-section,main .agent-picker,main .other-agents,main .other-platforms,main .agent-links,main .platform-picker,main .other-agent-picker'))if(!section.contains(root)&&!section.contains(right)&&!section.querySelector('.km-clean-buy'))tag(section,'km-clean-hidden');
