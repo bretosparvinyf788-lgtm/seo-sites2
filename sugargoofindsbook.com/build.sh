@@ -13,4 +13,4 @@ cp 404.html dist/404.html
 node ../repair-standalone.mjs dist sugar
 node ../product-layout-build.mjs dist
 
-printf "%s\n" "Product detail layout revision: 20261219g"
+printf "%s\n" "Product detail layout revision: 20261221j-final"
