@@ -4,10 +4,11 @@ import {spawn} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {readCatalogue,catalogueBytes} from './catalog-repair.mjs';
 import {configureStatic,superProduct} from './static-data.mjs';
 import {installHeadRewriter} from './pages-home.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
-const data=JSON.parse(fs.readFileSync(path.join(root,'common/catalogue.json'))),fx=JSON.parse(fs.readFileSync(path.join(root,'common/rates.json')));
+const data=readCatalogue(),fx=JSON.parse(fs.readFileSync(path.join(root,'common/rates.json')));
 configureStatic(data,fx);
 const defaultLanguages=['en','de','fr','es','it','nl','pt','pl','ro','sv','zh','da','fi','el','cs','hu','bg','sk','hr','ja','ko','vi','th','id'];
 const slugs=['shoes','t-shirts','clothing','hoodies','pants','belts','bags','perfume','electronics','other'];
@@ -24,7 +25,7 @@ export function patchWorker(source,domain){
  return source;
 }
 export async function exportStatic(domain,out,source){
- const revision=createHash('sha256').update(fs.readFileSync(path.join(root,'pages-client.js'))).update(fs.readFileSync(path.join(root,'static-data.mjs'))).update(fs.readFileSync(path.join(root,'product-photos.mjs'))).update(fs.readFileSync(path.join(root,'common/catalogue.json'))).update(source||'').digest('hex').slice(0,12);
+ const revision=createHash('sha256').update(fs.readFileSync(path.join(root,'pages-client.js'))).update(fs.readFileSync(path.join(root,'static-data.mjs'))).update(fs.readFileSync(path.join(root,'product-photos.mjs'))).update(catalogueBytes()).update(source||'').digest('hex').slice(0,12);
  const write=(f,v)=>{fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,v)};
  let languages=defaultLanguages;
  if(/^(kakobuy|sugargoo|ootdbuy|lolobuy)/.test(domain))languages=Object.keys(JSON.parse(fs.readFileSync('tools/content.json')));

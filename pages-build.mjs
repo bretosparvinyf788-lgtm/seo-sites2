@@ -3,6 +3,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {renderPagesHome,installHeadRewriter} from './pages-home.mjs';
+import {readCatalogue,repairDeskSources} from './catalog-repair.mjs';
 import {patchWorker,exportStatic} from './pages-static.mjs';
 
 // Each Pages project watches its own directory and this shared build entry.
@@ -11,12 +12,13 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 const directory=path.join(root,domain||'');
 if(!domain||!fs.existsSync(path.join(directory,'package.json')))throw new Error('Unknown site directory');
 process.chdir(directory);
+if(/^(ootdbuy|lolobuy)/.test(domain))repairDeskSources(directory);
 const run=(command,args)=>execFileSync(command,args,{stdio:'inherit'});
 const write=(file,value)=>{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,value)};
 const out='pages-dist';
 const copyPublic=()=>{if(fs.existsSync('public'))fs.cpSync('public',out,{recursive:true})};
 const routes=exclude=>write(out+'/_routes.json',JSON.stringify({version:1,include:['/*'],exclude}));
-const moduleFrom=async source=>{const m=await import('data:text/javascript;base64,'+Buffer.from(patchWorker(source,domain)).toString('base64'));if(typeof m.configureStatic==='function')m.configureStatic(JSON.parse(fs.readFileSync(path.join(root,'common/catalogue.json'))),JSON.parse(fs.readFileSync(path.join(root,'common/rates.json'))));return m};
+const moduleFrom=async source=>{const m=await import('data:text/javascript;base64,'+Buffer.from(patchWorker(source,domain)).toString('base64'));if(typeof m.configureStatic==='function')m.configureStatic(readCatalogue(),JSON.parse(fs.readFileSync(path.join(root,'common/rates.json'))));return m};
 const assetsFrom=async(worker,paths)=>{for(const p of paths){const r=await worker.fetch(new Request('https://'+domain+p),{},{});if(!r.ok)throw new Error('Static asset failed: '+p);write(out+p,Buffer.from(await r.arrayBuffer()))}};
 const homeFrom=async worker=>{const r=await worker.fetch(new Request('https://'+domain+'/'),process.env,{});if(r.ok&&r.headers.get('content-type')?.includes('text/html'))write(out+'/index.html',await r.text());else throw new Error('Homepage build failed: '+r.status)};
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
