@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v7';
+  const id='km-product-layout-v8';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -171,6 +171,15 @@
  .km-balanced>.km-style-slot,.km-balanced>.km-style-standalone,.km-style-slot .km-style-chain{min-width:0!important;max-width:100%!important}
  .km-detail-layout .km-detail-right .km-style-grid,.km-detail-layout .km-style-slot .km-style-grid,.km-detail-layout .km-balanced>.km-style-standalone{grid-template-columns:repeat(auto-fill,var(--km-rail-edge))!important;grid-auto-rows:var(--km-rail-edge)!important;justify-content:start!important;align-content:start!important;max-height:calc(var(--km-rail-edge)*2 + 8px)!important;padding:0!important}
  .km-detail-layout .km-detail-right .km-style-grid>*{width:var(--km-rail-edge)!important;height:var(--km-rail-edge)!important;max-height:var(--km-rail-edge)!important;min-height:0!important}
+}
+
+/* Keep legacy gallery labels out of the fixed photo/rail height. */
+.km-detail-left.km-has-rail>.gallery-top{position:absolute!important;top:10px!important;right:10px!important;left:auto!important;z-index:4!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;background:transparent!important;display:flex!important;align-items:center!important;gap:0!important;pointer-events:none!important}
+.km-detail-left.km-has-rail>.gallery-top>span:not([id*="count"]):not([class*="count"]){display:none!important}
+.km-detail-left.km-has-rail>.gallery-top [id*="count"],.km-detail-left.km-has-rail>.gallery-top [class*="count"]{background:rgba(0,0,0,.68)!important;color:#fff!important;border:0!important;border-radius:999px!important;padding:4px 9px!important;font-size:12px!important;line-height:1.2!important;white-space:nowrap!important}
+@media(min-width:801px){
+ .km-detail-layout>.km-detail-left.km-has-rail>.km-photo-slot{order:-1!important}
+ .km-detail-layout>.km-detail-left.km-has-rail>.km-rail-slot{position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;margin:0!important;z-index:2!important}
 }
 
 `;
