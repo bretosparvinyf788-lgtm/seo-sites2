@@ -1,3 +1,4 @@
+import {repairStandalone} from '../repair-standalone.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -22,6 +23,7 @@ for (const { id } of products) {
   }
 }
 
+repairStandalone('dist','simple',products);
 const configPath = 'dist/config.js';
 const config = readFileSync(configPath, 'utf8').replace('analyticsEnabled: false', 'analyticsEnabled: true');
 writeFileSync(configPath, config);

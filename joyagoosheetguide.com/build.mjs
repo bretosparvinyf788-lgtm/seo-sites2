@@ -1,3 +1,4 @@
+import {repairStandalone} from '../repair-standalone.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -23,6 +24,7 @@ for (const { id } of products) {
   }
 }
 
+repairStandalone('dist','embedded',products);
 applyMobileGuide('dist');
 const localized = prepareLanguageSitemaps();
 fs.writeFileSync('dist/site-version.json', JSON.stringify({

@@ -1,3 +1,4 @@
+import {repairStandalone} from '../repair-standalone.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
@@ -10,6 +11,7 @@ fs.writeFileSync('site-source.tar.xz',archive);execFileSync('tar',['-xJf','site-
 const products=JSON.parse(fs.readFileSync('dist/catalog.json','utf8'));
 if(products.length!==manifest.products)throw Error('Incomplete product catalogue');
 for(const p of products)if(!fs.existsSync('dist/product/'+p.id+'/index.html')||!fs.existsSync('dist/data/galleries/'+p.id+'.json.gz'))throw Error('Missing product route/gallery '+p.id);
+repairStandalone('dist','embedded',products);
 const localized=prepareLanguageSitemaps('dist');
 const analytics=`(()=>{if(!['pikobuyfindsdesk.com','www.pikobuyfindsdesk.com'].includes(location.hostname)||new URLSearchParams(location.search).get('analytics')==='off')return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4N9CM7MNSK');const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4N9CM7MNSK';document.head.appendChild(s)})();`;
 const name='production-analytics-'+hash(analytics).slice(0,12)+'.js';fs.writeFileSync('dist/'+name,analytics);

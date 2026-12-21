@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 from xml.sax.saxutils import escape as xml_escape
 
+import subprocess
+subprocess.run(['node','../repair-standalone.mjs','dist','oop'],check=True)
 DIST = Path('dist')
 style_version = sha256((DIST / 'style.css').read_bytes()).hexdigest()[:12]
 script_version = sha256((DIST / 'app.js').read_bytes()).hexdigest()[:12]
