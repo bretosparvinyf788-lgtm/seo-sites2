@@ -68,4 +68,4 @@ console.log(`Prepared ${c.length} products, ${manifest.galleries} verified galle
 import {applyProductLayout} from '../product-layout-build.mjs';
 applyProductLayout('dist');
 
-console.log("Product detail layout revision: 20261221u-refit-on-photo-load");
+console.log("Product detail layout revision: 20261221v-qc-title");
