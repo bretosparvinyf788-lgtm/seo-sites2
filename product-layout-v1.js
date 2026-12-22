@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v20';
+  const id='km-product-layout-v21';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -225,6 +225,7 @@
 
 /* Keep the style gallery flush with the final control and fill its available height. */
 .km-detail-layout .km-detail-right .km-style-grid:not(.km-style-standalone){margin:0!important}
+.km-detail-layout .km-scroll-style .style-paging{display:none!important}
 .km-detail-layout>.km-balanced>.km-style-standalone{margin:4px 0 0!important}
 @media(min-width:801px){
  .km-detail-layout>.km-detail-right.km-balanced{overflow-y:auto!important;overflow-x:hidden!important}
@@ -638,6 +639,12 @@
       tag(right,'km-balanced');
       let slot=actualStyle;while(slot.parentElement!==right&&slot.parentElement)slot=slot.parentElement;
       tag(slot,'km-style-slot');
+      // Legacy pagination is redundant when every style tile is already rendered
+      // in the scrollable two-row grid. Keep pagination on genuinely paged galleries.
+      if(slot.querySelector('.style-paging')&&actualStyle.children.length>0){
+        const allRendered=[...actualStyle.children].every(e=>!e.hidden&&getComputedStyle(e).display!=='none');
+        slot.classList.toggle('km-scroll-style',allRendered);
+      }
       for(let node=actualStyle.parentElement;node&&node!==slot&&node!==right;node=node.parentElement)tag(node,'km-style-chain');
       // Do not show the descriptive/footer blocks after the style gallery. Interactive
       // purchase/utility controls remain available before the style block through CSS ordering.

@@ -17,4 +17,4 @@ grep -Fq "  analyticsEnabled: true," dist/config.js
 node ../repair-standalone.mjs dist simple
 node ../product-layout-build.mjs dist
 
-printf "%s\n" "Product detail layout revision: 20261222a-qc-title"
+printf "%s\n" "Product detail layout revision: 20261222b-qc-title"

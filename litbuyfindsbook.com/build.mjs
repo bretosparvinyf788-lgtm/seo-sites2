@@ -63,4 +63,4 @@ console.log('Built ' + products.length + ' products across ' + platforms.length 
 import {applyProductLayout} from '../product-layout-build.mjs';
 applyProductLayout('dist');
 
-console.log("Product detail layout revision: 20261222a-qc-title");
+console.log("Product detail layout revision: 20261222b-qc-title");
