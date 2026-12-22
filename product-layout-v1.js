@@ -1,7 +1,7 @@
 ;(()=>{
   const isProduct=()=>/\/(?:product|products)\/\d+(?:\.html)?(?:\/|$)/i.test(location.pathname);
   const doc=document;
-  const id='km-product-layout-v19';
+  const id='km-product-layout-v20';
   const css=`
 .km-detail-layout{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)!important;gap:36px!important;align-items:start!important;max-width:100%!important}
 .km-detail-left,.km-detail-right{min-width:0!important;max-width:100%!important}
@@ -681,6 +681,12 @@
     if(!heading||heading.closest('.km-detail-layout,.km-style-section'))return;
     const target=heading.matches('h2,h3,h4')?heading:heading.querySelector('h2,h3,h4')||heading;
     const label=qcTitleText();
+    // QC labels are translated by this layout, not by competing browser/site translators.
+    if(target.getAttribute('translate')!=='no')target.setAttribute('translate','no');
+    if(!target.classList.contains('notranslate'))target.classList.add('notranslate');
+    if(target.hasAttribute('data-t'))target.removeAttribute('data-t');
+    const hasControls=!!target.querySelector('a[href],button,select,input,[class*="count"],[data-count]');
+    if(!hasControls&&target.querySelector('[data-t]'))target.textContent=label;
     if(target.textContent.trim()===label)return;
     // Keep interactive controls in heading wrappers; change only the heading text.
     if(target.querySelector('a[href],button,select,input,[class*="count"],[data-count]')){

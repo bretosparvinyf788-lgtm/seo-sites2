@@ -11,4 +11,4 @@ python3 orient-sync.py
 
 node ../product-layout-build.mjs public
 
-printf "%s\n" "Product clean layout revision 20261221v-qc-title"
+printf "%s\n" "Product clean layout revision 20261222a-qc-title"
