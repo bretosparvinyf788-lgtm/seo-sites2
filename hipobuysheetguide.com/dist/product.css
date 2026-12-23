@@ -1,0 +1,63 @@
+/* Shared product layout: compact viewer, balanced purchase column, aligned galleries. */
+.detail{width:min(900px,calc(100% - 48px))!important;padding-block:24px}
+.detail .back{margin-bottom:16px;font-size:14px;line-height:1.4}
+.detail .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:28px}
+.detail .detail-gallery{display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:0}
+.detail .gallery-main{--viewer-cap:420px;position:relative;flex:0 0 auto;width:min(100%,calc(var(--viewer-cap)*var(--detail-photo-ratio,1)));aspect-ratio:var(--detail-photo-ratio,1);margin-inline:auto;border:0;border-radius:8px;overflow:hidden;background:transparent}
+.detail.detail-compact .gallery-main{--viewer-cap:360px}
+.detail .gallery-main .media-main{position:absolute;inset:0;width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto;display:block;margin:0;padding:0;border:0;border-radius:8px;background:transparent}
+.detail .gallery-main .media-main img{width:100%;height:100%;max-width:100%;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;margin:0;padding:0}
+.detail .gallery-step{width:34px;height:34px;box-shadow:0 2px 10px #102d401a}
+.detail .gallery-heading{font-size:14px;font-weight:600;line-height:20px;letter-spacing:0;margin:0 0 8px;color:var(--ink)}
+.detail .detail-gallery>.gallery-heading{margin:12px 0 8px}
+.detail .gallery-thumbs--carousel{display:flex!important;flex-wrap:nowrap!important;gap:8px;overflow:auto!important;max-width:100%;max-height:none!important;padding:0!important;margin:0!important;scrollbar-width:thin}
+.detail .gallery-thumbs--carousel .thumb{width:64px!important;height:64px!important;flex:0 0 64px!important;aspect-ratio:1;border-radius:6px}
+.detail .detail-info{display:flex;flex-direction:column;justify-content:flex-start!important;gap:14px;min-width:0;min-height:0;container-type:inline-size}
+.detail .detail-summary{display:flex;flex-direction:column;justify-content:space-between!important;flex:1 1 auto!important;gap:22px!important;min-width:0;margin:0;padding:0}
+.detail .detail-title h1{font-size:clamp(26px,2.4vw,32px);font-weight:700;line-height:1.18;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere}
+.detail .detail-title h1.long-product-title{font-size:24px;line-height:1.25;letter-spacing:-.02em}
+.detail .detail-title .muted{font-size:13px;line-height:1.5;margin:9px 0 0;overflow-wrap:anywhere}
+.detail .detail-cost{margin:0!important;padding:15px 0 0;border-top:1px solid var(--line)}
+.detail .detail-cost .price{font-size:28px;line-height:1.2;font-weight:600;margin:0;color:var(--coral)}
+.detail .detail-cost .muted{font-size:14px;line-height:1.55;margin:8px 0 0;max-width:100%;overflow-wrap:anywhere}
+.detail .detail-purchase{margin:0!important;padding:0}
+.detail .detail-purchase .buy{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:0;padding:0}
+.detail .detail-purchase .buy .btn{width:100%;min-height:44px;font-size:14px;border-radius:6px;padding:10px 14px;white-space:normal;text-align:center;line-height:1.4}
+.detail .copy-status:empty{display:none}
+.detail .copy-status:not(:empty){font-size:13px;line-height:1.5;margin-top:6px}
+.detail .detail-styles{flex:0 0 auto;min-width:0;margin:0!important;padding:0}
+.detail .gallery-thumbs--style{--style-edge:64px;display:grid!important;grid-template-columns:none!important;grid-template-rows:repeat(2,var(--style-edge))!important;grid-auto-flow:column!important;grid-auto-columns:var(--style-edge)!important;gap:8px!important;justify-content:start!important;width:100%;max-height:none!important;overflow-x:auto!important;overflow-y:hidden!important;padding:0!important;margin:0!important;scroll-snap-type:x proximity;scrollbar-width:thin}
+.detail .gallery-thumbs--style .thumb{width:var(--style-edge)!important;height:var(--style-edge)!important;min-width:0;aspect-ratio:1;border-radius:6px;scroll-snap-align:start}
+.detail .detail-styles:not(:has(.thumb:nth-child(7))) .gallery-thumbs--style{grid-template-rows:var(--style-edge)!important}
+.detail .gallery-thumbs .thumb img{width:100%;height:100%;object-fit:contain;object-position:center}
+.detail .gallery-unavailable{font-size:14px;line-height:1.5;margin:12px 0 0}
+.detail .qc{margin-top:24px;padding:24px 0 12px;border-top:1px solid var(--line)}
+.detail .qc h2{font-size:26px;line-height:1.2;letter-spacing:-.025em}
+.detail .qc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px;align-items:start;overflow:visible}
+.detail .qc-grid .thumb{display:block;min-width:0;width:100%;height:auto;aspect-ratio:auto;border:0;border-radius:0;padding:0;background:transparent;line-height:0;box-shadow:none}
+.detail .qc-grid img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+@media(max-width:800px){
+ .detail{width:calc(100% - 36px)!important;padding-top:20px}
+ .detail .detail-grid{grid-template-columns:minmax(0,1fr);gap:23px;align-items:start}
+ .detail .detail-gallery{display:block}
+ .detail .gallery-main,.detail.detail-compact .gallery-main{width:100%;max-width:100%;margin:0;aspect-ratio:var(--detail-photo-ratio,1)}
+ .detail .detail-info{gap:14px;container-type:normal}
+ .detail .detail-summary{flex:0 0 auto!important;gap:18px!important}
+ .detail .detail-title h1{font-size:27px;line-height:1.2}
+ .detail .detail-title h1.long-product-title{font-size:23px}
+ .detail .detail-cost{padding-top:14px}
+ .detail .detail-cost .price{font-size:27px}
+ .detail .gallery-thumbs--style{--style-edge:60px}
+ .detail .gallery-thumbs--carousel .thumb{width:60px!important;height:60px!important;flex-basis:60px!important}
+ .detail .qc{margin-top:24px;padding-top:22px}
+ .detail .qc h2{font-size:24px}
+ .detail .qc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+}
+@media(prefers-reduced-motion:reduce){.detail *{scroll-behavior:auto}}
+
+.detail .detail-carousel{flex:0 0 auto;min-width:0;margin-top:12px}.detail .detail-carousel .gallery-heading{margin:0 0 8px}.detail .detail-purchase:not(:has(.buy)){display:none}
+
+/* Reviewed per-image correction; swap the layout dimensions as well as the pixels. */
+.detail .qc-grid .thumb[data-photo-rotation="90"]{position:relative;aspect-ratio:var(--qc-rotated-ratio)}
+.detail .qc-grid .thumb[data-photo-rotation="90"] img,.lightbox.photo-rotated .lightbox-photo img{position:absolute;left:50%;top:50%;width:var(--qc-source-width);height:var(--qc-source-height);max-width:none;max-height:none;margin:0;transform:translate(-50%,-50%) rotate(90deg);object-fit:contain}
+.lightbox.photo-rotated .lightbox-photo{position:relative;width:min(100%,calc(76vh * var(--qc-frame-ratio)));aspect-ratio:var(--qc-rotated-ratio);margin:8px auto 0}

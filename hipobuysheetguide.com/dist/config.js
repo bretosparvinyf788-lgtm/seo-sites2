@@ -1,0 +1,1 @@
+window.hipobuyConfig = Object.freeze({domain:'hipobuysheetguide.com',measurementId:'G-T89PE7RQLN',analyticsEnabled:true,inviteCode:'C6D50RQOY',exampleId:'7934720517',registerUrl:'https://hipobuy.com/register?inviteCode=C6D50RQOY'});
