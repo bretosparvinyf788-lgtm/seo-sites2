@@ -220,7 +220,7 @@ function faqPage() {
 function loadFaqLocale(language) {
   if (route !== 'faq') return Promise.resolve();
   if (!faqLocaleRequests.has(language)) {
-    const request = lookupJson(`/data/faq/${language}.json?v=faq-20261224a`).then(data=>{
+    const request = lookupJson(`/data/faq/${language}.json?v=faq-20261224b`).then(data=>{
       if (data.rows?.length !== 25 || data.groups?.length !== 5) throw Error('Invalid FAQ locale');
       faqLocales[language] = data;
     }).catch(()=>{faqLocaleRequests.delete(language);});
@@ -814,7 +814,7 @@ function analytics() {
 function loadGuideLocale(language) {
   if (route !== 'guide' || ['en','zh-CN'].includes(language)) return Promise.resolve();
   if (!guideLocaleRequests.has(language)) {
-    const request = lookupJson(`/data/guide/${language}.json?v=faq-20261224a`).then(data => {guideLocales[language]=data;}).catch(()=>{guideLocaleRequests.delete(language);});
+    const request = lookupJson(`/data/guide/${language}.json?v=faq-20261224b`).then(data => {guideLocales[language]=data;}).catch(()=>{guideLocaleRequests.delete(language);});
     guideLocaleRequests.set(language,request);
   }
   return guideLocaleRequests.get(language);
@@ -822,7 +822,7 @@ function loadGuideLocale(language) {
 function loadProductNames(language) {
   if(!['','spreadsheet','photo-search','category','product'].includes(route)) return Promise.resolve({});
   if (!productNameRequests.has(language)) {
-    const request = lookupJson(`/data/names/${language}.json?v=faq-20261224a`).catch(() => {
+    const request = lookupJson(`/data/names/${language}.json?v=faq-20261224b`).catch(() => {
       productNameRequests.delete(language);
       return {};
     });
@@ -831,14 +831,14 @@ function loadProductNames(language) {
   return productNameRequests.get(language);
 }
 const galleryRequest = route === 'product'
-  ? lookupJson('/data/galleries/' + encodeURIComponent(path.split('/')[2]) + '.json?v=faq-20261224a').then(g => {
+  ? lookupJson('/data/galleries/' + encodeURIComponent(path.split('/')[2]) + '.json?v=faq-20261224b').then(g => {
       if (g.id !== path.split('/')[2]) return null;
       for (const key of ['carousel','styles','qc']) if (Array.isArray(g[key])) g[key]=g[key].map(url=>new URL(url,location.origin).href);
       return g;
     }).catch(() => null)
   : Promise.resolve(null);
 const agentsRequest = Promise.resolve([]);
-Promise.all([lookupJson('/catalog.json?v=faq-20261224a'),lookupJson('/translations.json').catch(() => ({})),galleryRequest,loadProductNames(lang),agentsRequest,loadGuideLocale(lang),loadFaqLocale(lang)]).then(([rows,translations,gallery,names,agents]) => {
+Promise.all([route === 'faq' ? Promise.resolve([]) : lookupJson('/catalog.json?v=faq-20261224b'),lookupJson('/translations.json').catch(() => ({})),galleryRequest,loadProductNames(lang),agentsRequest,loadGuideLocale(lang),loadFaqLocale(lang)]).then(([rows,translations,gallery,names,agents]) => {
   productNames = names;
   purchasingAgents = agents;
   catalog = rows;
