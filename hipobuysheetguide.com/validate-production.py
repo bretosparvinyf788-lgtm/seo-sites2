@@ -11,9 +11,15 @@ for f in (D/'data/names').glob('*.json'):
  names=json.loads(f.read_text());assert all(names.get(p['name']) for p in rows)
 assert len(list((D/'data/names').glob('*.json')))==24
 maps=list(D.glob('sitemap-*.xml'));assert len(maps)==24
-for f in maps:assert len(ET.parse(f).getroot())==5588
+for f in maps:assert len(ET.parse(f).getroot())==5589
 assert len(ET.parse(D/'sitemap.xml').getroot())==24
 for p in [D/'index.html',D/'app.js',D/'config.js',D/'content.js',D/'guide.js']:
  assert '7INJEO667' not in p.read_text()
 files=[p for p in D.rglob('*') if p.is_file()];assert len(files)<=20000;assert max(p.stat().st_size for p in files)<25*1024*1024
-print(json.dumps({'status':'passed','products':len(rows),'languages':24,'sitemap_files':25,'urls_per_language':5588,'deploy_files':len(files),'GA':'G-T89PE7RQLN','robots_indexable':True}))
+print(json.dumps({'status':'passed','products':len(rows),'languages':24,'sitemap_files':25,'urls_per_language':5589,'deploy_files':len(files),'GA':'G-T89PE7RQLN','robots_indexable':True}))
+
+
+assert (D/"faq/index.html").exists()
+for p in (D/"data/faq").glob("*.json"):
+ f=json.loads(p.read_text());assert len(f["rows"])==25 and len(f["groups"])==5
+assert len(list((D/"data/faq").glob("*.json")))==24

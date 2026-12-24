@@ -46,7 +46,7 @@ const params = new URLSearchParams(location.search);
 const path = location.pathname.replace(/index\.html$/, '');
 const route = path.split('/')[1];
 const imageSearchLabel = 'Image Search';
-const nav = [['/','Home'],['/spreadsheet/','Spreadsheet'],['/categories/','Categories'],['/guide/','Buying guide']];
+const nav = [['/','Home'],['/spreadsheet/','Spreadsheet'],['/categories/','Categories'],['/guide/','Buying guide'],['/faq/','FAQ']];
 const purchase = id => `https://hipobuy.com/product/weidian/${encodeURIComponent(id)}?inviteCode=${config.inviteCode}`;
 
 function stored(key, area = 'localStorage') {
@@ -65,6 +65,8 @@ let requestedLanguage = lang;
 const productNameRequests = new Map();
 const guideLocaleRequests = new Map();
 const guideLocales = {};
+const faqLocaleRequests = new Map();
+const faqLocales = {};
 let catalog = [];
 let products = new Map();
 let productGallery = null;
@@ -128,7 +130,7 @@ function headerHtml() {
 }
 function footerHtml() {
   footer.innerHTML = `<div class="wrap"><div class="foot-inner">${brand()}<div class="foot-links">
-    <a href="/spreadsheet/">${t('Spreadsheet')}</a><a href="/categories/">${t('Categories')}</a><a href="/#faq">${t('FAQ')}</a>
+    <a href="/spreadsheet/">${t('Spreadsheet')}</a><a href="/categories/">${t('Categories')}</a><a href="/faq/">${t('FAQ')}</a>
     ${join('')}
     </div></div><p class="disclosure">${t("Independent product directory. Some links contain our HipoBuy referral code.")} ${t('Catalog and reference photos from {site}.').replace('{site}','<a href="https://kakobuymake.com">kakobuymake.com</a>')}</p></div>`;
 }
@@ -202,8 +204,29 @@ function home() {
  ${grid(picks,'sheet-product-grid')}
  </section></div>
  <div class="wrap sheet-bottom"><section class="sheet-guide"><div class="sheet-guide-mark">${icon('bag')}</div><div><h2>${t('From first find to first parcel.')}</h2><p>${t('Buying guide')}</p></div><a class="btn primary" href="/guide/">${t('Read the guide')}</a></section>
- <section class="section finds-faq sheet-faq" id="faq"><div class="section-head"><h2>${t('Frequently asked questions')}</h2></div><div class="faq-grid">${faq.map(([q,a])=>`<details><summary>${t(q)}</summary><p>${t(a)}</p></details>`).join('')}</div></section></div>
+ <section class="section finds-faq sheet-faq" id="faq"><div class="section-head"><h2>${t('Frequently asked questions')}</h2><a class="btn" href="/faq/">${t('FAQ')} · 25</a></div><div class="faq-grid">${faq.map(([q,a])=>`<details><summary>${t(q)}</summary><p>${t(a)}</p></details>`).join('')}</div></section></div>
  </div>`;
+}
+
+function faqPage() {
+  const data = faqLocales[lang];
+  if (!data) return `<div class="wrap section"><h1>${t('Frequently asked questions')}</h1><p>${t('The FAQ could not be loaded.')} <a class="btn" href="">${t('Retry')}</a></p></div>`;
+  const groups = [[0,1,2,3,4],[6,7,8,9,12],[13,14,15,16,17],[5,18,19,20,21,22],[10,11,23,24]];
+  return `<div class="wrap faq-page"><header class="faq-heading"><h1>${t('Frequently asked questions')}</h1><p>${t('25 detailed answers for using this spreadsheet and ordering with HipoBuy.')}</p></header>
+  <div class="faq-layout"><nav class="faq-topics" aria-label="${t('FAQ')}">${data.groups.map((title,i)=>`<a href="#faq-group-${i}">${esc(title)}<span>${groups[i].length}</span></a>`).join('')}</nav>
+  <div class="faq-sections" id="faq">${groups.map((indices,i)=>`<section class="faq-group" id="faq-group-${i}" aria-labelledby="faq-heading-${i}"><h2 id="faq-heading-${i}">${esc(data.groups[i])}</h2><div class="faq-answers">${indices.map(index=>{const row=data.rows[index];return `<details id="faq-${esc(row.id)}"><summary>${esc(row.q)}</summary><div class="faq-answer">${row.a.map(text=>`<p>${esc(text)}</p>`).join('')}</div></details>`;}).join('')}</div></section>`).join('')}</div></div>
+  <div class="faq-next"><a class="btn" href="/spreadsheet/">${t('Spreadsheet')}</a><a class="btn primary" href="/guide/">${t('Buying guide')}</a></div></div>`;
+}
+function loadFaqLocale(language) {
+  if (route !== 'faq') return Promise.resolve();
+  if (!faqLocaleRequests.has(language)) {
+    const request = lookupJson(`/data/faq/${language}.json?v=faq-20261224a`).then(data=>{
+      if (data.rows?.length !== 25 || data.groups?.length !== 5) throw Error('Invalid FAQ locale');
+      faqLocales[language] = data;
+    }).catch(()=>{faqLocaleRequests.delete(language);});
+    faqLocaleRequests.set(language,request);
+  }
+  return faqLocaleRequests.get(language);
 }
 
 function guidePage() {
@@ -418,7 +441,7 @@ function render() {
   footerHtml();
   const views = {
     '':home, spreadsheet:listing, category:listing,
-    categories:categoryDirectory, guide:guidePage,
+    categories:categoryDirectory, guide:guidePage, faq:faqPage,
     'photo-search':photoPage, product:() => itemDetail(products.get(path.split('/')[2]))
   };
   const queryInput = app.querySelector('.search input[name="q"]');
@@ -486,7 +509,7 @@ header.addEventListener('click', async e => {
   if (button.dataset.language) {
     const nextLanguage = button.dataset.language;
     requestedLanguage = nextLanguage;
-    const [names] = await Promise.all([loadProductNames(nextLanguage),loadGuideLocale(nextLanguage)]);
+    const [names] = await Promise.all([loadProductNames(nextLanguage),loadGuideLocale(nextLanguage),loadFaqLocale(nextLanguage)]);
     if (requestedLanguage !== nextLanguage) return;
     lang = nextLanguage;
     if (params.has('lang') || lang !== 'en') {
@@ -791,7 +814,7 @@ function analytics() {
 function loadGuideLocale(language) {
   if (route !== 'guide' || ['en','zh-CN'].includes(language)) return Promise.resolve();
   if (!guideLocaleRequests.has(language)) {
-    const request = lookupJson(`/data/guide/${language}.json?v=functional-20261223f`).then(data => {guideLocales[language]=data;}).catch(()=>{guideLocaleRequests.delete(language);});
+    const request = lookupJson(`/data/guide/${language}.json?v=faq-20261224a`).then(data => {guideLocales[language]=data;}).catch(()=>{guideLocaleRequests.delete(language);});
     guideLocaleRequests.set(language,request);
   }
   return guideLocaleRequests.get(language);
@@ -799,7 +822,7 @@ function loadGuideLocale(language) {
 function loadProductNames(language) {
   if(!['','spreadsheet','photo-search','category','product'].includes(route)) return Promise.resolve({});
   if (!productNameRequests.has(language)) {
-    const request = lookupJson(`/data/names/${language}.json?v=functional-20261223f`).catch(() => {
+    const request = lookupJson(`/data/names/${language}.json?v=faq-20261224a`).catch(() => {
       productNameRequests.delete(language);
       return {};
     });
@@ -808,14 +831,14 @@ function loadProductNames(language) {
   return productNameRequests.get(language);
 }
 const galleryRequest = route === 'product'
-  ? lookupJson('/data/galleries/' + encodeURIComponent(path.split('/')[2]) + '.json?v=functional-20261223f').then(g => {
+  ? lookupJson('/data/galleries/' + encodeURIComponent(path.split('/')[2]) + '.json?v=faq-20261224a').then(g => {
       if (g.id !== path.split('/')[2]) return null;
       for (const key of ['carousel','styles','qc']) if (Array.isArray(g[key])) g[key]=g[key].map(url=>new URL(url,location.origin).href);
       return g;
     }).catch(() => null)
   : Promise.resolve(null);
 const agentsRequest = Promise.resolve([]);
-Promise.all([lookupJson('/catalog.json?v=functional-20261223f'),lookupJson('/translations.json').catch(() => ({})),galleryRequest,loadProductNames(lang),agentsRequest,loadGuideLocale(lang)]).then(([rows,translations,gallery,names,agents]) => {
+Promise.all([lookupJson('/catalog.json?v=faq-20261224a'),lookupJson('/translations.json').catch(() => ({})),galleryRequest,loadProductNames(lang),agentsRequest,loadGuideLocale(lang),loadFaqLocale(lang)]).then(([rows,translations,gallery,names,agents]) => {
   productNames = names;
   purchasingAgents = agents;
   catalog = rows;
@@ -835,7 +858,7 @@ Promise.all([lookupJson('/catalog.json?v=functional-20261223f'),lookupJson('/tra
     const position = Number(stored(photoScrollKey,'sessionStorage'));
     if (position > 0) requestAnimationFrame(() => window.scrollTo(0,position));
   }
-  if (location.hash === '#faq' || /^#guide-phase-[0-2]$/.test(location.hash)) {
+  if (location.hash === '#faq' || /^#(?:guide-phase-[0-2]|faq-group-[0-4])$/.test(location.hash)) {
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
 }).catch(() => {
