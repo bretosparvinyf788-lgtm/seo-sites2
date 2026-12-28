@@ -6,7 +6,7 @@ Joyagoo Finds Book production website. Cloudflare Pages builds this directory wi
 - 24 language packs, 10 homepage FAQs, 40 standalone FAQs and 10 guide steps per language.
 - Crawlable language and product URLs, server-rendered page content, canonical/hreflang metadata and 24 language sitemaps.
 - Mobile navigation includes compact, internally scrollable language and currency menus.
-- GA4 remains explicitly disabled. Enable only after the owner's separate instruction.
+- GA4 G-0K7LC287R7 is enabled on the formal domain only, following the owner’s explicit launch instruction. All Pages previews and the private Site remain excluded.
 
 `source/` contains readable frontend code and translations. The four `data/catalog.part*` binary files form one gzip tar archive containing the complete source catalog and galleries; `build.py` restores it without network access. No account credentials are included.
 
