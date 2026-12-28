@@ -48,7 +48,9 @@ let lang = Object.hasOwn(languages, requestedLocale) ? requestedLocale : saved('
     if routing not in app:
         app = app.replace(start, routing + start, 1)
     app = app.replace("try { Object.assign(translations, await json('/translations.json')); } catch {}", "try { translations[value] = await json('/locales/' + value + '.json'); } catch {}")
-    app = app.replace("if (lang !== 'en') json('/translations.json').then(dict => { Object.assign(translations, dict); translatePage(); }).catch(translatePage);", "if (lang !== 'en') json('/locales/' + lang + '.json').then(dict => { translations[lang] = dict; translatePage(); }).catch(translatePage);")
+    initial_load = "const initialLocale = lang;\nif (initialLocale !== 'en') json('/locales/' + initialLocale + '.json').then(dict => { translations[initialLocale] = dict; translatePage(); }).catch(translatePage);"
+    app = app.replace("if (lang !== 'en') json('/translations.json').then(dict => { Object.assign(translations, dict); translatePage(); }).catch(translatePage);", initial_load)
+    app = app.replace("if (lang !== 'en') json('/locales/' + lang + '.json').then(dict => { translations[lang] = dict; translatePage(); }).catch(translatePage);", initial_load)
     app = app.replace("element('h3', '', product.name)", "localized('h3', product.name)")
     (DIST / 'app.js').write_text(app)
     (DIST / 'locales').mkdir(exist_ok=True)
