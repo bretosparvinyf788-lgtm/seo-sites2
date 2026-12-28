@@ -1,0 +1,313 @@
+{
+  "code": "hu",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Mi az a Joyagoo Finds Book?",
+      "A Joyagoo Finds Book egy független termékfelfedező webhely. Böngészhet a kategóriák között, megtekintheti a forráskatalógusunkból elérhető termékfotókat, és követheti a Joyagoo termékhivatkozást. Megrendelést és fizetést nem veszünk fel."
+    ],
+    [
+      "Hogyan vásárolhatok egy itt talált terméket?",
+      "Nyissa meg a tétel oldalát, és válassza a „Vásárlás a Joyagoo-n” lehetőséget. Tekintse át az élő listát, válassza ki a pontos méretet és stílust, és kövesse a fizetési folyamatot a Joyagoo fiókjában. Fizetés előtt erősítse meg a rendelkezésre állást."
+    ],
+    [
+      "Az árak tartalmazzák a nemzetközi szállítást?",
+      "Nem. A feltüntetett árak a forráskatalógusból származó tételek árai. A belföldi szállítás, az ügynöki szolgáltatások, a fizetési díjak és a nemzetközi szállítás külön hozzáadható. Tekintse át a fiókjában szereplő összes terhelést."
+    ],
+    [
+      "Ön a hivatalos Joyagoo webhely?",
+      "Nem. Ez az oldal önállóan működik. A fióktámogatás, a fizetések, a rendelések, a visszaküldések és a csomagokkal kapcsolatos kérdések a hivatalos Joyagoo szolgáltatáson keresztül intézhetők."
+    ],
+    [
+      "Miért lehet más az élő ár?",
+      "Az eladók módosíthatják az árakat, a változatokat és a rendelkezésre állást. Előfordulhat, hogy a forráskatalógusárak elavultak, vagy a gyűjtemény kikiáltási árát mutatják. A kiválasztott opció élő ára az, amelyet ellenőrizni kell."
+    ],
+    [
+      "Hogyan kereshetek egy terméket?",
+      "Keressen angol terméknév, kulcsszó vagy a Weidian termékazonosító alapján. Kategóriát is választhat. Törölje a keresést, és válassza ki az összes leletet, hogy visszatérjen a teljes előnézeti katalógushoz."
+    ],
+    [
+      "Hogyan működnek a mentett leletek?",
+      "Használja a könyvjelző gombot a termékkártyán. A mentett lista a böngésző helyi tárhelyén marad. Nem hoz létre Joyagoo kosarat, és nem szinkronizál az eszközök között."
+    ],
+    [
+      "Mit azonosít a Weidian termékazonosító?",
+      "Azonosítja a forráslistát. Termékhivatkozásaink beillesztik ezt az azonosítót a Joyagoo URL-be, így minden kártya megnyitja a megfelelő forráselemet. Még mindig ellenőrizze az élő címet és a kiválasztott változatot."
+    ],
+    [
+      "Megváltoztathatom a megjelenített pénznemet?",
+      "Igen. Használja a devizaválasztót a navigációban. A nem USD konverziók szemléltető becslések. Az ügynök árfolyama, fizetési pénzneme és díjai eltérőek lehetnek."
+    ],
+    [
+      "A nyelv megváltoztatása lefordítja az eladó lehetőségeit?",
+      "A nyelvi menü megváltoztatja az oldal kezelőfelületét és szerkesztői segítségét. Az eredeti termékcímek a forráskatalógusban megadottak maradnak. Az eladó opcióit és a fizetést a Joyagoo kezeli."
+    ],
+    [
+      "Az összes fotó QC fotó?",
+      "Nem. A termékfotók és a stílusbeállítások a megfelelő Weidian listáról származnak. A QC szekció archív fényképeket jelenít meg a megfelelő főoldali listáról, a borító nélkül. Szállítás előtt tekintse át saját megrendelésének QC fotóit."
+    ],
+    [
+      "Hogyan ellenőrizhetem a raktár QC fotóit?",
+      "Amikor a fényképek elérhetővé válnak saját megrendeléséhez, tekintse át őket Joyagoo-fiókjában. A következő lépés kiválasztása előtt ellenőrizze a méretcímkét, a színt, a látható állapotot és a tartozékokat."
+    ],
+    [
+      "Bízhatok csak egy méretű betűre?",
+      "Nem. Az olyan méretek, mint például az M vagy L, eltérhetnek az eladóktól és a stílusoktól. Hasonlítsa össze a listában szereplő méreteit egy saját ruhadarabjával, és kérje az ügyintézőtől a pontosítást, ha hiányoznak a részletek."
+    ],
+    [
+      "Mit kell ellenőriznem fizetés előtt?",
+      "Erősítse meg a forráselemet, a változatot, a méreteket, a mennyiséget, a készletet, a teljes cikk költségét és az eladó szállítási díját. Olvassa el az aktuális szolgáltatási és visszaküldési feltételeket a platformon."
+    ],
+    [
+      "Miért jelenít meg egy terméklink egy nem elérhető terméket?",
+      "Előfordulhat, hogy az eladó eltávolította vagy korlátozta az adatlapot, vagy az ügynök nem tudja betölteni. Nem tudjuk visszaállítani az eladó adatait. Ellenőrizze később, vagy lépjen kapcsolatba a Joyagoo-vel a forráselem azonosítójával."
+    ],
+    [
+      "Rendelhetek közvetlenül ezen az oldalon?",
+      "Nem. A fizetés a Joyagoo telefonszámon történik. Ez az oldal egy felfedezési katalógus, és nem gyűjti az Ön szállítási címét, fizetési adatait vagy rendelési fizetését."
+    ],
+    [
+      "Hogyan válasszunk nemzetközi szállítási módot?",
+      "Használja a csomagolt csomagra, a rendeltetési helyre, a súlyra és a tételekre vonatkozó korlátozásokhoz megjelenített lehetőségeket. Hasonlítsa össze a nyomon követést, a becsült szállítási tartományokat és a lefedettség feltételeit. Az elérhetőség útvonalonként változhat."
+    ],
+    [
+      "Mi a térfogati súly?",
+      "Egyes szállítási szolgáltatások a felszámítható súlyt a csomag méretei és a tényleges súly alapján számítják ki. Kérje az adott útvonal képletét, és csomagolás után ellenőrizze az árajánlatot."
+    ],
+    [
+      "Garantált itt a szállítási dátum?",
+      "Nem. Ez az oldal nem ad árajánlatot és nem garantálja a szállítási dátumokat. Az eladó feladása, a raktári feldolgozás, a vám és a kiválasztott fuvarozó mind befolyásolhatja az időzítést. Tekintse meg megrendelését és a szállító nyomon követését."
+    ],
+    [
+      "Hogyan kérhetek vissza- vagy cserét?",
+      "A lehető leghamarabb lépjen kapcsolatba a Joyagoo-vel a rendelési oldalon. A jogosultság az eladó feltételeitől, a rendelési szakasztól és a platform aktuális szabályzatától függ. Ne feltételezze, hogy minden tétel visszaküldhető."
+    ],
+    [
+      "Hogyan működnek az ajánló linkek?",
+      "A regisztrációs és termékgombok tartalmazhatnak hivatkozási paramétereket. Előfordulhat, hogy beutaló juttatásban részesülünk. Tekintse át a platform tényleges feltételeit; ez az oldal nem ígér kedvezményeket vagy jutalmakat."
+    ],
+    [
+      "Miért hiányzik néhány kép?",
+      "Előfordulhat, hogy a forráslista nem tartalmaz minden fényképtípust, vagy egy kép nem érhető el. Ez az előnézet nem helyettesíti a hiányzó QC vagy stílusfotókat a termék fő képével."
+    ],
+    [
+      "Hogyan nyithatok meg és zárhatok be egy nagyított fényképet?",
+      "Kattintson egy termékfotóra a megjelenítő megnyitásához. Zárja be a bezárás gombbal, a képen kívülre kattintva vagy a billentyűzeten az Escape billentyűvel."
+    ],
+    [
+      "Hol találok segítséget fizetési probléma esetén?",
+      "Lépjen kapcsolatba a hivatalos platform támogatásával a bejelentkezett fiókján keresztül. Ez a webhely nem tekintheti meg a tranzakciókat, nem tud fordított terhelést fizetni, és nem rendezhet fizetési vitákat. Soha ne tegye közzé fizetési hitelesítő adatait nyilvánosan."
+    ],
+    [
+      "Milyen gyakran frissül ez a katalógus?",
+      "Ez a katalógus egy 2026. december 26-án készült forráskatalógus pillanatkép. Nem szinkronizálja automatikusan a készletet vagy az árakat. Vásárlás előtt mindig ellenőrizze az élő listát."
+    ],
+    [
+      "Hogyan ellenőrizhetem, hogy a képek és a vásárlási link ugyanahhoz a termékhez tartoznak-e?",
+      "Referenciaként használja a Weidian cikkazonosítót. Hasonlítsa össze az ezen a részletes oldalon található cikkazonosítót a Joyagoo célhivatkozás azonosítójával. Hasonló nevek vagy színek különböző listákhoz tartozhatnak, ezért rendelés előtt hasonlítsa össze az élő listát és a kiválasztott opciót."
+    ],
+    [
+      "Egy stílusfotóra kattintva kiválasztja azt a variációt a rendelésemhez?",
+      "Nem. A stílus miniatűr csak a webhely fő nézetkeretében lévő képet változtatja meg. Joyagoo rendelésnél nem választ méretet, színt vagy mennyiséget. A vásárlási link követése után válassza ki és erősítse meg a pontos opciót a Joyagoo készüléken."
+    ],
+    [
+      "Hogyan látom az első két soron túli stílusokat?",
+      "A stílusterület egyszerre legfeljebb két sort jelenít meg. Görgessen a területen belül a fennmaradó elérhető miniatűrök eléréséhez, majd válasszon egy fényképet a fő keretben való megjelenítéséhez. A látható kétsoros korlát nem jelenti azt, hogy a listában csak ezek a lehetőségek vannak."
+    ],
+    [
+      "Hol található a nyelv és a pénznem szabályozása a telefonon?",
+      "Mindkét választó látható a felső navigációban a menü gomb mellett. A nyelvválasztó egy kompakt kódot mutat; Nyissa meg, és válassza ki mind a 24 nyelv közül az anyanyelvi nevük alapján. A pénznemválasztó egy olyan kódot mutat, mint a USD vagy EUR. Ezeket közvetlenül módosíthatja a navigációs menü megnyitása nélkül."
+    ],
+    [
+      "Mit jelent a „Jelenlegi ár megtekintése”?",
+      "Ez azt jelenti, hogy a katalógusban nincs használható listaár az adott cikkhez. Ez nem jelenti azt, hogy az áru ingyenes. Nyissa meg a megfelelő Joyagoo hirdetést, válassza ki a kívánt opciót, és ellenőrizze ott a megjelenített tétel árát és az esetleges további költségeket."
+    ],
+    [
+      "Az oldalak megváltoztatása eltávolítja a keresési vagy rendezési lehetőséget?",
+      "Az aktuális böngészési munkameneten belül az oldalszámozás megtartja az aktív keresési szöveget, a kategóriát, a mentett lista szűrőjét és a rendezési lehetőséget. A keresés, kategória vagy rendezés megváltoztatása az egyező lista az első oldalról indul. A teljes oldal újratöltése visszaállíthatja a böngészési szűrőket, ezért ellenőrizze a vezérlőket, ha az eredmények eltérőek."
+    ],
+    [
+      "Miért lehet üres a keresés vagy a mentett lista?",
+      "Ellenőrizze a keresési szöveget, a kiválasztott kategóriát és azt, hogy a Mentett fül aktív-e. Ezek a feltételek együttesen szűkíthetik ugyanazt a listát. Törölje a keresést, válassza az Összes lelet lehetőséget, és térjen vissza a teljes listához az újbóli böngészéshez; A pénznem megváltoztatása önmagában nem fogja visszaállítani a kiszűrt termékeket."
+    ],
+    [
+      "A termékkártyán szereplő fénykép készletet jelez?",
+      "Nem. A katalógusban elérhető képbejegyzéseket írja le, nem a raktáron lévő vagy a rendelésben szereplő cikkek számát. Egy forráskép egynél több fotócsoportban is megjelenhet. Nyissa meg a részletes oldalt, hogy megtekinthesse a rendelkezésre álló képeket, és ellenőrizze a Joyagoo élő készletét."
+    ],
+    [
+      "Mit tegyek, ha a fényképek nem töltődnek be?",
+      "Használja a Fényképek újratöltése lehetőséget, ha a galéria betöltési problémát jelez. Ha egy adott képen újrapróbálkozási üzenet jelenik meg, koppintson arra a képre, hogy újra kérje ugyanazt a forrásfotót, beleértve a kinagyított megjelenítőt is. A tartósan elérhetetlen forráskép továbbra is meghiúsulhat; az újrapróbálkozás nem cseréli le másik termékre vagy borítóképre."
+    ],
+    [
+      "Miért van letiltva az Előző és a Következő egyes termékeknél?",
+      "Ezek a vezérlők az eladói körhinta fotói között mozognak. Ha a forrás csak egy körhintaképet ad meg, akkor nincs másik körhinta, amelyre váltani kellene, így mindkét vezérlő le van tiltva. A rendelkezésre álló stílusú miniatűrök és QC fényképek külön maradnak, és továbbra is megnyithatók."
+    ],
+    [
+      "Emlékszik-e a lelet mentése a színre vagy a méretre, amelyet megtekintettem?",
+      "Nem. A mentett lelet a terméklistát rögzíti ebben a böngészőben, nem pedig egy adott színt, méretet vagy vásárlási mennyiséget. Egy stílus előnézete vagy a termék mentése nem tartja fenn ezt a lehetőséget. Ha készen áll a vásárlásra, nyissa meg a listát, és erősítse meg választását a Joyagoo oldalon."
+    ],
+    [
+      "Hogyan oszthatok meg egy adott termékoldalt?",
+      "Nyissa meg a termék részletes oldalát, és másolja ki a teljes címet a böngészőből. Tartsa meg a cím termék részét, hogy ugyanazt az adatlapot nyissa meg, ne csak a kezdőlapot. A privát előnézet címzettjének továbbra is hozzáférési engedélyre van szüksége; hivatkozás megosztása nem osztja meg a mentett listát vagy a Joyagoo fiókot."
+    ],
+    [
+      "Feltölthetek fényképet vagy kereshetek kép alapján?",
+      "Ez a webhely jelenleg szöveges keresést kínál termékkulcsszavak, kategóriakifejezések vagy Weidian cikkazonosító alapján. Nem biztosít fotófeltöltési vagy képkeresési funkciót. A listák összehasonlításához használja a rendelkezésre álló szöveges keresést és fotógalériákat; a képek feltöltése nem része az oldal böngészési folyamatának."
+    ],
+    [
+      "Miért van néhány fotó körülöttük hely?",
+      "A fotók eredeti arányuk megőrzése mellett illeszkednek a látómezőbe. Az álló vagy széles képek, valamint a szegélyeket már tartalmazó fájlok ezért a környező teret mutatják. Nyissa meg a kinagyított megjelenítőt az eredeti kép megtekintéséhez; az elrendezés nem vágja le, hogy minden forrásfotót ugyanolyan formára kényszerítsen."
+    ],
+    [
+      "A nyelv vagy a pénznem váltása megváltoztatja a megtekintett terméket?",
+      "Nem. A vezérlők frissítik a webhely felületét vagy a megjelenített árat. Az aktuális termékazonosító, a cél vásárlási linkje és a mentett termékek változatlanok maradnak. Az eladó fotói és forráscímei nem új rendelési beállítások, és ezek a vezérlők nem módosítják a Joyagoo-fiók beállításait."
+    ]
+  ],
+  "guide": [
+    [
+      "Keresse meg a megfelelő listát",
+      "Böngésszen a kategóriákban, vagy keressen angol nevet vagy Weidian tételazonosítót. Nyissa meg a részletes oldalt, és hasonlítsa össze az elérhető forrásfotókat."
+    ],
+    [
+      "Hozzon létre vagy jelentkezzen be Joyagoo-fiókjába",
+      "A Join Joyagoo használatával nyissa meg a regisztrációt, vagy jelentkezzen be a hivatalos webhelyen. Tartsa fiókadatait a hivatalos platformon."
+    ],
+    [
+      "Nyissa meg a terméket a Joyagoo oldalon",
+      "Használja a Vásárlás a Joyagoo oldalon. A hivatkozás a megfelelő Weidian termékazonosítót tartalmazza. Ellenőrizze, hogy az élő adatlap megfelel-e a kívánt tételnek."
+    ],
+    [
+      "Válassza ki a pontos variációt",
+      "Hasonlítsa össze a mérettáblázatot saját méreteivel. Válassza ki a színt, a méretet és a mennyiséget, és ellenőrizze, hogy a kiválasztott opció van-e raktáron."
+    ],
+    [
+      "Tekintse át a költségeket, és adja le rendelését",
+      "Ellenőrizze a termék végösszegét, a belföldi szállítást és a platform által megjelenített szolgáltatási vagy fizetési díjakat. A fizetés benyújtása előtt olvassa el az aktuális feltételeket."
+    ],
+    [
+      "Kövesse a parancsot a raktárba",
+      "Ellenőrizze a rendelés állapotát a fiókjában. Az eladó feladása és raktári feldolgozása eltérő; kérjen hivatalos támogatást a váratlan késésekről."
+    ],
+    [
+      "Tekintse át a fényképeket a rendeléshez",
+      "Ha rendelkezésre állnak raktári fotók, ellenőrizze a kiválasztott változatot, a látható állapotot és a tartozékokat. Szállítás előtt kérjen pontosítást, ha valami nem stimmel."
+    ],
+    [
+      "Készítse elő csomagját",
+      "Válassza ki a jogosult tárolt tételeket, és tekintse át a rendeltetési hely részleteit. Ellenőrizze az adott árukra vonatkozó korlátozásokat és elérhető csomagolási lehetőségeket."
+    ],
+    [
+      "Hasonlítsa össze a szállítási lehetőségeket",
+      "Tekintse át a díjköteles súlyt, az útvonal elérhetőségét, a becsült szállítási tartományt, a követési és lefedettségi feltételeket. Fizessen csak a végső árajánlat ellenőrzése után."
+    ],
+    [
+      "Kövesse nyomon a kézbesítést és ellenőrizze a csomagot",
+      "Használja a platform és a fuvarozókövetést. Kövesse a rendeltetési helyére vonatkozó törvényes vámutasításokat, és a kiszállítás után ellenőrizze a tételeket."
+    ]
+  ],
+  "ui": {
+    "All finds": "Minden lelet",
+    "Shoes & slippers": "Cipők és papucsok",
+    "T-shirts": "pólók",
+    "Clothing": "Ruházat",
+    "Hoodies": "Pulcsik",
+    "Pants & shorts": "Nadrág és rövidnadrág",
+    "Bags": "Táskák",
+    "Leather belts": "Bőr övek",
+    "Perfume": "Parfüm",
+    "Electronics": "Elektronika",
+    "Other finds": "Egyéb leletek",
+    "See current price": "Lásd az aktuális árat",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Csak a listán szereplő termékek árai. A pénznemek átváltása szemléltető becslések; ellenőrizze a Joyagoo végső árajánlatot.",
+    "Unsave product": "A termék mentésének visszavonása",
+    "Save product": "Mentse el a terméket",
+    "photos": "fényképeket",
+    "finds": "talál",
+    "Search products": "Termékek keresése",
+    "Search shoes, hoodies, bags…": "Cipők, pulcsik, táskák keresése…",
+    "Search": "Keresés",
+    "THE JOYAGOO SPREADSHEET": "A JOYAGOO SZÁMÍTÓLAP",
+    "Your everyday finds, all in one book.": "Mindennapi leletei egy könyvben.",
+    "finds to explore": "felfedezni való leletek",
+    "First time here? Read the guide": "Először itt? Olvassa el az útmutatót",
+    "Product categories": "Termékkategóriák",
+    "Open the book. Find your next favorite.": "Nyissa ki a könyvet. Találja meg a következő kedvencét.",
+    "A selection from the full source catalog.": "Válogatás a teljes forráskatalógusból.",
+    "Browse all": "Az összes böngészése",
+    "There’s more in the book.": "Több is van a könyvben.",
+    "Explore the full spreadsheet": "Fedezze fel a teljes táblázatot",
+    "NEW TO JOYAGOO?": "ÚJ A JOYAGOOBAN?",
+    "Find it. Check it. Make it yours.": "Találd meg. Ellenőrizze. Legyen a tiéd.",
+    "Buying guide": "Vásárlási útmutató",
+    "HELPFUL NOTES": "HASZNOS MEGJEGYZÉSEK",
+    "A few things to know.": "Néhány tudnivaló.",
+    "THE COMPLETE COLLECTION": "A TELJES KOLLEKCIÓ",
+    "Spreadsheet": "Táblázat",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Böngésszen a könyvben kategória szerint, mentse el kedvenceit, és nézzen meg közelebbről minden leletet.",
+    "Saved": "Mentve",
+    "Sort products": "Termékek válogatása",
+    "Catalog order": "Katalógus rendelés",
+    "Price: low to high": "Ár: alacsonytól magasig",
+    "Price: high to low": "Ár: magastól alacsonyig",
+    "No finds here yet. Try another keyword or category.": "Itt még nincs lelet. Próbáljon ki egy másik kulcsszót vagy kategóriát.",
+    "Previous": "Előző",
+    "Page": "oldal",
+    "Page number": "Oldalszám",
+    "Next": "Következő",
+    "matching finds": "összeillő leletek",
+    "Item not found": "Az elem nem található",
+    "Return to spreadsheet": "Vissza a táblázathoz",
+    "Enlarge product photo": "Termékfotó nagyítása",
+    "Product photos": "Termékfotók",
+    "Product photos, scroll horizontally for more": "Termékfotók, görgessen vízszintesen a továbbiakért",
+    "Product photo": "Termékfotó",
+    "Photos could not load.": "A fényképeket nem sikerült betölteni.",
+    "Reload photos": "Fényképek újratöltése",
+    "Loading photos…": "Fényképek betöltése…",
+    "Buy on Joyagoo": "Vásároljon a Joyagoo-n",
+    "Saved to your book": "Mentve a könyvedbe",
+    "Save this find": "Mentse el ezt a leletet",
+    "Styles": "Stílusok",
+    "Style photos, scroll for more": "Stílusos fotók, továbbiakért görgessen",
+    "View style": "Stílus megtekintése",
+    "Style": "Stílus",
+    "QC Photos": "QC Fényképek",
+    "Enlarge QC photo": "QC fénykép nagyítása",
+    "QC photo": "QC fotó",
+    "Photo unavailable · tap to retry": "A fénykép nem érhető el · érintse meg az újrapróbálkozáshoz",
+    "THE BUYING COMPANION": "A VÁSÁRLÓTÁRS",
+    "Your first Joyagoo find.": "Az első Joyagoo lelet.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "Praktikus ellenőrző lista a böngészéstől a kézbesítésig vezető úthoz. A platform képernyői és az elérhető szolgáltatások változhatnak; referenciaként használja az élő fiók felületét.",
+    "STEP": "LÉPÉS",
+    "HELP, ALL IN ONE CHAPTER": "SEGÍTSÉG, MINDEN EGY FEJEZETBEN",
+    "Frequently asked questions.": "Gyakran ismételt kérdések.",
+    "Page not found": "Az oldal nem található",
+    "Return home": "Térj haza",
+    "Skip to content": "Ugrás a tartalomhoz",
+    "Product photo viewer": "Termékfotó-nézegető",
+    "Close image": "Kép bezárása",
+    "FAQ": "GYIK",
+    "Buying Guide": "Vásárlási útmutató",
+    "Open menu": "Menü megnyitása",
+    "Saved for this visit. Browser storage is unavailable.": "Erre a látogatásra mentve. A böngésző tárhelye nem érhető el.",
+    "Home": "Főoldal",
+    "Language": "Nyelv",
+    "Currency": "Pénznem",
+    "Opening the book…": "A könyv megnyitása…",
+    "The collection could not load. Please try again.": "A gyűjtemény nem tölthető be. Kérjük, próbálja újra.",
+    "Try again": "Próbáld újra",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "Önálló leletkönyv. Fedezze fel itt, vásároljon a Joyagoo terméken.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Nem áll kapcsolatban a Joyagoo-vel. Egyes linkek hivatkozási hivatkozások. A termékárak nem tartalmazzák a szolgáltatási díjakat és a nemzetközi szállítást; erősítse meg a Joyagoo végleges részleteit.",
+    "THE FINDS BOOK · ONLINE EDITION": "A LELETEK KÖNYVE · ONLINE KIADÁS",
+    "Close menu": "Menü bezárása",
+    "All {count} questions": "Minden {count} kérdés",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} hasznos válaszok a termékek kereséséhez, a Joyagoo-n keresztül történő rendeléshez és a webhely használatához.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo táblázat"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate",
+  "editorial_overrides": [
+    "Home"
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "code": "no",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Hva er Joyagoo Finds Book?",
+      "Joyagoo Finds Book er et uavhengig nettsted for produktoppdagelse. Du kan bla gjennom kategorier, se produktbildene som er tilgjengelige fra vår kildekatalog og følge en produktlenke til Joyagoo. Vi tar ikke imot bestillinger eller betalinger."
+    ],
+    [
+      "Hvordan kjøper jeg en vare jeg finner her?",
+      "Åpne varesiden og velg \"Kjøp på Joyagoo\". Se gjennom live-oppføringen, velg nøyaktig størrelse og stil, og følg betalingsprosessen i Joyagoo-kontoen din. Bekreft tilgjengelighet før du betaler."
+    ],
+    [
+      "Inkluderer prisene internasjonal frakt?",
+      "Nei. Prisene som vises er varepriser fra kildekatalogen. Innenlandslevering, agenttjenester, betalingskostnader og internasjonal frakt kan legges til separat. Se gjennom alle belastninger på kontoen din."
+    ],
+    [
+      "Er du det offisielle nettstedet til Joyagoo?",
+      "Nei. Denne siden drives uavhengig. Kontostøtte, betalinger, bestillinger, returer og pakkespørsmål bør håndteres gjennom den offisielle Joyagoo-tjenesten."
+    ],
+    [
+      "Hvorfor kan liveprisen være annerledes?",
+      "Selgere kan endre priser, variasjoner og tilgjengelighet. Kildekatalogpriser kan være utdaterte eller vise startprisen for en samling. Liveprisen for det valgte alternativet er den som skal sjekkes."
+    ],
+    [
+      "Hvordan søker jeg etter et produkt?",
+      "Søk etter et engelsk produktnavn, et nøkkelord eller Weidian produkt-ID. Du kan også velge en kategori. Tøm søket og velg alle funn for å gå tilbake til den fullstendige forhåndsvisningskatalogen."
+    ],
+    [
+      "Hvordan fungerer lagrede funn?",
+      "Bruk bokmerkeknappen på et produktkort. Din lagrede liste forblir i denne nettleserens lokale lagring. Den lager ikke en Joyagoo-vogn eller synkroniserer mellom enheter."
+    ],
+    [
+      "Hva identifiserer en Weidian produkt-ID?",
+      "Den identifiserer kildeoppføringen. Produktlenkene våre setter inn den ID-en i Joyagoo-URL-en, slik at hvert kort åpner sitt tilsvarende kildeelement. Bekreft fortsatt livetittelen og den valgte varianten."
+    ],
+    [
+      "Kan jeg endre den viste valutaen?",
+      "Ja. Bruk valutavelgeren i navigasjonen. Ikke-USD-konverteringer er illustrative estimater. Agentens valutakurs, betalingsvaluta og gebyrer kan variere."
+    ],
+    [
+      "Oversetter endring av språk selgeralternativer?",
+      "Språkmenyen endrer dette nettstedets grensesnitt og redaksjonell hjelp. Originale produkttitler forblir som levert av kildekatalogen. Selgeralternativer og utsjekking administreres på Joyagoo."
+    ],
+    [
+      "Er alle bildene QC-bilder?",
+      "Nei. Produktbilder og stilalternativer kommer fra den matchende Weidian-oppføringen. QC-delen viser arkivbilder fra den matchende hovedsideoppføringen, unntatt omslaget. Se gjennom din egen bestillings QC-bilder før levering."
+    ],
+    [
+      "Hvordan sjekker jeg lager QC bilder?",
+      "Når bilder blir tilgjengelige for din egen bestilling, se dem i din Joyagoo-konto. Sjekk størrelsesetiketten, fargen, synlig tilstand og tilbehør før du velger neste trinn."
+    ],
+    [
+      "Kan jeg stole på en størrelse bokstav alene?",
+      "Nei. En størrelse som M eller L kan variere mellom selgere og stiler. Sammenlign oppføringens mål med et plagg du eier, og be agenten om avklaring når detaljer mangler."
+    ],
+    [
+      "Hva bør jeg sjekke før betaling?",
+      "Bekreft kildevare, variasjon, mål, mengde, lager, total varekostnad og eventuelle selgers leveringsgebyr. Les gjeldende tjeneste- og returvilkår på plattformen."
+    ],
+    [
+      "Hvorfor viser en produktkobling en utilgjengelig vare?",
+      "Selgeren kan ha fjernet eller begrenset oppføringen, eller agenten kan ikke laste den inn. Vi kan ikke gjenopprette en selgeroppføring. Sjekk på nytt senere eller kontakt Joyagoo med kildeelement-ID."
+    ],
+    [
+      "Kan jeg bestille direkte på denne nettsiden?",
+      "Nei. Utsjekking skjer på Joyagoo. Dette nettstedet er en oppdagelseskatalog og samler ikke inn leveringsadressen din, betalingsinformasjon eller ordrebetaling."
+    ],
+    [
+      "Hvordan velger jeg en internasjonal fraktmetode?",
+      "Bruk alternativene som vises for din pakket pakke, destinasjon, vekt og varebegrensninger. Sammenlign sporing, estimerte leveringsområder og dekningsvilkår. Tilgjengeligheten kan variere etter rute."
+    ],
+    [
+      "Hva er volumetrisk vekt?",
+      "Noen frakttjenester beregner en avgiftsbelagt vekt ved å bruke pakkedimensjoner samt faktisk vekt. Be om den spesifikke rutens formel og sjekk tilbudet etter pakking."
+    ],
+    [
+      "Er leveringsdatoer garantert her?",
+      "Nei. Dette nettstedet oppgir ikke eller garanterer ikke leveringsdatoer. Selgerutsendelse, lagerbehandling, toll og valgt transportør kan alle påvirke tidspunktet. Se din bestilling og operatørsporing."
+    ],
+    [
+      "Hvordan ber jeg om retur eller bytte?",
+      "Kontakt Joyagoo fra bestillingssiden så tidlig som mulig. Kvalifisering avhenger av selgerens vilkår, bestillingsstadiet og plattformens gjeldende retningslinjer. Ikke anta at hver vare kan returneres."
+    ],
+    [
+      "Hvordan fungerer henvisningslenker?",
+      "Registrerings- og produktknapper kan inkludere henvisningsparametere. Vi kan få en henvisningsfordel. Se gjennom plattformens faktiske vilkår; denne siden lover ikke rabatter eller belønninger."
+    ],
+    [
+      "Hvorfor mangler noen bilder?",
+      "En kildeoppføring gir kanskje ikke alle bildetyper, eller et bilde kan være utilgjengelig. Denne forhåndsvisningen erstatter ikke manglende QC eller stilbilder med hovedproduktbildet."
+    ],
+    [
+      "Hvordan åpner og lukker jeg et forstørret bilde?",
+      "Klikk på et produktbilde for å åpne visningen. Lukk den med lukkeknappen, ved å klikke utenfor bildet eller med Escape-tasten på et tastatur."
+    ],
+    [
+      "Hvor kan jeg finne hjelp for et betalingsproblem?",
+      "Kontakt den offisielle plattformstøtten via din påloggede konto. Dette nettstedet kan ikke se transaksjoner, reversere gebyrer eller løse betalingstvister. Legg aldri ut betalingsinformasjon offentlig."
+    ],
+    [
+      "Hvor ofte oppdateres denne katalogen?",
+      "Denne katalogen er et øyeblikksbilde fra kildekatalogen utarbeidet 26. desember 2026. Den synkroniserer ikke automatisk beholdning eller priser. Bekreft alltid den aktive oppføringen før du kjøper."
+    ],
+    [
+      "Hvordan kan jeg sjekke at bildene og kjøpslenken tilhører samme vare?",
+      "Bruk Weidian vare-ID som referanse. Sammenlign vare-ID-en i denne detaljsidens adresse med ID-en i Joyagoo-destinasjonslenken. Lignende navn eller farger kan tilhøre forskjellige oppføringer, så sammenlign også live-oppføringen og valgt alternativ før du bestiller."
+    ],
+    [
+      "Velger det å klikke på et stilbilde den varianten for bestillingen min?",
+      "Nei. Et stilminiatyrbilde endrer bare bildet i hovedvisningsrammen på denne nettsiden. Den velger ikke størrelse, farge eller mengde i en Joyagoo-bestilling. Etter å ha fulgt kjøpslenken, velg og bekreft det nøyaktige alternativet på Joyagoo."
+    ],
+    [
+      "Hvordan ser jeg stiler utover de to første radene?",
+      "Stilområdet viser opptil to rader om gangen. Rull innenfor det området for å komme til de gjenværende tilgjengelige miniatyrbildene, og velg deretter et bilde for å vise det i hovedrammen. Den synlige grensen på to rader betyr ikke at oppføringen bare har disse alternativene."
+    ],
+    [
+      "Hvor er språk- og valutakontroller på en telefon?",
+      "Begge velgerne er synlige i toppnavigasjonen ved siden av menyknappen. Språkvelgeren viser en kompakt kode; åpne den for å velge mellom alle de 24 språkene etter deres opprinnelige navn. Valutavelgeren viser en kode som USD eller EUR. Du kan endre dem direkte uten å åpne navigasjonsmenyen."
+    ],
+    [
+      "Hva betyr \"Se gjeldende pris\"?",
+      "Det betyr at denne katalogen ikke har en brukbar listepris for den varen. Det betyr ikke at varen er gratis. Åpne den tilsvarende Joyagoo-oppføringen, velg det tiltenkte alternativet og sjekk den viste vareprisen og eventuelle tilleggskostnader der."
+    ],
+    [
+      "Vil endring av sider fjerne søket eller sorteringsvalget mitt?",
+      "Innenfor gjeldende nettleserøkt beholder paginering den aktive søketeksten, kategorien, lagret listefilter og sorteringsvalg. Hvis du endrer søket, kategorien eller sorteringen, starter den samsvarende listen fra den første siden. En helsideinnlasting kan tilbakestille nettleserfiltrene, så sjekk kontrollene hvis resultatene ser annerledes ut."
+    ],
+    [
+      "Hvorfor kan et søk eller en lagret liste være tom?",
+      "Sjekk søketeksten, valgt kategori og om fanen Lagret er aktiv. Disse forholdene kan begrense den samme listen sammen. Tøm søket, velg Alle funn og gå tilbake til hele listen for å bla igjen; å endre valuta alene vil ikke gjenopprette utfiltrerte produkter."
+    ],
+    [
+      "Angir bildet på et produktkort lagerbeholdning?",
+      "Nei. Den beskriver bildeoppføringer som er tilgjengelige i denne katalogen, ikke antall varer på lager eller inkludert i en bestilling. Et kildebilde kan vises i mer enn én bildegruppe. Åpne detaljsiden for å inspisere de tilgjengelige bildene og sjekke levende lager på Joyagoo."
+    ],
+    [
+      "Hva bør jeg gjøre når bilder ikke lastes inn?",
+      "Bruk Last inn bilder på nytt hvis galleriet rapporterer et lasteproblem. Hvis et bestemt bilde viser en melding om å prøve på nytt, trykker du på det bildet for å be om det samme kildebildet igjen, inkludert i den forstørrede visningen. Et permanent utilgjengelig kildebilde kan fortsatt mislykkes; et nytt forsøk erstatter det ikke med et annet produkt eller et forsidebilde."
+    ],
+    [
+      "Hvorfor er Forrige og Neste deaktivert for enkelte produkter?",
+      "Disse kontrollene går gjennom selgerkarusellbilder. Hvis kilden bare gir ett karusellbilde, er det ikke noe annet karusellbilde å bytte til, så begge kontrollene er deaktivert. Tilgjengelige stilminiatyrbilder og QC-bilder forblir separate og kan fortsatt åpnes."
+    ],
+    [
+      "Husker lagring av et funn fargen eller størrelsen jeg forhåndsviste?",
+      "Nei. Et lagret funn registrerer produktoppføringen i denne nettleseren, ikke en bestemt farge, størrelse eller kjøpsmengde. Forhåndsvisning av en stil eller lagring av produktet reserverer ikke dette alternativet. Når du er klar til å kjøpe, åpner du oppføringen og bekrefter valgene dine på Joyagoo."
+    ],
+    [
+      "Hvordan kan jeg dele en bestemt produktside?",
+      "Åpne produktdetaljsiden og kopier hele adressen fra nettleseren din. Behold produktdelen av adressen slik at den åpner den samme oppføringen i stedet for bare hjemmesiden. En mottaker av privat forhåndsvisning trenger fortsatt tilgangstillatelse; deling av en lenke deler ikke din lagrede liste eller Joyagoo-konto."
+    ],
+    [
+      "Kan jeg laste opp et bilde eller søke med et bilde?",
+      "Denne nettsiden tilbyr for øyeblikket tekstsøk etter produktnøkkelord, kategoritermer eller Weidian vare-ID. Det gir ikke en funksjon for bildeopplasting eller bildesøk. Bruk tilgjengelig tekstsøk og bildegallerier for å sammenligne oppføringer; opplasting av bilder er ikke en del av denne sidens nettlesingsprosess."
+    ],
+    [
+      "Hvorfor har noen bilder plass rundt seg?",
+      "Bildene monteres i visningsområdet mens de beholder sine opprinnelige proporsjoner. Portrett- eller brede bilder, og filer som allerede inneholder kantlinjer, kan derfor vise omgivende rom. Åpne den forstørrede visningen for å inspisere originalbildet; oppsettet beskjærer det ikke for å tvinge hvert kildebilde til samme form."
+    ],
+    [
+      "Vil bytte språk eller valuta endre produktet jeg ser på?",
+      "Nei. Kontrollene oppdaterer dette nettstedets grensesnitt eller viste pris. Gjeldende produkt-ID, destinasjonskobling og lagrede produkter forblir de samme. Selgerbilder og kildetitler er ikke nye bestillingsvalg, og disse kontrollene endrer ikke innstillingene i Joyagoo-kontoen din."
+    ]
+  ],
+  "guide": [
+    [
+      "Finn riktig oppføring",
+      "Bla gjennom kategorier eller søk etter et engelsk navn eller Weidian element-ID. Åpne detaljsiden og sammenlign de tilgjengelige kildebildene."
+    ],
+    [
+      "Opprett eller logg på din Joyagoo-konto",
+      "Bruk Bli med Joyagoo for å åpne registreringen, eller logg på den offisielle nettsiden. Hold kontodetaljene dine på den offisielle plattformen."
+    ],
+    [
+      "Åpne produktet på Joyagoo",
+      "Bruk Kjøp på Joyagoo. Linken har den tilsvarende Weidian-produkt-IDen. Sjekk at den aktive oppføringen samsvarer med den tiltenkte varen din."
+    ],
+    [
+      "Velg den eksakte varianten",
+      "Sammenlign størrelseskartet med dine egne mål. Velg farge, størrelse og mengde, og sjekk om det valgte alternativet er på lager."
+    ],
+    [
+      "Gjennomgå kostnadene og legg inn bestillingen",
+      "Sjekk totalproduktet, innenlands levering og eventuelle service- eller betalingsgebyrer som vises av plattformen. Les gjeldende vilkår før du sender inn betaling."
+    ],
+    [
+      "Følg bestillingen til lageret",
+      "Sjekk ordrestatusen på kontoen din. Selgerutsendelse og lagerbehandling varierer; spør offisiell støtte om uventede forsinkelser."
+    ],
+    [
+      "Se gjennom bildene for bestillingen din",
+      "Når lagerbilder er tilgjengelige, inspiser den valgte varianten, synlig tilstand og tilbehør. Be om avklaring før sending hvis noe ser feil ut."
+    ],
+    [
+      "Forbered pakken din",
+      "Velg kvalifiserte lagrede elementer og se destinasjonsdetaljer. Sjekk restriksjoner og tilgjengelige pakkealternativer for de spesifikke varene."
+    ],
+    [
+      "Sammenlign fraktalternativer",
+      "Gjennomgå belastbar vekt, rutetilgjengelighet, estimert leveringsområde, sporing og dekningsvilkår. Betal kun etter å ha sjekket det endelige tilbudet."
+    ],
+    [
+      "Spor levering og sjekk pakken din",
+      "Bruk plattform- og transportørsporing. Følg eventuelle legitime tollinstruksjoner for destinasjonen din, og sjekk varene etter levering."
+    ]
+  ],
+  "ui": {
+    "All finds": "Alle funn",
+    "Shoes & slippers": "Sko og tøfler",
+    "T-shirts": "T-skjorter",
+    "Clothing": "Klær",
+    "Hoodies": "Hettegensere",
+    "Pants & shorts": "Bukser og shorts",
+    "Bags": "Vesker",
+    "Leather belts": "Skinnbelter",
+    "Perfume": "Parfyme",
+    "Electronics": "Elektronikk",
+    "Other finds": "Andre funn",
+    "See current price": "Se gjeldende pris",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Kun oppførte varepriser. Valutaomregninger er illustrative estimater; sjekk det endelige tilbudet på Joyagoo.",
+    "Unsave product": "Fjern lagring av produktet",
+    "Save product": "Lagre produktet",
+    "photos": "bilder",
+    "finds": "finner",
+    "Search products": "Søk etter produkter",
+    "Search shoes, hoodies, bags…": "Søk etter sko, hettegensere, vesker...",
+    "Search": "Søk",
+    "THE JOYAGOO SPREADSHEET": "JOYAGOO REGNEARKET",
+    "Your everyday finds, all in one book.": "Dine hverdagsfunn, alt i én bok.",
+    "finds to explore": "finner å utforske",
+    "First time here? Read the guide": "Første gang her? Les veiledningen",
+    "Product categories": "Produktkategorier",
+    "Open the book. Find your next favorite.": "Åpne boken. Finn din neste favoritt.",
+    "A selection from the full source catalog.": "Et utvalg fra hele kildekatalogen.",
+    "Browse all": "Bla gjennom alle",
+    "There’s more in the book.": "Det er mer i boken.",
+    "Explore the full spreadsheet": "Utforsk hele regnearket",
+    "NEW TO JOYAGOO?": "NY PÅ JOYAGOO?",
+    "Find it. Check it. Make it yours.": "Finn den. Sjekk det. Gjør den til din.",
+    "Buying guide": "Kjøpeguide",
+    "HELPFUL NOTES": "HJELPIGE NOTER",
+    "A few things to know.": "Et par ting å vite.",
+    "THE COMPLETE COLLECTION": "DEN KOMPLETTE SAMLING",
+    "Spreadsheet": "Regneark",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Bla gjennom boken etter kategori, lagre favorittene dine og se nærmere på hvert funn.",
+    "Saved": "Lagret",
+    "Sort products": "Sorter produkter",
+    "Catalog order": "Katalogbestilling",
+    "Price: low to high": "Pris: lav til høy",
+    "Price: high to low": "Pris: høy til lav",
+    "No finds here yet. Try another keyword or category.": "Ingen funn her ennå. Prøv et annet søkeord eller kategori.",
+    "Previous": "Forrige",
+    "Page": "Side",
+    "Page number": "Sidetall",
+    "Next": "Neste",
+    "matching finds": "samsvarende funn",
+    "Item not found": "Varen ble ikke funnet",
+    "Return to spreadsheet": "Gå tilbake til regnearket",
+    "Enlarge product photo": "Forstørr produktbilde",
+    "Product photos": "Produktbilder",
+    "Product photos, scroll horizontally for more": "Produktbilder, rull horisontalt for mer",
+    "Product photo": "Produktbilde",
+    "Photos could not load.": "Bildene kunne ikke lastes inn.",
+    "Reload photos": "Last inn bilder på nytt",
+    "Loading photos…": "Laster inn bilder …",
+    "Buy on Joyagoo": "Kjøp på Joyagoo",
+    "Saved to your book": "Lagret i boken din",
+    "Save this find": "Lagre dette funnet",
+    "Styles": "Stiler",
+    "Style photos, scroll for more": "Stil bilder, bla for mer",
+    "View style": "Vis stil",
+    "Style": "Stil",
+    "QC Photos": "QC bilder",
+    "Enlarge QC photo": "Forstørr QC bilde",
+    "QC photo": "QC bilde",
+    "Photo unavailable · tap to retry": "Bildet er ikke tilgjengelig · trykk for å prøve på nytt",
+    "THE BUYING COMPANION": "KJØPESELSKAPEN",
+    "Your first Joyagoo find.": "Ditt første Joyagoo-funn.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "En praktisk sjekkliste for reisen fra surfing til levering. Plattformskjermer og tilgjengelige tjenester kan endres; bruk live-kontogrensesnittet som referanse.",
+    "STEP": "TRINN",
+    "HELP, ALL IN ONE CHAPTER": "HJELP, ALT I ETT KAPITTEL",
+    "Frequently asked questions.": "Ofte stilte spørsmål.",
+    "Page not found": "Siden ikke funnet",
+    "Return home": "Retur hjem",
+    "Skip to content": "Gå til innhold",
+    "Product photo viewer": "Produktbildeviser",
+    "Close image": "Lukk bilde",
+    "FAQ": "FAQ",
+    "Buying Guide": "Kjøpeguide",
+    "Open menu": "Åpne menyen",
+    "Saved for this visit. Browser storage is unavailable.": "Lagret for dette besøket. Nettleserlagring er utilgjengelig.",
+    "Home": "Hjem",
+    "Language": "Språk",
+    "Currency": "Valuta",
+    "Opening the book…": "Åpner boken...",
+    "The collection could not load. Please try again.": "Samlingen kunne ikke lastes inn. Vennligst prøv igjen.",
+    "Try again": "Prøv igjen",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "En uavhengig bok med funn. Oppdag her, handle på Joyagoo.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Ikke tilknyttet Joyagoo. Noen lenker er henvisningslenker. Produktprisene inkluderer servicegebyrer og internasjonal frakt; bekrefte endelige detaljer på Joyagoo.",
+    "THE FINDS BOOK · ONLINE EDITION": "FUNN-BOKEN · NETTUTGAVEN",
+    "Close menu": "Lukk menyen",
+    "All {count} questions": "Alle {count} spørsmål",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} nyttige svar om å finne produkter, bestille gjennom Joyagoo og bruke denne nettsiden.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo regneark"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate"
+}

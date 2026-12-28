@@ -1,0 +1,310 @@
+{
+  "code": "cs",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Co je Joyagoo Finds Book?",
+      "Joyagoo Finds Book je nezávislý web pro objevování produktů. Můžete procházet kategorie, prohlížet fotografie produktů dostupné z našeho zdrojového katalogu a následovat odkaz na produkt na Joyagoo. Nepřijímáme objednávky ani platby."
+    ],
+    [
+      "Jak koupím položku, kterou zde najdu?",
+      "Otevřete stránku položky a vyberte „Koupit na Joyagoo“. Prohlédněte si živý výpis, vyberte přesnou velikost a styl a postupujte podle procesu placení ve svém účtu Joyagoo. Před zaplacením potvrďte dostupnost."
+    ],
+    [
+      "Zahrnují ceny mezinárodní dopravu?",
+      "Ne. Uvedené ceny jsou ceny položek ze zdrojového katalogu. Vnitrostátní doručení, služby agenta, platební poplatky a mezinárodní doprava mohou být přidány samostatně. Zkontrolujte všechny poplatky na svém účtu."
+    ],
+    [
+      "Jste oficiální web Joyagoo?",
+      "Ne. Tato stránka je provozována nezávisle. Podpora účtu, platby, objednávky, vracení a otázky týkající se balíků by měly být řešeny prostřednictvím oficiální služby Joyagoo."
+    ],
+    [
+      "Proč se živá cena může lišit?",
+      "Prodejci mohou měnit ceny, variace a dostupnost. Ceny ve zdrojovém katalogu mohou být zastaralé nebo mohou zobrazovat počáteční cenu kolekce. Je třeba zkontrolovat aktuální cenu za vámi vybranou možnost."
+    ],
+    [
+      "Jak vyhledám produkt?",
+      "Hledejte podle anglického názvu produktu, klíčového slova nebo ID produktu Weidian. Můžete si také vybrat kategorii. Vymažte vyhledávání a vyberte všechny nálezy, abyste se vrátili do úplného katalogu náhledů."
+    ],
+    [
+      "Jak fungují uložené nálezy?",
+      "Použijte tlačítko záložky na kartě produktu. Váš uložený seznam zůstane v místním úložišti tohoto prohlížeče. Nevytváří košík Joyagoo ani nesynchronizuje mezi zařízeními."
+    ],
+    [
+      "Co identifikuje ID produktu Weidian?",
+      "Identifikuje výpis zdroje. Naše odkazy na produkty vkládají toto ID do adresy URL Joyagoo, takže každá karta otevře odpovídající zdrojovou položku. Stále ověřte živý název a vybranou variantu."
+    ],
+    [
+      "Mohu změnit zobrazenou měnu?",
+      "Ano. Použijte volič měny v navigaci. Konverze jiné než USD jsou ilustrativní odhady. Směnný kurz, měna platby a poplatky agenta se mohou lišit."
+    ],
+    [
+      "Překládá změna jazyka možnosti prodejce?",
+      "Jazyková nabídka mění rozhraní tohoto webu a redakční nápovědu. Původní názvy produktů zůstávají tak, jak je dodává zdrojový katalog. Možnosti prodejce a pokladna jsou spravovány na Joyagoo."
+    ],
+    [
+      "Jsou všechny fotografie fotografiemi QC?",
+      "Ne. Fotografie produktů a možnosti stylu pocházejí z odpovídající nabídky Weidian. Sekce QC zobrazuje archivní fotografie z odpovídajících hlavních stránek, kromě obálky. Před odesláním si prohlédněte fotografie vlastní objednávky QC."
+    ],
+    [
+      "Jak zkontroluji fotografie skladu QC?",
+      "Až budou fotografie dostupné pro vaši vlastní objednávku, zkontrolujte je ve svém účtu Joyagoo. Před výběrem dalšího kroku zkontrolujte štítek velikosti, barvu, viditelný stav a příslušenství."
+    ],
+    [
+      "Mohu se spolehnout pouze na písmeno velikosti?",
+      "Ne. Velikost jako M nebo L se může u prodejců a stylů lišit. Porovnejte míry záznamu s oděvem, který vlastníte, a požádejte zástupce o vysvětlení, pokud podrobnosti chybí."
+    ],
+    [
+      "Co mám zkontrolovat před platbou?",
+      "Potvrďte zdrojovou položku, variaci, míry, množství, sklad, celkovou cenu položky a případné poplatky za doručení prodejce. Přečtěte si aktuální podmínky služby a vrácení na platformě."
+    ],
+    [
+      "Proč odkaz na produkt zobrazuje nedostupnou položku?",
+      "Prodejce mohl nabídku odstranit nebo omezit, případně ji zástupce nemohl načíst. Záznam prodejce nelze obnovit. Znovu zkontrolujte později nebo kontaktujte Joyagoo s ID zdrojové položky."
+    ],
+    [
+      "Mohu si objednat přímo na tomto webu?",
+      "Ne. Pokladna probíhá na Joyagoo. Tato stránka je katalogem objevů a neshromažďuje vaši dodací adresu, platební údaje ani platbu za objednávku."
+    ],
+    [
+      "Jak si mohu vybrat způsob mezinárodní dopravy?",
+      "Použijte možnosti zobrazené pro váš zabalený balík, místo určení, hmotnost a omezení položky. Porovnejte sledování, odhadované rozsahy dodávek a podmínky pokrytí. Dostupnost se může lišit podle trasy."
+    ],
+    [
+      "Co je to objemová hmotnost?",
+      "Některé přepravní služby vypočítávají účtovanou hmotnost pomocí rozměrů balíku a skutečné hmotnosti. Zeptejte se na vzorec konkrétní trasy a po zabalení zkontrolujte cenovou nabídku."
+    ],
+    [
+      "Jsou zde garantovány dodací lhůty?",
+      "Ne. Tato stránka neuvádí ani nezaručuje dodací lhůty. Načasování může ovlivnit odeslání prodejce, skladové zpracování, clo a vybraný dopravce. Podívejte se na svou objednávku a sledování dopravce."
+    ],
+    [
+      "Jak mohu požádat o vrácení nebo výměnu?",
+      "Kontaktujte Joyagoo ze stránky objednávky co nejdříve. Způsobilost závisí na podmínkách prodejce, fázi objednávky a aktuální politice platformy. Nepředpokládejte, že každou položku lze vrátit."
+    ],
+    [
+      "Jak fungují odkazy na doporučení?",
+      "Tlačítka registrace a produktu mohou obsahovat parametry doporučení. Můžeme získat výhodu doporučení. Přečtěte si skutečné podmínky platformy; tato stránka neslibuje slevy ani odměny."
+    ],
+    [
+      "Proč některé fotky chybí?",
+      "Zdrojový výpis nemusí obsahovat všechny typy fotografií nebo může být obrázek nedostupný. Tento náhled nenahrazuje chybějící QC nebo stylové fotografie s hlavním obrázkem produktu."
+    ],
+    [
+      "Jak otevřu a zavřu zvětšenou fotografii?",
+      "Kliknutím na fotografii produktu otevřete prohlížeč. Zavřete jej tlačítkem Zavřít, kliknutím mimo obrázek nebo klávesou Escape na klávesnici."
+    ],
+    [
+      "Kde najdu pomoc při problému s platbou?",
+      "Kontaktujte oficiální podporu platformy prostřednictvím svého přihlášeného účtu. Tato webová stránka nemůže zobrazovat transakce, přenášet poplatky ani řešit spory ohledně plateb. Nikdy nezveřejňujte platební údaje."
+    ],
+    [
+      "Jak často se tento katalog aktualizuje?",
+      "Tento katalog je snímek zdrojového katalogu připravený 26. prosince 2026. Nesynchronizuje automaticky zásoby ani ceny. Před nákupem vždy ověřte živou nabídku."
+    ],
+    [
+      "Jak mohu zkontrolovat, zda fotografie a odkaz na nákup patří ke stejné položce?",
+      "Jako referenci použijte ID položky Weidian. Porovnejte ID položky na této stránce s podrobnostmi s ID v cílovém odkazu Joyagoo. Podobné názvy nebo barvy mohou patřit k různým inzerátům, proto také před objednáním porovnejte živý záznam a vybranou možnost."
+    ],
+    [
+      "Vybere se po kliknutí na fotografii stylu tato varianta pro mou objednávku?",
+      "Ne. Miniatura stylu změní pouze obrázek v hlavním zobrazení na této webové stránce. Nevybírá velikost, barvu ani množství v objednávce Joyagoo. Po kliknutí na odkaz pro nákup vyberte a potvrďte přesnou možnost na Joyagoo."
+    ],
+    [
+      "Jak zobrazím styly za prvními dvěma řádky?",
+      "Oblast stylu zobrazuje až dva řádky najednou. Posouváním uvnitř této oblasti přejděte na zbývající dostupné miniatury a poté vyberte fotografii, která se má zobrazit v hlavním rámečku. Viditelný dvouřádkový limit neznamená, že výpis má pouze tyto možnosti."
+    ],
+    [
+      "Kde jsou v telefonu ovládací prvky jazyka a měny?",
+      "Oba selektory jsou viditelné v horní navigaci vedle tlačítka nabídky. Volič jazyka zobrazuje kompaktní kód; otevřete jej a vyberte si ze všech 24 jazyků podle jejich rodných jmen. Volič měny zobrazuje kód jako USD nebo EUR. Můžete je změnit přímo bez otevření navigační nabídky."
+    ],
+    [
+      "Co znamená „Zobrazit aktuální cenu“?",
+      "To znamená, že tento katalog nemá pro danou položku použitelnou uvedenou cenu. Neznamená to, že položka je zdarma. Otevřete odpovídající nabídku Joyagoo, vyberte zamýšlenou možnost a zkontrolujte zde zobrazenou cenu položky a případné další poplatky."
+    ],
+    [
+      "Odebere změna stránek můj výběr vyhledávání nebo řazení?",
+      "V rámci aktuální relace procházení zachovává stránkování aktivní hledaný text, kategorii, filtr uloženého seznamu a volbu řazení. Změna vyhledávání, kategorie nebo řazení spustí odpovídající seznam od první stránky. Opětovné načtení celé stránky může resetovat filtry procházení, takže pokud výsledky vypadají jinak, zkontrolujte ovládací prvky."
+    ],
+    [
+      "Proč může být vyhledávací nebo uložený seznam prázdný?",
+      "Zkontrolujte hledaný text, vybranou kategorii a zda je aktivní karta Uloženo. Tyto podmínky mohou zúžit stejný seznam dohromady. Vymažte hledání, zvolte Všechny nálezy a vraťte se do úplného seznamu, abyste mohli znovu procházet; samotná změna měny neobnoví odfiltrované produkty."
+    ],
+    [
+      "Označuje fotografie na produktové kartě sklad?",
+      "Ne. Popisuje položky obrázků dostupné v tomto katalogu, nikoli počet položek na skladě nebo zahrnutých v objednávce. Zdrojový obrázek se může objevit ve více než jedné skupině fotografií. Otevřete stránku podrobností a prohlédněte si dostupné obrázky a zkontrolujte živé zásoby na Joyagoo."
+    ],
+    [
+      "Co mám dělat, když se nepodaří načíst fotografie?",
+      "Pokud galerie hlásí problém s načítáním, použijte možnost Znovu načíst fotografie. Pokud se u konkrétního obrázku zobrazí zpráva o opakování, klepněte na tento obrázek a vyžádejte si znovu stejnou zdrojovou fotografii, a to i ve zvětšeném prohlížeči. Trvale nedostupný zdrojový obraz může stále selhat; opakovaný pokus jej nenahradí jiným produktem nebo titulní fotografií."
+    ],
+    [
+      "Proč jsou u některých produktů zakázány předchozí a další?",
+      "Tyto ovládací prvky procházejí fotografiemi kolotoče prodejců. Pokud zdroj poskytuje pouze jeden obrázek karuselu, není možné přepnout na jinou fotografii karuselu, takže jsou oba ovládací prvky deaktivovány. Dostupné miniatury stylu a fotografie QC zůstávají samostatné a lze je stále otevřít."
+    ],
+    [
+      "Pamatuje si uložení nálezu barvu nebo velikost, kterou jsem zobrazil?",
+      "Ne. Uložený nález zaznamená záznam produktu v tomto prohlížeči, nikoli konkrétní barvu, velikost nebo množství nákupu. Zobrazení náhledu stylu nebo uložení jeho produktu tuto možnost nevyhrazuje. Až budete připraveni k nákupu, otevřete nabídku a potvrďte své volby na Joyagoo."
+    ],
+    [
+      "Jak mohu sdílet stránku konkrétního produktu?",
+      "Otevřete tuto stránku s podrobnostmi o produktu a zkopírujte úplnou adresu z vašeho prohlížeče. Ponechte část adresy produktu, aby se otevřel stejný záznam, nikoli pouze domovská stránka. Příjemce soukromého náhledu stále potřebuje oprávnění k přístupu; sdílení odkazu nesdílí váš uložený seznam ani účet Joyagoo."
+    ],
+    [
+      "Mohu nahrát fotografii nebo vyhledávat pomocí obrázku?",
+      "Tato webová stránka aktuálně nabízí textové vyhledávání podle klíčových slov produktu, výrazů kategorie nebo ID položky Weidian. Neposkytuje funkci nahrávání fotografií ani vyhledávání obrázků. Použijte dostupné textové vyhledávání a fotogalerie k porovnání nabídek; nahrávání obrázků není součástí procesu procházení tohoto webu."
+    ],
+    [
+      "Proč mají některé fotky kolem sebe prostor?",
+      "Fotografie jsou osazeny do prohlížecí plochy při zachování původních proporcí. Obrázky na výšku nebo širokoúhlé obrázky a soubory, které již obsahují okraje, mohou proto zobrazovat okolní prostor. Otevřete zvětšený prohlížeč a prohlédněte si původní obrázek; rozvržení ji neořízne, aby byla každá zdrojová fotografie nucena do stejného tvaru."
+    ],
+    [
+      "Změní změna jazyka nebo měny produkt, který si prohlížím?",
+      "Ne. Ovládací prvky aktualizují rozhraní tohoto webu nebo zobrazenou cenu. Aktuální ID produktu, odkaz pro nákup cíle a uložené produkty zůstávají stejné. Fotografie prodejce a zdrojové názvy nejsou novým výběrem objednávek a tyto ovládací prvky nemění nastavení ve vašem účtu Joyagoo."
+    ]
+  ],
+  "guide": [
+    [
+      "Najděte ten správný výpis",
+      "Procházejte kategorie nebo vyhledejte anglický název nebo ID položky Weidian. Otevřete stránku s podrobnostmi a porovnejte dostupné zdrojové fotografie."
+    ],
+    [
+      "Vytvořte nebo se přihlaste ke svému účtu Joyagoo",
+      "Pomocí Join Joyagoo otevřete registraci nebo se přihlaste na oficiálních stránkách. Udržujte podrobnosti o svém účtu na oficiální platformě."
+    ],
+    [
+      "Otevřete produkt na Joyagoo",
+      "Použijte Koupit na Joyagoo. Odkaz nese odpovídající ID produktu Weidian. Zkontrolujte, zda živý záznam odpovídá zamýšlené položce."
+    ],
+    [
+      "Vyberte přesnou variantu",
+      "Porovnejte tabulku velikostí s vlastními mírami. Vyberte barvu, velikost a množství a zkontrolujte, zda je vybraná varianta skladem."
+    ],
+    [
+      "Zkontrolujte náklady a odešlete objednávku",
+      "Zkontrolujte celkový počet produktů, vnitrostátní doručení a případné poplatky za služby nebo platby zobrazené platformou. Před odesláním platby si přečtěte aktuální podmínky."
+    ],
+    [
+      "Postupujte podle objednávky do skladu",
+      "Zkontrolujte stav své objednávky ve svém účtu. Expedice prodejce a skladové zpracování se liší; požádejte oficiální podporu o neočekávaná zpoždění."
+    ],
+    [
+      "Zkontrolujte fotografie vaší objednávky",
+      "Když jsou k dispozici skladové fotografie, zkontrolujte vybranou variantu, viditelný stav a příslušenství. Před odesláním požádejte o vysvětlení, pokud něco vypadá špatně."
+    ],
+    [
+      "Připravte si balíček",
+      "Vyberte vhodné uložené položky a zkontrolujte podrobnosti o cíli. Zkontrolujte omezení a dostupné možnosti balení pro konkrétní zboží."
+    ],
+    [
+      "Porovnejte možnosti dopravy",
+      "Zkontrolujte účtovanou hmotnost, dostupnost trasy, odhadovaný rozsah doručení, sledování a podmínky pokrytí. Plaťte až po kontrole konečné nabídky."
+    ],
+    [
+      "Sledujte zásilku a zkontrolujte zásilku",
+      "Použijte platformu a sledování nosiče. Dodržujte všechny legitimní celní pokyny pro vaši destinaci a zkontrolujte položky po doručení."
+    ]
+  ],
+  "ui": {
+    "All finds": "Všechny nálezy",
+    "Shoes & slippers": "Boty a pantofle",
+    "T-shirts": "trička",
+    "Clothing": "Oblečení",
+    "Hoodies": "Mikiny s kapucí",
+    "Pants & shorts": "Kalhoty a šortky",
+    "Bags": "Tašky",
+    "Leather belts": "Kožené opasky",
+    "Perfume": "Parfém",
+    "Electronics": "Elektronika",
+    "Other finds": "Další nálezy",
+    "See current price": "Viz aktuální cena",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Pouze uvedené ceny zboží. Přepočty měn jsou ilustrativní odhady; zkontrolujte konečnou nabídku na Joyagoo.",
+    "Unsave product": "Zrušit uložení produktu",
+    "Save product": "Uložit produkt",
+    "photos": "fotografie",
+    "finds": "najde",
+    "Search products": "Hledat produkty",
+    "Search shoes, hoodies, bags…": "Prohledejte boty, mikiny, tašky…",
+    "Search": "Hledat",
+    "THE JOYAGOO SPREADSHEET": "TABULKA JOYAGOO",
+    "Your everyday finds, all in one book.": "Vaše každodenní nálezy, vše v jedné knize.",
+    "finds to explore": "najde k prozkoumání",
+    "First time here? Read the guide": "Poprvé tady? Přečtěte si průvodce",
+    "Product categories": "Kategorie produktů",
+    "Open the book. Find your next favorite.": "Otevřete knihu. Najděte si svého dalšího oblíbeného.",
+    "A selection from the full source catalog.": "Výběr z plného zdrojového katalogu.",
+    "Browse all": "Procházet všechny",
+    "There’s more in the book.": "V knize je toho víc.",
+    "Explore the full spreadsheet": "Prozkoumejte celou tabulku",
+    "NEW TO JOYAGOO?": "NOVINKA V JOYAGOO?",
+    "Find it. Check it. Make it yours.": "Najděte to. Zkontrolujte to. Udělejte to po svém.",
+    "Buying guide": "Průvodce nákupem",
+    "HELPFUL NOTES": "UŽITEČNÉ POZNÁMKY",
+    "A few things to know.": "Pár věcí, které byste měli vědět.",
+    "THE COMPLETE COLLECTION": "KOMPLETNÍ KOLEKCE",
+    "Spreadsheet": "Tabulka",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Procházejte knihu podle kategorií, uložte si své oblíbené a podívejte se blíže na každý nález.",
+    "Saved": "Uloženo",
+    "Sort products": "Seřadit produkty",
+    "Catalog order": "Objednávka katalogu",
+    "Price: low to high": "Cena: nízká až vysoká",
+    "Price: high to low": "Cena: vysoká až nízká",
+    "No finds here yet. Try another keyword or category.": "Zatím zde nejsou žádné nálezy. Zkuste jiné klíčové slovo nebo kategorii.",
+    "Previous": "Předchozí",
+    "Page": "stránku",
+    "Page number": "Číslo stránky",
+    "Next": "Další",
+    "matching finds": "odpovídající nálezy",
+    "Item not found": "Položka nenalezena",
+    "Return to spreadsheet": "Vraťte se k tabulce",
+    "Enlarge product photo": "Zvětšit fotografii produktu",
+    "Product photos": "Fotografie produktů",
+    "Product photos, scroll horizontally for more": "Fotografie produktů, více posouvejte vodorovně",
+    "Product photo": "Fotografie produktu",
+    "Photos could not load.": "Fotografie se nepodařilo načíst.",
+    "Reload photos": "Znovu načtěte fotografie",
+    "Loading photos…": "Načítání fotek…",
+    "Buy on Joyagoo": "Koupit na Joyagoo",
+    "Saved to your book": "Uloženo do vaší knihy",
+    "Save this find": "Uložte tento nález",
+    "Styles": "Styly",
+    "Style photos, scroll for more": "Upravte fotografie, přejděte na další",
+    "View style": "Styl zobrazení",
+    "Style": "styl",
+    "QC Photos": "Fotografie QC",
+    "Enlarge QC photo": "Zvětšit fotografii QC",
+    "QC photo": "Fotografie QC",
+    "Photo unavailable · tap to retry": "Foto není k dispozici · klepnutím to zkuste znovu",
+    "THE BUYING COMPANION": "SPOLEČNOST K NÁKUPU",
+    "Your first Joyagoo find.": "Váš první nález Joyagoo.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "Praktický kontrolní seznam pro cestu od prohlížení až po doručení. Obrazovky platformy a dostupné služby se mohou měnit; použijte rozhraní živého účtu jako vaši referenci.",
+    "STEP": "KROK",
+    "HELP, ALL IN ONE CHAPTER": "POMOC, VŠE V JEDNÉ KAPITOLE",
+    "Frequently asked questions.": "Často kladené otázky.",
+    "Page not found": "Stránka nenalezena",
+    "Return home": "Vraťte se domů",
+    "Skip to content": "Přejít na obsah",
+    "Product photo viewer": "Prohlížeč produktových fotografií",
+    "Close image": "Zavřít obrázek",
+    "FAQ": "FAQ",
+    "Buying Guide": "Průvodce nákupem",
+    "Open menu": "Otevřít nabídku",
+    "Saved for this visit. Browser storage is unavailable.": "Uloženo pro tuto návštěvu. Úložiště prohlížeče není k dispozici.",
+    "Home": "Domů",
+    "Language": "Jazyk",
+    "Currency": "Měna",
+    "Opening the book…": "Otevírání knihy…",
+    "The collection could not load. Please try again.": "Sbírku se nepodařilo načíst. Zkuste to prosím znovu.",
+    "Try again": "Zkuste to znovu",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "Samostatná kniha nálezů. Objevte zde, nakupujte na Joyagoo.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Není spojen se Joyagoo. Některé odkazy jsou odkazy na doporučení. Ceny produktů nezahrnují poplatky za služby a mezinárodní dopravu; potvrďte poslední podrobnosti na Joyagoo.",
+    "THE FINDS BOOK · ONLINE EDITION": "KNIHA NAJDE · ONLINE VYDÁNÍ",
+    "Close menu": "Zavřít nabídku",
+    "All {count} questions": "Všechny otázky {count}",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} užitečné odpovědi o hledání produktů, objednávání přes Joyagoo a používání této webové stránky.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Tabulka Joyagoo"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate"
+}

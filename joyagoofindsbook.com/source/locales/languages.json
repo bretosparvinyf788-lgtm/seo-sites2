@@ -1,0 +1,146 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "short": "EN",
+    "dir": "ltr"
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "short": "DE",
+    "dir": "ltr"
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "short": "FR",
+    "dir": "ltr"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "short": "ES",
+    "dir": "ltr"
+  },
+  {
+    "code": "it",
+    "name": "Italiano",
+    "short": "IT",
+    "dir": "ltr"
+  },
+  {
+    "code": "pt",
+    "name": "Português",
+    "short": "PT",
+    "dir": "ltr"
+  },
+  {
+    "code": "nl",
+    "name": "Nederlands",
+    "short": "NL",
+    "dir": "ltr"
+  },
+  {
+    "code": "pl",
+    "name": "Polski",
+    "short": "PL",
+    "dir": "ltr"
+  },
+  {
+    "code": "sv",
+    "name": "Svenska",
+    "short": "SV",
+    "dir": "ltr"
+  },
+  {
+    "code": "da",
+    "name": "Dansk",
+    "short": "DA",
+    "dir": "ltr"
+  },
+  {
+    "code": "no",
+    "name": "Norsk",
+    "short": "NO",
+    "dir": "ltr"
+  },
+  {
+    "code": "fi",
+    "name": "Suomi",
+    "short": "FI",
+    "dir": "ltr"
+  },
+  {
+    "code": "cs",
+    "name": "Čeština",
+    "short": "CS",
+    "dir": "ltr"
+  },
+  {
+    "code": "ro",
+    "name": "Română",
+    "short": "RO",
+    "dir": "ltr"
+  },
+  {
+    "code": "hu",
+    "name": "Magyar",
+    "short": "HU",
+    "dir": "ltr"
+  },
+  {
+    "code": "el",
+    "name": "Ελληνικά",
+    "short": "EL",
+    "dir": "ltr"
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe",
+    "short": "TR",
+    "dir": "ltr"
+  },
+  {
+    "code": "ru",
+    "name": "Русский",
+    "short": "RU",
+    "dir": "ltr"
+  },
+  {
+    "code": "uk",
+    "name": "Українська",
+    "short": "UK",
+    "dir": "ltr"
+  },
+  {
+    "code": "ar",
+    "name": "العربية",
+    "short": "AR",
+    "dir": "rtl"
+  },
+  {
+    "code": "ja",
+    "name": "日本語",
+    "short": "JA",
+    "dir": "ltr"
+  },
+  {
+    "code": "ko",
+    "name": "한국어",
+    "short": "KO",
+    "dir": "ltr"
+  },
+  {
+    "code": "zh-CN",
+    "name": "简体中文",
+    "short": "中文",
+    "dir": "ltr"
+  },
+  {
+    "code": "th",
+    "name": "ไทย",
+    "short": "TH",
+    "dir": "ltr"
+  }
+]

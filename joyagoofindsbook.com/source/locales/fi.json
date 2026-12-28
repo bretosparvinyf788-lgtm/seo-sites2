@@ -1,0 +1,313 @@
+{
+  "code": "fi",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Mikä on Joyagoo Finds Book?",
+      "Joyagoo Finds Book on itsenäinen tuotetutkimussivusto. Voit selata luokkia, katsella lähdeluettelostamme saatavilla olevia tuotekuvia ja seurata tuotelinkkiä osoitteeseen Joyagoo. Emme ota vastaan ​​tilauksia tai maksuja."
+    ],
+    [
+      "Miten ostan täältä löytämäni tuotteen?",
+      "Avaa tuotesivu ja valitse \"Osta Joyagoo\". Tarkista live-listaus, valitse tarkka koko ja tyyli ja seuraa Joyagoo-tilisi kassaprosessia. Varmista saatavuus ennen maksamista."
+    ],
+    [
+      "Sisältääkö hinnat kansainvälisen toimituksen?",
+      "Ei. Esitetyt hinnat ovat lähdeluettelon tuotteiden hintoja. Kotimaan toimitus, agenttipalvelut, maksukulut ja kansainväliset toimituskulut voidaan lisätä erikseen. Tarkista kaikki tililläsi olevat maksut."
+    ],
+    [
+      "Oletko virallinen Joyagoo-verkkosivusto?",
+      "Ei. Tämä sivusto toimii itsenäisesti. Tilituki, maksut, tilaukset, palautukset ja pakettikysymykset tulee hoitaa virallisen Joyagoo-palvelun kautta."
+    ],
+    [
+      "Miksi live-hinta voi olla erilainen?",
+      "Myyjät voivat muuttaa hintoja, muunnelmia ja saatavuutta. Lähdeluettelohinnat voivat olla vanhentuneita tai niissä voi olla kokoelman lähtöhinta. Valitsemasi vaihtoehdon reaaliaikainen hinta on tarkistettava."
+    ],
+    [
+      "Miten haen tuotetta?",
+      "Hae englanninkielisen tuotteen nimen, avainsanan tai tuotetunnuksen Weidian mukaan. Voit myös valita kategorian. Tyhjennä haku ja valitse kaikki löydöt palataksesi täydelliseen esikatseluluetteloon."
+    ],
+    [
+      "Miten tallennetut löydöt toimivat?",
+      "Käytä tuotekortin kirjanmerkkipainiketta. Tallentamasi luettelo säilyy tämän selaimen paikallisessa tallennustilassa. Se ei luo Joyagoo-kärryä tai synkronoi laitteiden välillä."
+    ],
+    [
+      "Mitä Weidian-tuotetunnus tunnistaa?",
+      "Se tunnistaa lähdeluettelon. Tuotelinkkimme lisäävät kyseisen tunnuksen Joyagoo-URL-osoitteeseen, joten jokainen kortti avaa vastaavan lähdekohteensa. Tarkista silti live-nimi ja valittu muunnelma."
+    ],
+    [
+      "Voinko vaihtaa näkyvää valuuttaa?",
+      "Kyllä. Käytä navigoinnin valuutanvalitsinta. Muut kuin USD-muunnokset ovat havainnollistavia arvioita. Edustajan vaihtokurssi, maksuvaluutta ja palkkiot voivat vaihdella."
+    ],
+    [
+      "Kääntääkö kielen vaihtaminen myyjän vaihtoehtoja?",
+      "Kielivalikko muuttaa tämän sivuston käyttöliittymää ja toimituksellista ohjetta. Alkuperäiset tuotenimet säilyvät lähdeluettelon toimittamina. Myyjän vaihtoehtoja ja kassalle hallitaan Joyagoo."
+    ],
+    [
+      "Ovatko kaikki valokuvat QC-valokuvia?",
+      "Ei. Tuotekuvat ja tyylivaihtoehdot tulevat vastaavasta Weidian-listauksesta. QC-osio näyttää arkistokuvat vastaavasta pääsivuston listauksesta, lukuun ottamatta sen kansia. Tarkista oman tilauksesi QC-kuvat ennen toimitusta."
+    ],
+    [
+      "Kuinka tarkistan varaston QC valokuvat?",
+      "Kun kuvia tulee saataville omaan tilaukseesi, tarkista ne Joyagoo-tililläsi. Tarkista kokotarra, väri, näkyvä kunto ja tarvikkeet ennen kuin valitset seuraavan vaiheen."
+    ],
+    [
+      "Voinko luottaa pelkkään kokokirjeeseen?",
+      "Ei. Koko, kuten M tai L, voi vaihdella myyjien ja tyylien välillä. Vertaa listan mittoja omistamaasi vaatteeseen ja pyydä edustajalta selvennystä, jos tiedot puuttuvat."
+    ],
+    [
+      "Mitä minun tulee tarkistaa ennen maksua?",
+      "Vahvista lähdetuote, variaatio, mitat, määrä, varasto, tuotteen kokonaishinta ja myyjän toimituskulut. Lue nykyiset palvelu- ja palautusehdot alustalla."
+    ],
+    [
+      "Miksi tuotelinkki näyttää tuotteen, jota ei ole saatavilla?",
+      "Myyjä on saattanut poistaa tiedot tai rajoittaa sitä, tai edustaja ei ehkä pysty lataamaan niitä. Emme voi palauttaa myyjätietoja. Tarkista myöhemmin tai ota yhteyttä Joyagoo:ään lähdekohteen tunnuksella."
+    ],
+    [
+      "Voinko tilata suoraan tältä sivustolta?",
+      "Ei. Kassalle suoritetaan Joyagoo. Tämä sivusto on löytöluettelo, eikä se kerää toimitusosoitettasi, maksutietojasi tai tilausmaksuasi."
+    ],
+    [
+      "Kuinka valitsen kansainvälisen toimitustavan?",
+      "Käytä pakatun paketin, määränpään, painon ja tuoterajoitusten vaihtoehtoja. Vertaa seurantaa, arvioituja toimitusajoja ja kattavuusehtoja. Saatavuus voi vaihdella reitin mukaan."
+    ],
+    [
+      "Mikä on tilavuuspaino?",
+      "Jotkut kuljetuspalvelut laskevat maksullisen painon paketin mittojen ja todellisen painon perusteella. Pyydä tietyn reitin kaava ja tarkista tarjous pakkaamisen jälkeen."
+    ],
+    [
+      "Onko toimituspäivät taattu täällä?",
+      "Ei. Tämä sivusto ei lainaa tai takaa toimituspäiviä. Myyjän lähetys, varastokäsittely, tulli ja valittu rahdinkuljettaja voivat kaikki vaikuttaa ajoitukseen. Katso tilauksesi ja operaattorin seuranta."
+    ],
+    [
+      "Kuinka voin pyytää palautusta tai vaihtoa?",
+      "Ota yhteyttä Joyagoo tilaussivulta mahdollisimman aikaisin. Kelpoisuus riippuu myyjän ehdoista, tilausvaiheesta ja alustan nykyisestä käytännöstä. Älä oleta, että jokainen tuote voidaan palauttaa."
+    ],
+    [
+      "Miten viittauslinkit toimivat?",
+      "Rekisteröinti- ja tuotepainikkeet voivat sisältää viittausparametreja. Saatamme saada läheteetua. Tarkista alustan todelliset ehdot; tämä sivusto ei lupaa alennuksia tai palkintoja."
+    ],
+    [
+      "Miksi jotkut valokuvat puuttuvat?",
+      "Lähdeluettelo ei välttämättä tarjoa kaikkia valokuvatyyppejä tai kuvaa ei ehkä ole saatavilla. Tämä esikatselu ei korvaa puuttuvia QC-kuvia tai tyylikuvia päätuotteen kuvalla."
+    ],
+    [
+      "Kuinka avaan ja suljen suurennetun valokuvan?",
+      "Napsauta tuotekuvaa avataksesi katseluohjelman. Sulje se sulkemispainikkeella, napsauttamalla kuvan ulkopuolella tai näppäimistön Esc-näppäimellä."
+    ],
+    [
+      "Mistä löydän apua maksuongelmiin?",
+      "Ota yhteyttä viralliseen alustan tukeen kirjautuneen tilisi kautta. Tämä verkkosivusto ei voi tarkastella tapahtumia, käännettyjä veloituksia tai ratkaista maksukiistoja. Älä koskaan julkaise maksutietoja julkisesti."
+    ],
+    [
+      "Kuinka usein tämä luettelo päivittyy?",
+      "Tämä luettelo on lähdeluettelon tilannekuva, joka on laadittu 26. joulukuuta 2026. Se ei synkronoi varastoja tai hintoja automaattisesti. Tarkista aina live-listaus ennen ostamista."
+    ],
+    [
+      "Kuinka voin tarkistaa, että kuvat ja ostolinkki kuuluvat samaan tuotteeseen?",
+      "Käytä Weidian-tuotetunnusta viitteenä. Vertaa tämän tietosivun osoitteen tuotetunnusta Joyagoo-kohdelinkin tunnukseen. Samanlaiset nimet tai värit voivat kuulua eri listauksiin, joten vertaa myös live-listausta ja valittua vaihtoehtoa ennen tilaamista."
+    ],
+    [
+      "Valitseeko tyylikuvan napsauttaminen kyseisen muunnelman tilaukselleni?",
+      "Ei. Tyylinen pikkukuva muuttaa vain tämän verkkosivuston pääkatselukehyksen kuvaa. Se ei valitse kokoa, väriä tai määrää Joyagoo-tilauksessa. Kun olet seurannut ostolinkkiä, valitse ja vahvista tarkka vaihtoehto Joyagoo."
+    ],
+    [
+      "Miten näen tyylit kahden ensimmäisen rivin jälkeen?",
+      "Tyylialue näyttää enintään kaksi riviä kerrallaan. Vieritä alueen sisällä nähdäksesi jäljellä olevat pikkukuvat, ja valitse sitten kuva, jonka haluat näyttää pääkehyksessä. Näkyvä kahden rivin raja ei tarkoita, että listalla on vain nämä vaihtoehdot."
+    ],
+    [
+      "Missä kieli- ja valuuttasäätimet ovat puhelimessa?",
+      "Molemmat valitsimet näkyvät ylänavigaattorissa valikkopainikkeen vieressä. Kielen valitsin näyttää kompaktin koodin; avaa se ja valitse kaikista 24 kielestä niiden alkuperäisillä nimillä. Valuutanvalitsin näyttää koodin, kuten USD tai EUR. Voit muuttaa niitä suoraan avaamatta navigointivalikkoa."
+    ],
+    [
+      "Mitä \"Näytä nykyinen hinta\" tarkoittaa?",
+      "Tämä tarkoittaa, että tässä luettelossa ei ole käytettävissä olevaa listahintaa kyseiselle tuotteelle. Se ei tarkoita, että tuote olisi ilmainen. Avaa vastaava Joyagoo-listaus, valitse haluamasi vaihtoehto ja tarkista siellä näkyvä tuotteen hinta ja mahdolliset lisäkulut."
+    ],
+    [
+      "Poistaako sivujen vaihtaminen haku- tai lajitteluvalinnani?",
+      "Nykyisen selausistunnon aikana sivutus säilyttää aktiivisen hakutekstin, luokan, tallennetun listan suodattimen ja lajitteluvaihtoehdon. Haun, luokan tai lajittelun muuttaminen aloittaa hakuluettelon ensimmäiseltä sivulta. Koko sivun uudelleenlataus voi nollata selaussuodattimet, joten tarkista säätimet, jos tulokset näyttävät erilaisilta."
+    ],
+    [
+      "Miksi haku tai tallennettu luettelo voi olla tyhjä?",
+      "Tarkista hakuteksti, valittu luokka ja onko Tallennettu-välilehti aktiivinen. Nämä ehdot voivat kaventaa samaa luetteloa yhdessä. Tyhjennä haku, valitse Kaikki löydöt ja palaa koko luetteloon selaamaan uudelleen. Pelkästään valuutan vaihto ei palauta suodatettuja tuotteita."
+    ],
+    [
+      "Ilmoittaako tuotekortissa oleva valokuvamäärä varastosta?",
+      "Ei. Se kuvaa tässä luettelossa olevia kuvamerkintöjä, ei varastossa olevien tai tilaukseen sisältyvien tuotteiden määrää. Lähdekuva voi esiintyä useammassa kuin yhdessä valokuvaryhmässä. Avaa tietosivu tarkistaaksesi saatavilla olevat kuvat ja katso live-varasto Joyagoo."
+    ],
+    [
+      "Mitä minun pitäisi tehdä, jos valokuvat eivät lataudu?",
+      "Käytä Lataa kuvat uudelleen, jos galleria ilmoittaa latausongelmasta. Jos tietyssä kuvassa näkyy uudelleenyritysviesti, napauta kyseistä kuvaa pyytääksesi samaa lähdekuvaa uudelleen, myös suurennetussa katseluohjelmassa. Pysyvästi poissa käytettävissä oleva lähdekuva saattaa silti epäonnistua. uudelleenyritys ei korvaa sitä toisella tuotteella tai kansikuvalla."
+    ],
+    [
+      "Miksi Edellinen ja Seuraava ovat poissa käytöstä joissakin tuotteissa?",
+      "Nämä säätimet kiertävät myyjäkarusellikuvia. Jos lähde tarjoaa vain yhden karusellikuvan, erilaista karusellikuvaa ei voi vaihtaa, joten molemmat säätimet ovat poissa käytöstä. Saatavilla olevat tyylipikkukuvat ja QC-kuvat pysyvät erillään ja voidaan silti avata."
+    ],
+    [
+      "Muistaako löydön tallentaminen esikatselun värin tai koon?",
+      "Ei. Tallennettu löytö tallentaa tuotetiedot tähän selaimeen, ei tiettyä väriä, kokoa tai ostomäärää. Tyylin esikatselu tai sen tuotteen tallentaminen ei varaa tätä vaihtoehtoa. Kun olet valmis ostamaan, avaa listaus ja vahvista valintasi Joyagoo:ssä."
+    ],
+    [
+      "Kuinka voin jakaa tietyn tuotesivun?",
+      "Avaa tuotetietosivu ja kopioi koko osoite selaimestasi. Säilytä osoitteen tuoteosa, jotta se avaa saman listauksen pelkän kotisivun sijaan. Yksityisen esikatselun vastaanottaja tarvitsee edelleen käyttöoikeuden; linkin jakaminen ei jaa tallennettua luetteloasi tai Joyagoo-tiliäsi."
+    ],
+    [
+      "Voinko ladata kuvan tai etsiä kuvan avulla?",
+      "Tämä sivusto tarjoaa tällä hetkellä tekstihaun tuoteavainsanojen, kategoriatermien tai Weidian tuotetunnuksen perusteella. Se ei tarjoa valokuvien lataus- tai kuvahakuominaisuutta. Käytä saatavilla olevaa tekstihakua ja kuvagallerioita listausten vertailuun; kuvien lataaminen ei ole osa tämän sivuston selausprosessia."
+    ],
+    [
+      "Miksi joidenkin kuvien ympärillä on tilaa?",
+      "Valokuvat sovitetaan katselualueelle säilyttäen samalla niiden alkuperäiset mittasuhteet. Pysty- tai leveät kuvat ja tiedostot, jotka sisältävät jo reunuksia, voivat siksi näyttää ympäröivän tilan. Avaa suurennettu katseluohjelma tarkistaaksesi alkuperäisen kuvan; asettelu ei rajaa sitä pakottaakseen jokaisen lähdekuvan samaan muotoon."
+    ],
+    [
+      "Muuttaako kielen tai valuutan vaihtaminen katsomaani tuotetta?",
+      "Ei. Säätimet päivittävät tämän sivuston käyttöliittymän tai näytettävän hinnan. Nykyinen tuotetunnus, ostokohteen linkki ja tallennetut tuotteet pysyvät samoina. Myyjän kuvat ja lähdeotsikot eivät ole uusia tilausvalintoja, eivätkä nämä säätimet muuta Joyagoo-tilisi asetuksia."
+    ]
+  ],
+  "guide": [
+    [
+      "Etsi oikea listaus",
+      "Selaa luokkia tai hae englanninkielistä nimeä tai Weidian tuotetunnusta. Avaa tietosivu ja vertaa saatavilla olevia lähdekuvia."
+    ],
+    [
+      "Luo tai kirjaudu sisään Joyagoo-tiliisi",
+      "Avaa rekisteröinti käyttämällä Join Joyagoo -ohjelmaa tai kirjaudu sisään virallisella verkkosivustolla. Pidä tilitietosi virallisella alustalla."
+    ],
+    [
+      "Avaa tuote Joyagoo",
+      "Käytä Osta mallissa Joyagoo. Linkissä on vastaava Weidian-tuotetunnus. Tarkista, että live-listaus vastaa aiottua tuotetta."
+    ],
+    [
+      "Valitse tarkka muunnelma",
+      "Vertaa kokotaulukkoa omiin mittoihin. Valitse väri, koko ja määrä ja tarkista onko valittua vaihtoehtoa varastossa."
+    ],
+    [
+      "Tarkista kustannukset ja tee tilauksesi",
+      "Tarkista alustan näyttämät tuotteen kokonaissummat, kotimaan toimitukset ja mahdolliset palvelu- tai maksumaksut. Lue nykyiset ehdot ennen maksun lähettämistä."
+    ],
+    [
+      "Seuraa tilausta varastoon",
+      "Tarkista tilauksesi tila tililtäsi. Myyjän lähetys ja varaston käsittely vaihtelevat; kysy virallista tukea odottamattomista viivästyksistä."
+    ],
+    [
+      "Tarkista tilauksesi kuvat",
+      "Kun varastokuvat ovat saatavilla, tarkista valittu muunnelma, näkyvä kunto ja tarvikkeet. Pyydä selvitys ennen toimitusta, jos jokin näyttää pieleen."
+    ],
+    [
+      "Valmistele pakettisi",
+      "Valitse kelvolliset tallennetut tuotteet ja tarkista kohteen tiedot. Tarkista tiettyjen tuotteiden rajoitukset ja saatavilla olevat pakkausvaihtoehdot."
+    ],
+    [
+      "Vertaile toimitusvaihtoehtoja",
+      "Tarkista maksullinen paino, reitin saatavuus, arvioitu toimitusetäisyys, seuranta- ja kattavuusehdot. Maksa vasta kun olet tarkistanut lopullisen tarjouksen."
+    ],
+    [
+      "Seuraa toimitusta ja tarkista pakettisi",
+      "Käytä alustan ja operaattorin seurantaa. Noudata määränpääsi laillisia tulliohjeita ja tarkista tuotteet toimituksen jälkeen."
+    ]
+  ],
+  "ui": {
+    "All finds": "Kaikki löydöt",
+    "Shoes & slippers": "Kengät & tossut",
+    "T-shirts": "T-paidat",
+    "Clothing": "Vaatteet",
+    "Hoodies": "Hupparit",
+    "Pants & shorts": "Housut & shortsit",
+    "Bags": "Laukut",
+    "Leather belts": "Nahkaiset vyöt",
+    "Perfume": "Hajuvesi",
+    "Electronics": "Elektroniikka",
+    "Other finds": "Muita löytöjä",
+    "See current price": "Katso nykyinen hinta",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Vain listattujen tuotteiden hinnat. Valuuttamuunnokset ovat havainnollistavia arvioita; tarkista lopullinen tarjous Joyagoo:stä.",
+    "Unsave product": "Peruuta tuotteen tallennus",
+    "Save product": "Tallenna tuote",
+    "photos": "valokuvat",
+    "finds": "löytöjä",
+    "Search products": "Etsi tuotteita",
+    "Search shoes, hoodies, bags…": "Etsi kenkiä, huppareita, laukkuja…",
+    "Search": "Etsi",
+    "THE JOYAGOO SPREADSHEET": "JOYAGOO-LASKENTA",
+    "Your everyday finds, all in one book.": "Arjen löytösi, kaikki yhdessä kirjassa.",
+    "finds to explore": "löytöjä tutkittavaksi",
+    "First time here? Read the guide": "Ensimmäistä kertaa täällä? Lue ohje",
+    "Product categories": "Tuoteluokat",
+    "Open the book. Find your next favorite.": "Avaa kirja. Löydä seuraava suosikkisi.",
+    "A selection from the full source catalog.": "Valinta koko lähdeluettelosta.",
+    "Browse all": "Selaa kaikkia",
+    "There’s more in the book.": "Kirjassa on muutakin.",
+    "Explore the full spreadsheet": "Tutustu koko laskentataulukkoon",
+    "NEW TO JOYAGOO?": "UUTTA JOYAGOON?",
+    "Find it. Check it. Make it yours.": "Etsi se. Tarkista se. Tee siitä omasi.",
+    "Buying guide": "Ostoopas",
+    "HELPFUL NOTES": "HYÖDYLLISIÄ HUOMAUTUKSIA",
+    "A few things to know.": "Muutamia asioita on hyvä tietää.",
+    "THE COMPLETE COLLECTION": "TÄYDELLINEN MALLIKKO",
+    "Spreadsheet": "Laskentataulukko",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Selaa kirjaa luokittain, tallenna suosikkisi ja katso lähemmin jokaista löytöä.",
+    "Saved": "Tallennettu",
+    "Sort products": "Lajittele tuotteet",
+    "Catalog order": "Katalogin tilaus",
+    "Price: low to high": "Hinta: matalasta korkeaan",
+    "Price: high to low": "Hinta: korkeasta alhaiseen",
+    "No finds here yet. Try another keyword or category.": "Täältä ei ole vielä löytynyt. Kokeile toista avainsanaa tai luokkaa.",
+    "Previous": "Edellinen",
+    "Page": "Sivu",
+    "Page number": "Sivunumero",
+    "Next": "Seuraavaksi",
+    "matching finds": "vastaavia löytöjä",
+    "Item not found": "Kohdetta ei löydy",
+    "Return to spreadsheet": "Palaa laskentataulukkoon",
+    "Enlarge product photo": "Suurenna tuotekuva",
+    "Product photos": "Tuotekuvat",
+    "Product photos, scroll horizontally for more": "Tuotekuvat, vieritä vaakasuunnassa nähdäksesi lisää",
+    "Product photo": "Tuotekuva",
+    "Photos could not load.": "Valokuvia ei voitu ladata.",
+    "Reload photos": "Lataa valokuvat uudelleen",
+    "Loading photos…": "Ladataan kuvia…",
+    "Buy on Joyagoo": "Osta Joyagoo",
+    "Saved to your book": "Tallennettu kirjaasi",
+    "Save this find": "Tallenna tämä löytö",
+    "Styles": "Tyylit",
+    "Style photos, scroll for more": "Tyylikuvia, vieritä lisää",
+    "View style": "Näytä tyyli",
+    "Style": "Tyyli",
+    "QC Photos": "QC valokuvat",
+    "Enlarge QC photo": "Suurenna valokuva QC",
+    "QC photo": "QC valokuva",
+    "Photo unavailable · tap to retry": "Valokuva ei saatavilla · Yritä uudelleen napauttamalla",
+    "THE BUYING COMPANION": "OSTOKUMPPANI",
+    "Your first Joyagoo find.": "Ensimmäinen Joyagoo-löytösi.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "Käytännöllinen tarkistuslista matkalle selaamisesta toimitukseen. Alustan näytöt ja saatavilla olevat palvelut voivat muuttua; käytä live-tilin käyttöliittymää viitteenä.",
+    "STEP": "VAIHE",
+    "HELP, ALL IN ONE CHAPTER": "APUA, KAIKKI YHDESSÄ LUKUSTA",
+    "Frequently asked questions.": "Usein kysytyt kysymykset.",
+    "Page not found": "Sivua ei löydy",
+    "Return home": "Palaa kotiin",
+    "Skip to content": "Siirry sisältöön",
+    "Product photo viewer": "Tuotekuvan katseluohjelma",
+    "Close image": "Sulje kuva",
+    "FAQ": "UKK",
+    "Buying Guide": "Ostoopas",
+    "Open menu": "Avaa valikko",
+    "Saved for this visit. Browser storage is unavailable.": "Tallennettu tätä käyntiä varten. Selaimen tallennustila ei ole käytettävissä.",
+    "Home": "Etusivu",
+    "Language": "Kieli",
+    "Currency": "Valuutta",
+    "Opening the book…": "Kirjaa avataan…",
+    "The collection could not load. Please try again.": "Kokoelmaa ei voitu ladata. Yritä uudelleen.",
+    "Try again": "Yritä uudelleen",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "Itsenäinen löytökirja. Tutustu täältä, osta Joyagoo.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Ei sidoksissa Joyagoo:ään. Jotkut linkit ovat viittauslinkkejä. Tuotteiden hinnat eivät sisällä palvelumaksuja eikä kansainvälisiä toimituksia; vahvista Joyagoo:n lopulliset tiedot.",
+    "THE FINDS BOOK · ONLINE EDITION": "LÖYTÖKIRJA · VERKKOPUOSI",
+    "Close menu": "Sulje valikko",
+    "All {count} questions": "Kaikki {count}-kysymykset",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} hyödyllisiä vastauksia tuotteiden etsimiseen, Joyagoo:n kautta tilaamiseen ja tämän verkkosivuston käyttämiseen.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo laskentataulukko"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate",
+  "editorial_overrides": [
+    "Home"
+  ]
+}

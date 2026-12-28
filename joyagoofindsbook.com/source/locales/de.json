@@ -1,0 +1,313 @@
+{
+  "code": "de",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Was ist Joyagoo Finds Book?",
+      "Joyagoo Finds Book ist eine unabhängige Produkt-Discovery-Website. Sie können Kategorien durchsuchen, die in unserem Quellkatalog verfügbaren Produktfotos ansehen und einem Produktlink zu Joyagoo folgen. Wir nehmen keine Bestellungen oder Zahlungen entgegen."
+    ],
+    [
+      "Wie kaufe ich einen Artikel, den ich hier finde?",
+      "Öffnen Sie die Artikelseite und wählen Sie „Kaufen bei Joyagoo“. Sehen Sie sich das Live-Angebot an, wählen Sie die genaue Größe und den genauen Stil aus und folgen Sie dem Bestellvorgang in Ihrem Joyagoo-Konto. Bestätigen Sie die Verfügbarkeit, bevor Sie bezahlen."
+    ],
+    [
+      "Enthalten die Preise den internationalen Versand?",
+      "Nein. Bei den angezeigten Preisen handelt es sich um Artikelpreise aus dem Quellkatalog. Inlandsversand, Agentendienste, Zahlungsgebühren und internationaler Versand können separat hinzugefügt werden. Überprüfen Sie alle Belastungen in Ihrem Konto."
+    ],
+    [
+      "Sind Sie die offizielle Joyagoo-Website?",
+      "Nein. Diese Website wird unabhängig betrieben. Kontounterstützung, Zahlungen, Bestellungen, Rücksendungen und Paketfragen sollten über den offiziellen Joyagoo-Service abgewickelt werden."
+    ],
+    [
+      "Warum kann der Live-Preis unterschiedlich sein?",
+      "Verkäufer können Preise, Variationen und Verfügbarkeit ändern. Die Preise im Quellkatalog sind möglicherweise veraltet oder zeigen den Startpreis für eine Sammlung an. Überprüfen Sie den Live-Preis für die von Ihnen ausgewählte Option."
+    ],
+    [
+      "Wie suche ich nach einem Produkt?",
+      "Suchen Sie nach einem englischen Produktnamen, einem Schlüsselwort oder der Produkt-ID Weidian. Sie können auch eine Kategorie auswählen. Löschen Sie die Suche und wählen Sie alle Funde aus, um zum vollständigen Vorschaukatalog zurückzukehren."
+    ],
+    [
+      "Wie funktionieren gespeicherte Funde?",
+      "Verwenden Sie die Lesezeichen-Schaltfläche auf einer Produktkarte. Ihre gespeicherte Liste bleibt im lokalen Speicher dieses Browsers. Es wird kein Joyagoo-Warenkorb erstellt und es erfolgt keine Synchronisierung zwischen Geräten."
+    ],
+    [
+      "Was identifiziert eine Weidian-Produkt-ID?",
+      "Es identifiziert die Quellenangabe. Unsere Produktlinks fügen diese ID in die Joyagoo-URL ein, sodass jede Karte das entsprechende Quellelement öffnet. Überprüfen Sie weiterhin den Live-Titel und die ausgewählte Variante."
+    ],
+    [
+      "Kann ich die angezeigte Währung ändern?",
+      "Ja. Nutzen Sie die Währungsauswahl in der Navigation. Bei Nicht-USD-Umrechnungen handelt es sich um illustrative Schätzungen. Wechselkurs, Zahlungswährung und Gebühren des Vermittlers können unterschiedlich sein."
+    ],
+    [
+      "Werden durch die Änderung der Sprache Verkäuferoptionen übersetzt?",
+      "Das Sprachmenü ändert die Benutzeroberfläche und die redaktionelle Hilfe dieser Website. Die ursprünglichen Produkttitel bleiben so, wie sie im Quellkatalog angegeben sind. Verkäuferoptionen und Checkout werden auf Joyagoo verwaltet."
+    ],
+    [
+      "Sind alle Fotos QC Fotos?",
+      "Nein. Produktfotos und Stiloptionen stammen aus der passenden Weidian-Liste. Der Abschnitt QC zeigt Archivfotos aus der entsprechenden Auflistung auf der Hauptseite, mit Ausnahme des Covers. Überprüfen Sie vor dem Versand die QC-Fotos Ihrer eigenen Bestellung."
+    ],
+    [
+      "Wie überprüfe ich Lagerfotos QC?",
+      "Wenn Fotos für Ihre eigene Bestellung verfügbar sind, überprüfen Sie sie in Ihrem Joyagoo-Konto. Überprüfen Sie das Größenetikett, die Farbe, den sichtbaren Zustand und das Zubehör, bevor Sie sich für den nächsten Schritt entscheiden."
+    ],
+    [
+      "Kann ich mich allein auf die Größe eines Buchstabens verlassen?",
+      "Nein. Eine Größe wie M oder L kann je nach Verkäufer und Stil unterschiedlich sein. Vergleichen Sie die Maße im Angebot mit denen eines Kleidungsstücks, das Sie besitzen, und bitten Sie den Makler um Klärung, wenn Angaben fehlen."
+    ],
+    [
+      "Was sollte ich vor der Zahlung überprüfen?",
+      "Bestätigen Sie den Quellartikel, die Variation, die Maße, die Menge, den Lagerbestand, die Gesamtkosten des Artikels und etwaige Versandkosten des Verkäufers. Lesen Sie die aktuellen Service- und Rückgabebedingungen auf der Plattform."
+    ],
+    [
+      "Warum zeigt ein Produktlink einen nicht verfügbaren Artikel an?",
+      "Möglicherweise hat der Verkäufer das Angebot entfernt oder eingeschränkt, oder der Agent kann es nicht laden. Wir können einen Verkäufereintrag nicht wiederherstellen. Überprüfen Sie es später noch einmal oder wenden Sie sich mit der Quellartikel-ID an Joyagoo."
+    ],
+    [
+      "Kann ich direkt auf dieser Website bestellen?",
+      "Nein. Der Checkout erfolgt am Joyagoo. Bei dieser Website handelt es sich um einen Entdeckungskatalog, der weder Ihre Lieferadresse noch Ihre Zahlungsinformationen noch die Bezahlung Ihrer Bestellung erfasst."
+    ],
+    [
+      "Wie wähle ich eine internationale Versandart aus?",
+      "Nutzen Sie die angezeigten Optionen für Ihr verpacktes Paket, den Zielort, das Gewicht und die Artikelbeschränkungen. Vergleichen Sie Sendungsverfolgung, geschätzte Lieferbereiche und Abdeckungsbedingungen. Die Verfügbarkeit kann je nach Route variieren."
+    ],
+    [
+      "Was ist das Volumengewicht?",
+      "Einige Versanddienste berechnen das frachtpflichtige Gewicht anhand der Paketabmessungen sowie des tatsächlichen Gewichts. Fragen Sie nach der Formel für die spezifische Route und überprüfen Sie das Angebot nach dem Packen."
+    ],
+    [
+      "Sind hier Liefertermine garantiert?",
+      "Nein. Auf dieser Website werden keine Liefertermine genannt oder garantiert. Der Versand durch den Verkäufer, die Lagerabwicklung, der Zoll und der ausgewählte Spediteur können sich alle auf den Zeitpunkt auswirken. Sehen Sie sich die Sendungsverfolgung Ihrer Bestellung und Ihres Spediteurs an."
+    ],
+    [
+      "Wie beantrage ich eine Rückgabe oder einen Umtausch?",
+      "Kontaktieren Sie Joyagoo so früh wie möglich über die Bestellseite. Die Berechtigung hängt von den Bedingungen des Verkäufers, der Bestellphase und den aktuellen Richtlinien der Plattform ab. Gehen Sie nicht davon aus, dass jeder Artikel zurückgegeben werden kann."
+    ],
+    [
+      "Wie funktionieren Empfehlungslinks?",
+      "Registrierungs- und Produktschaltflächen können Empfehlungsparameter enthalten. Möglicherweise erhalten wir eine Empfehlungsleistung. Überprüfen Sie die tatsächlichen Bedingungen der Plattform. Diese Website verspricht keine Rabatte oder Belohnungen."
+    ],
+    [
+      "Warum fehlen einige Fotos?",
+      "Eine Quellenliste liefert möglicherweise nicht alle Fototypen oder ein Bild ist möglicherweise nicht verfügbar. Diese Vorschau ersetzt nicht fehlende QC- oder Stilfotos durch das Hauptproduktbild."
+    ],
+    [
+      "Wie öffne und schließe ich ein vergrößertes Foto?",
+      "Klicken Sie auf ein Produktfoto, um den Viewer zu öffnen. Schließen Sie es mit der Schaltfläche „Schließen“, indem Sie außerhalb des Bildes klicken oder mit der Escape-Taste auf einer Tastatur."
+    ],
+    [
+      "Wo finde ich Hilfe bei einem Zahlungsproblem?",
+      "Kontaktieren Sie den offiziellen Plattform-Support über Ihr angemeldetes Konto. Auf dieser Website können keine Transaktionen eingesehen, Gebühren nicht rückgängig gemacht oder Zahlungsstreitigkeiten gelöst werden. Veröffentlichen Sie Zahlungsinformationen niemals öffentlich."
+    ],
+    [
+      "Wie oft wird dieser Katalog aktualisiert?",
+      "Bei diesem Katalog handelt es sich um einen Quellkatalog-Snapshot, der am 26. Dezember 2026 erstellt wurde. Bestände oder Preise werden nicht automatisch synchronisiert. Überprüfen Sie vor dem Kauf immer den Live-Eintrag."
+    ],
+    [
+      "Wie kann ich überprüfen, ob Fotos und der Kauflink zum selben Artikel gehören?",
+      "Verwenden Sie die Artikel-ID Weidian als Referenz. Vergleichen Sie die Artikel-ID in der Adresse dieser Detailseite mit der ID im Ziellink Joyagoo. Ähnliche Namen oder Farben können zu verschiedenen Angeboten gehören. Vergleichen Sie daher vor der Bestellung auch das Live-Angebot und die ausgewählte Option."
+    ],
+    [
+      "Wird durch Klicken auf ein Stilfoto diese Variante für meine Bestellung ausgewählt?",
+      "Nein. Ein Miniaturbild im Stil ändert nur das Bild im Hauptansichtsrahmen dieser Website. Bei einer Joyagoo-Bestellung wird keine Größe, Farbe oder Menge ausgewählt. Nachdem Sie dem Kauflink gefolgt sind, wählen und bestätigen Sie die genaue Option Joyagoo."
+    ],
+    [
+      "Wie kann ich Stile sehen, die über die ersten beiden Zeilen hinausgehen?",
+      "Der Stilbereich zeigt bis zu zwei Zeilen gleichzeitig an. Scrollen Sie in diesen Bereich, um zu den verbleibenden verfügbaren Miniaturansichten zu gelangen, und wählen Sie dann ein Foto aus, um es im Hauptrahmen anzuzeigen. Die sichtbare Beschränkung auf zwei Zeilen bedeutet nicht, dass die Auflistung nur über diese Optionen verfügt."
+    ],
+    [
+      "Wo gibt es Sprach- und Währungskontrollen auf einem Telefon?",
+      "Beide Selektoren sind in der oberen Navigation neben der Menüschaltfläche sichtbar. Die Sprachauswahl zeigt einen kompakten Code; Öffnen Sie es, um aus allen 24 Sprachen nach ihren einheimischen Namen auszuwählen. Die Währungsauswahl zeigt einen Code wie USD oder EUR an. Sie können diese direkt ändern, ohne das Navigationsmenü zu öffnen."
+    ],
+    [
+      "Was bedeutet „Aktuellen Preis anzeigen“?",
+      "Dies bedeutet, dass dieser Katalog keinen brauchbaren Listenpreis für diesen Artikel enthält. Dies bedeutet nicht, dass der Artikel kostenlos ist. Öffnen Sie das entsprechende Joyagoo-Angebot, wählen Sie die gewünschte Option und überprüfen Sie dort den angezeigten Artikelpreis und eventuelle Zusatzkosten."
+    ],
+    [
+      "Wird durch das Ändern der Seiten meine Such- oder Sortierauswahl gelöscht?",
+      "Innerhalb der aktuellen Browsersitzung behält die Paginierung den aktiven Suchtext, die Kategorie, den Filter für gespeicherte Listen und die Sortierauswahl bei. Wenn Sie die Suche, Kategorie oder Sortierung ändern, beginnt die Trefferliste auf der ersten Seite. Ein vollständiges Neuladen der Seite kann die Suchfilter zurücksetzen. Überprüfen Sie daher die Steuerelemente, wenn die Ergebnisse anders aussehen."
+    ],
+    [
+      "Warum kann eine Suche oder gespeicherte Liste leer sein?",
+      "Überprüfen Sie den Suchtext, die ausgewählte Kategorie und ob die Registerkarte „Gespeichert“ aktiv ist. Diese Bedingungen können zusammen dieselbe Liste eingrenzen. Löschen Sie die Suche, wählen Sie „Alle Funde“ und kehren Sie zur vollständigen Liste zurück, um sie erneut zu durchsuchen. Eine Währungsumstellung allein wird die herausgefilterten Produkte nicht wiederherstellen."
+    ],
+    [
+      "Zeigt die Fotoanzahl auf einer Produktkarte den Lagerbestand an?",
+      "Nein. Es handelt sich um die in diesem Katalog verfügbaren Bildeinträge, nicht um die Anzahl der vorrätigen oder in einer Bestellung enthaltenen Artikel. Ein Quellbild kann in mehr als einer Fotogruppe erscheinen. Öffnen Sie die Detailseite, um sich die verfügbaren Bilder anzusehen und den Live-Bestand von Joyagoo zu überprüfen."
+    ],
+    [
+      "Was soll ich tun, wenn Fotos nicht geladen werden können?",
+      "Verwenden Sie „Fotos neu laden“, wenn die Galerie ein Ladeproblem meldet. Wenn für ein bestimmtes Bild eine Wiederholungsmeldung angezeigt wird, tippen Sie auf das Bild, um dasselbe Quellfoto erneut anzufordern, auch im vergrößerten Viewer. Ein dauerhaft nicht verfügbares Quellbild kann dennoch fehlschlagen. Bei einem erneuten Versuch wird es nicht durch ein anderes Produkt oder ein Titelbild ersetzt."
+    ],
+    [
+      "Warum sind „Zurück“ und „Weiter“ für einige Produkte deaktiviert?",
+      "Diese Steuerelemente durchlaufen die Fotos des Verkäuferkarussells. Wenn die Quelle nur ein Karussellbild bereitstellt, gibt es kein anderes Karussellfoto, zu dem gewechselt werden kann, sodass beide Steuerelemente deaktiviert sind. Verfügbare Stil-Miniaturansichten und QC-Fotos bleiben separat und können weiterhin geöffnet werden."
+    ],
+    [
+      "Merkt sich beim Speichern eines Fundstücks die Farbe oder Größe, die ich in der Vorschau angezeigt habe?",
+      "Nein. Ein gespeicherter Fund erfasst die Produktliste in diesem Browser, nicht eine bestimmte Farbe, Größe oder Kaufmenge. Durch die Vorschau eines Stils oder das Speichern seines Produkts ist diese Option nicht reserviert. Wenn Sie zum Kauf bereit sind, öffnen Sie das Angebot und bestätigen Sie Ihre Auswahl unter Joyagoo."
+    ],
+    [
+      "Wie kann ich eine bestimmte Produktseite teilen?",
+      "Öffnen Sie die Produktdetailseite und kopieren Sie die vollständige Adresse aus Ihrem Browser. Behalten Sie den Produktteil der Adresse bei, damit derselbe Eintrag und nicht nur die Startseite geöffnet wird. Ein Empfänger einer privaten Vorschau benötigt weiterhin eine Zugriffsberechtigung; Durch das Teilen eines Links wird Ihre gespeicherte Liste oder Ihr Joyagoo-Konto nicht geteilt."
+    ],
+    [
+      "Kann ich ein Foto hochladen oder anhand eines Bildes suchen?",
+      "Diese Website bietet derzeit eine Textsuche nach Produktschlüsselwörtern, Kategoriebegriffen oder Weidian-Artikel-ID. Es bietet keine Funktion zum Hochladen von Fotos oder zur Bildsuche. Nutzen Sie die verfügbare Textsuche und Fotogalerien, um Angebote zu vergleichen; Das Hochladen von Bildern ist nicht Teil des Browsing-Prozesses dieser Website."
+    ],
+    [
+      "Warum haben manche Fotos Platz um sich herum?",
+      "Fotos werden unter Beibehaltung ihrer ursprünglichen Proportionen in den Anzeigebereich eingepasst. Hochformatige oder breite Bilder sowie Dateien, die bereits Ränder enthalten, können daher den umgebenden Raum anzeigen. Öffnen Sie den vergrößerten Viewer, um das Originalbild zu überprüfen. Das Layout beschneidet es nicht, um jedes Quellfoto in die gleiche Form zu bringen."
+    ],
+    [
+      "Ändert sich durch den Wechsel der Sprache oder Währung das Produkt, das ich mir ansehe?",
+      "Nein. Die Steuerelemente aktualisieren die Benutzeroberfläche oder den angezeigten Preis dieser Website. Die aktuelle Produkt-ID, der Zielkauflink und die gespeicherten Produkte bleiben unverändert. Verkäuferfotos und Quellentitel sind keine neuen Bestellauswahlen und diese Steuerelemente ändern nicht die Einstellungen in Ihrem Joyagoo-Konto."
+    ]
+  ],
+  "guide": [
+    [
+      "Finden Sie das richtige Angebot",
+      "Durchsuchen Sie Kategorien oder suchen Sie nach einem englischen Namen oder einer Weidian-Artikel-ID. Öffnen Sie die Detailseite und vergleichen Sie die verfügbaren Quellfotos."
+    ],
+    [
+      "Erstellen Sie Ihr Joyagoo-Konto oder melden Sie sich an",
+      "Verwenden Sie „Beitreten Joyagoo“, um die Registrierung zu eröffnen, oder melden Sie sich auf der offiziellen Website an. Bewahren Sie Ihre Kontodaten auf der offiziellen Plattform auf."
+    ],
+    [
+      "Öffnen Sie das Produkt auf Joyagoo",
+      "Verwenden Sie „Kaufen“ auf Joyagoo. Der Link trägt die entsprechende Produkt-ID Weidian. Überprüfen Sie, ob der Live-Eintrag mit Ihrem beabsichtigten Artikel übereinstimmt."
+    ],
+    [
+      "Wählen Sie die genaue Variante",
+      "Vergleichen Sie die Größentabelle mit Ihren eigenen Maßen. Wählen Sie Farbe, Größe und Menge aus und prüfen Sie, ob die gewählte Option auf Lager ist."
+    ],
+    [
+      "Überprüfen Sie die Kosten und geben Sie Ihre Bestellung auf",
+      "Überprüfen Sie den Produktgesamtwert, die Lieferung im Inland sowie etwaige Service- oder Zahlungsgebühren, die von der Plattform angezeigt werden. Lesen Sie die aktuellen Bedingungen, bevor Sie die Zahlung absenden."
+    ],
+    [
+      "Folgen Sie der Bestellung bis zum Lager",
+      "Überprüfen Sie Ihren Bestellstatus in Ihrem Konto. Der Versand durch den Verkäufer und die Lagerabwicklung variieren; Fragen Sie den offiziellen Support nach unerwarteten Verzögerungen."
+    ],
+    [
+      "Sehen Sie sich die Fotos Ihrer Bestellung an",
+      "Wenn Lagerfotos verfügbar sind, überprüfen Sie die ausgewählte Variante, den sichtbaren Zustand und das Zubehör. Fordern Sie vor dem Versand eine Klärung an, wenn etwas nicht stimmt."
+    ],
+    [
+      "Bereiten Sie Ihr Paket vor",
+      "Wählen Sie geeignete gelagerte Artikel aus und überprüfen Sie die Zieldetails. Prüfen Sie die Einschränkungen und verfügbaren Verpackungsmöglichkeiten für die jeweilige Ware."
+    ],
+    [
+      "Vergleichen Sie die Versandoptionen",
+      "Überprüfen Sie das frachtpflichtige Gewicht, die Routenverfügbarkeit, die voraussichtliche Lieferreichweite sowie die Sendungsverfolgungs- und Abdeckungsbedingungen. Bezahlen Sie erst nach Prüfung des endgültigen Angebots."
+    ],
+    [
+      "Verfolgen Sie die Lieferung und überprüfen Sie Ihr Paket",
+      "Nutzen Sie die Plattform- und Carrier-Verfolgung. Befolgen Sie alle gültigen Zollanweisungen für Ihren Bestimmungsort und überprüfen Sie die Artikel nach der Lieferung."
+    ]
+  ],
+  "ui": {
+    "All finds": "Alle Funde",
+    "Shoes & slippers": "Schuhe und Hausschuhe",
+    "T-shirts": "T-Shirts",
+    "Clothing": "Kleidung",
+    "Hoodies": "Kapuzenpullis",
+    "Pants & shorts": "Hosen und Shorts",
+    "Bags": "Taschen",
+    "Leather belts": "Ledergürtel",
+    "Perfume": "Parfüm",
+    "Electronics": "Elektronik",
+    "Other finds": "Andere Funde",
+    "See current price": "Siehe aktuellen Preis",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Nur angegebene Artikelpreise. Bei Währungsumrechnungen handelt es sich um illustrative Schätzungen; Sehen Sie sich das endgültige Angebot unter Joyagoo an.",
+    "Unsave product": "Produkt nicht speichern",
+    "Save product": "Produkt speichern",
+    "photos": "Fotos",
+    "finds": "findet",
+    "Search products": "Produkte suchen",
+    "Search shoes, hoodies, bags…": "Suchen Sie nach Schuhen, Hoodies, Taschen ...",
+    "Search": "Suchen",
+    "THE JOYAGOO SPREADSHEET": "DIE JOYAGOO-Tabelle",
+    "Your everyday finds, all in one book.": "Ihre Alltagsfunde, alles in einem Buch.",
+    "finds to explore": "Fundstücke zum Erkunden",
+    "First time here? Read the guide": "Zum ersten Mal hier? Lesen Sie den Leitfaden",
+    "Product categories": "Produktkategorien",
+    "Open the book. Find your next favorite.": "Öffne das Buch. Finden Sie Ihren nächsten Favoriten.",
+    "A selection from the full source catalog.": "Eine Auswahl aus dem vollständigen Quellenkatalog.",
+    "Browse all": "Alle durchsuchen",
+    "There’s more in the book.": "Es gibt noch mehr in dem Buch.",
+    "Explore the full spreadsheet": "Entdecken Sie die vollständige Tabelle",
+    "NEW TO JOYAGOO?": "NEU BEI JOYAGOO?",
+    "Find it. Check it. Make it yours.": "Finden Sie es. Überprüfen Sie es. Machen Sie es zu Ihrem.",
+    "Buying guide": "Kaufratgeber",
+    "HELPFUL NOTES": "Hilfreiche Hinweise",
+    "A few things to know.": "Ein paar Dinge, die Sie wissen sollten.",
+    "THE COMPLETE COLLECTION": "DIE KOMPLETTE KOLLEKTION",
+    "Spreadsheet": "Tabellenkalkulation",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Durchsuchen Sie das Buch nach Kategorien, speichern Sie Ihre Favoriten und schauen Sie sich jeden Fund genauer an.",
+    "Saved": "Gespeichert",
+    "Sort products": "Produkte sortieren",
+    "Catalog order": "Katalogbestellung",
+    "Price: low to high": "Preis: niedrig bis hoch",
+    "Price: high to low": "Preis: hoch bis niedrig",
+    "No finds here yet. Try another keyword or category.": "Hier gibt es noch keine Funde. Versuchen Sie es mit einem anderen Schlüsselwort oder einer anderen Kategorie.",
+    "Previous": "Zurück",
+    "Page": "Seite",
+    "Page number": "Seitenzahl",
+    "Next": "Als nächstes",
+    "matching finds": "passende Funde",
+    "Item not found": "Artikel nicht gefunden",
+    "Return to spreadsheet": "Zurück zur Tabelle",
+    "Enlarge product photo": "Produktfoto vergrößern",
+    "Product photos": "Produktfotos",
+    "Product photos, scroll horizontally for more": "Produktfotos, scrollen Sie horizontal für mehr",
+    "Product photo": "Produktfoto",
+    "Photos could not load.": "Fotos konnten nicht geladen werden.",
+    "Reload photos": "Fotos neu laden",
+    "Loading photos…": "Fotos werden geladen…",
+    "Buy on Joyagoo": "Kaufen Sie auf Joyagoo",
+    "Saved to your book": "In Ihrem Buch gespeichert",
+    "Save this find": "Speichern Sie diesen Fund",
+    "Styles": "Stile",
+    "Style photos, scroll for more": "Gestalten Sie Fotos, scrollen Sie für mehr",
+    "View style": "Stil anzeigen",
+    "Style": "Stil",
+    "QC Photos": "QC Fotos",
+    "Enlarge QC photo": "Vergrößern Sie das QC-Foto",
+    "QC photo": "QC Foto",
+    "Photo unavailable · tap to retry": "Foto nicht verfügbar · Tippen Sie, um es erneut zu versuchen",
+    "THE BUYING COMPANION": "DER KAUFBEGLEITER",
+    "Your first Joyagoo find.": "Ihr erster Joyagoo-Fund.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "Eine praktische Checkliste für den Weg vom Durchstöbern bis zur Auslieferung. Plattformbildschirme und verfügbare Dienste können sich ändern; Verwenden Sie die Live-Kontoschnittstelle als Referenz.",
+    "STEP": "SCHRITT",
+    "HELP, ALL IN ONE CHAPTER": "HILFE, ALLES IN EINEM KAPITEL",
+    "Frequently asked questions.": "Häufig gestellte Fragen.",
+    "Page not found": "Seite nicht gefunden",
+    "Return home": "Rückkehr nach Hause",
+    "Skip to content": "Zum Inhalt springen",
+    "Product photo viewer": "Produktfoto-Viewer",
+    "Close image": "Bild schließen",
+    "FAQ": "FAQ",
+    "Buying Guide": "Einkaufsführer",
+    "Open menu": "Menü öffnen",
+    "Saved for this visit. Browser storage is unavailable.": "Für diesen Besuch gespeichert. Der Browserspeicher ist nicht verfügbar.",
+    "Home": "Startseite",
+    "Language": "Sprache",
+    "Currency": "Währung",
+    "Opening the book…": "Das Buch öffnen…",
+    "The collection could not load. Please try again.": "Die Sammlung konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+    "Try again": "Versuchen Sie es erneut",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "Ein eigenständiges Fundbuch. Entdecken Sie hier, shoppen Sie auf Joyagoo.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Nicht mit Joyagoo verbunden. Bei einigen Links handelt es sich um Empfehlungslinks. Die Produktpreise verstehen sich zuzüglich Servicegebühren und internationalem Versand. Bestätigen Sie die endgültigen Details zu Joyagoo.",
+    "THE FINDS BOOK · ONLINE EDITION": "DAS FUNDBUCH · ONLINE-AUSGABE",
+    "Close menu": "Menü schließen",
+    "All {count} questions": "Alle {count}-Fragen",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} nützliche Antworten zum Finden von Produkten, zum Bestellen über Joyagoo und zur Nutzung dieser Website.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo-Tabelle"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate",
+  "editorial_overrides": [
+    "Home"
+  ]
+}

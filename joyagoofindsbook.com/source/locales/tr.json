@@ -1,0 +1,310 @@
+{
+  "code": "tr",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Joyagoo Finds Book nedir?",
+      "Joyagoo Finds Book bağımsız bir ürün keşif web sitesidir. Kategorilere göz atabilir, kaynak kataloğumuzda bulunan ürün fotoğraflarını görüntüleyebilir ve Joyagoo ürün bağlantısını takip edebilirsiniz. Sipariş ve ödeme almıyoruz."
+    ],
+    [
+      "Burada bulduğum bir ürünü nasıl satın alabilirim?",
+      "Ürün sayfasını açın ve “Joyagoo ile Satın Al”ı seçin. Canlı listeyi inceleyin, tam boyutu ve stili seçin ve Joyagoo hesabınızda ödeme işlemini takip edin. Ödeme yapmadan önce müsaitlik durumunu onaylayın."
+    ],
+    [
+      "Fiyatlara uluslararası nakliye dahil mi?",
+      "Hayır. Gösterilen fiyatlar kaynak katalogdaki ürün fiyatlarıdır. Yurtiçi teslimat, acente hizmetleri, ödeme ücretleri ve uluslararası nakliye ayrı ayrı eklenebilir. Hesabınızdaki tüm masrafları inceleyin."
+    ],
+    [
+      "Resmi Joyagoo web sitesi misiniz?",
+      "Hayır. Bu site bağımsız olarak işletilmektedir. Hesap desteği, ödemeler, siparişler, iadeler ve paketle ilgili sorular resmi Joyagoo hizmeti aracılığıyla ele alınmalıdır."
+    ],
+    [
+      "Canlı fiyat neden farklı olabilir?",
+      "Satıcılar fiyatları, varyasyonları ve stok durumunu değiştirebilir. Kaynak katalog fiyatları güncel olmayabilir veya bir koleksiyonun başlangıç ​​fiyatını gösterebilir. Seçtiğiniz seçeneğin canlı fiyatı kontrol edilecek fiyattır."
+    ],
+    [
+      "Bir ürünü nasıl arayabilirim?",
+      "İngilizce ürün adına, anahtar kelimeye veya Weidian ürün kimliğine göre arama yapın. Ayrıca bir kategori de seçebilirsiniz. Tam önizleme kataloğuna dönmek için aramayı temizleyin ve tüm bulguları seçin."
+    ],
+    [
+      "Kaydedilen buluntular nasıl çalışır?",
+      "Ürün kartındaki yer işareti düğmesini kullanın. Kaydedilen listeniz bu tarayıcının yerel deposunda kalır. Joyagoo sepeti oluşturmaz veya cihazlar arasında senkronizasyon yapmaz."
+    ],
+    [
+      "Weidian ürün kimliği neyi tanımlar?",
+      "Kaynak listesini tanımlar. Ürün bağlantılarımız bu kimliği Joyagoo URL'sine ekler, böylece her kart karşılık gelen kaynak öğesini açar. Yine de canlı başlığı ve seçili varyasyonu doğrulayın."
+    ],
+    [
+      "Görüntülenen para birimini değiştirebilir miyim?",
+      "Evet. Gezinmedeki para birimi seçiciyi kullanın. USD dışındaki dönüşümler açıklayıcı tahminlerdir. Acentenin döviz kuru, ödeme para birimi ve ücretleri farklılık gösterebilir."
+    ],
+    [
+      "Dili değiştirmek satıcı seçeneklerini değiştirir mi?",
+      "Dil menüsü bu sitenin arayüzünü ve editoryal yardımını değiştirir. Orijinal ürün başlıkları kaynak kataloğunda sağlandığı şekilde kalır. Satıcı seçenekleri ve ödeme Joyagoo üzerinden yönetilir."
+    ],
+    [
+      "Fotoğrafların tümü QC fotoğraf mı?",
+      "Hayır. Ürün fotoğrafları ve stil seçenekleri eşleşen Weidian listesinden gelmektedir. QC bölümü, kapak hariç, eşleşen ana site listesindeki arşiv fotoğraflarını gösterir. Göndermeden önce kendi siparişinizin QC fotoğraflarını inceleyin."
+    ],
+    [
+      "Depo QC fotoğraflarını nasıl kontrol ederim?",
+      "Fotoğraflar kendi siparişiniz için uygun hale geldiğinde bunları Joyagoo hesabınızda inceleyin. Bir sonraki adımınızı seçmeden önce beden etiketini, rengini, görünür durumunu ve aksesuarları kontrol edin."
+    ],
+    [
+      "Yalnızca boyut harfine güvenebilir miyim?",
+      "Hayır. M veya L gibi bedenler satıcılar ve stiller arasında farklılık gösterebilir. İlanın ölçülerini sahip olduğunuz bir giysiyle karşılaştırın ve ayrıntılar eksik olduğunda acenteden açıklama isteyin."
+    ],
+    [
+      "Ödeme yapmadan önce neyi kontrol etmeliyim?",
+      "Kaynak ürünü, varyasyonu, ölçümleri, miktarı, stoğu, toplam ürün maliyetini ve varsa satıcı teslimat ücretini onaylayın. Platformdaki mevcut hizmet ve iade koşullarını okuyun."
+    ],
+    [
+      "Bir ürün bağlantısı neden mevcut olmayan bir öğeyi gösteriyor?",
+      "Satıcı ilanı kaldırmış veya kısıtlamış olabilir ya da acente ilanı yükleyemiyor olabilir. Bir satıcı listesini geri yükleyemiyoruz. Daha sonra tekrar kontrol edin veya kaynak öğe kimliğiyle birlikte Joyagoo ile iletişime geçin."
+    ],
+    [
+      "Doğrudan bu web sitesinden sipariş verebilir miyim?",
+      "Hayır. Ödeme Joyagoo üzerinden gerçekleştirilir. Bu site bir keşif kataloğudur ve teslimat adresinizi, ödeme bilgilerinizi veya sipariş ödemenizi toplamaz."
+    ],
+    [
+      "Uluslararası nakliye yöntemini nasıl seçerim?",
+      "Paketlenmiş koli, varış yeri, ağırlık ve ürün kısıtlamalarınız için gösterilen seçenekleri kullanın. Takibi, tahmini teslimat aralıklarını ve kapsam şartlarını karşılaştırın. Kullanılabilirlik rotaya göre değişebilir."
+    ],
+    [
+      "Hacimsel ağırlık nedir?",
+      "Bazı gönderim hizmetleri, gerçek ağırlığın yanı sıra paket boyutlarını da kullanarak ücretlendirilebilir ağırlığı hesaplar. Belirli rotanın formülünü isteyin ve paketlemeden sonra teklifi kontrol edin."
+    ],
+    [
+      "Teslimat tarihleri burada garanti ediliyor mu?",
+      "Hayır. Bu site teslimat tarihlerini belirtmez veya garanti etmez. Satıcının gönderimi, depo işlemleri, gümrükler ve seçilen taşıyıcının tümü zamanlamayı etkileyebilir. Siparişinize ve taşıyıcı takibinize bakın."
+    ],
+    [
+      "Nasıl iade veya değişim talebinde bulunabilirim?",
+      "Sipariş sayfasından Joyagoo ile mümkün olan en kısa sürede iletişime geçin. Uygunluk satıcının şartlarına, sipariş aşamasına ve platformun mevcut politikasına bağlıdır. Her ürünün iade edilebileceğini varsaymayın."
+    ],
+    [
+      "Yönlendirme bağlantıları nasıl çalışır?",
+      "Kayıt ve ürün düğmeleri yönlendirme parametrelerini içerebilir. Yönlendirme yardımı alabiliriz. Platformun gerçek koşullarını inceleyin; Bu site indirim veya ödül vaat etmez."
+    ],
+    [
+      "Neden bazı fotoğraflar eksik?",
+      "Bir kaynak listesi tüm fotoğraf türlerini sağlayamayabilir veya bir görsel kullanılamayabilir. Bu önizleme, eksik QC veya stil fotoğraflarını ana ürün görseliyle değiştirmez."
+    ],
+    [
+      "Büyütülmüş bir fotoğrafı nasıl açıp kapatabilirim?",
+      "Görüntüleyiciyi açmak için bir ürün fotoğrafına tıklayın. Görüntünün dışını tıklatarak veya klavyedeki Escape tuşunu kullanarak kapat düğmesiyle kapatın."
+    ],
+    [
+      "Ödeme sorunu için nereden yardım bulabilirim?",
+      "Oturum açtığınız hesabınız aracılığıyla resmi platform desteğiyle iletişime geçin. Bu web sitesi işlemleri görüntüleyemez, masrafları geri alamaz veya ödeme anlaşmazlıklarını çözemez. Ödeme bilgilerinizi asla kamuya açık olarak paylaşmayın."
+    ],
+    [
+      "Bu katalog ne sıklıkla güncelleniyor?",
+      "Bu katalog, 26 Aralık 2026'da hazırlanmış bir kaynak-katalog anlık görüntüsüdür. Envanteri veya fiyatları otomatik olarak senkronize etmez. Satın almadan önce daima canlı listeyi doğrulayın."
+    ],
+    [
+      "Fotoğrafların ve satın alma bağlantısının aynı ürüne ait olup olmadığını nasıl kontrol edebilirim?",
+      "Referans olarak Weidian öğe kimliğini kullanın. Bu ayrıntı sayfasının adresindeki öğe kimliğini Joyagoo hedef bağlantısındaki kimlikle karşılaştırın. Benzer adlar veya renkler farklı listelere ait olabilir; bu nedenle sipariş vermeden önce canlı listeyi ve seçilen seçeneği de karşılaştırın."
+    ],
+    [
+      "Bir stil fotoğrafına tıklamak siparişim için o varyasyonu seçer mi?",
+      "Hayır. Stil küçük resmi yalnızca bu web sitesindeki ana görüntüleme çerçevesindeki resmi değiştirir. Joyagoo siparişinde beden, renk veya miktar seçmez. Satın alma bağlantısını takip ettikten sonra Joyagoo'deki tam seçeneği seçin ve onaylayın."
+    ],
+    [
+      "İlk iki satırın ötesindeki stilleri nasıl görebilirim?",
+      "Stil alanı aynı anda en fazla iki satırı gösterir. Kalan küçük resimlere ulaşmak için o alanın içine doğru ilerleyin, ardından ana çerçevede görüntülemek için bir fotoğraf seçin. Görünür iki satır sınırı, listelemenin yalnızca bu seçeneklere sahip olduğu anlamına gelmez."
+    ],
+    [
+      "Telefondaki dil ve para birimi kontrolleri nerededir?",
+      "Her iki seçici de üst gezinme bölümünde menü düğmesinin yanında görünür. Dil seçici kompakt bir kod gösterir; 24 dilin tamamından yerel adlarına göre seçim yapmak için açın. Para birimi seçici, USD veya EUR gibi bir kodu gösterir. Gezinme menüsünü açmadan bunları doğrudan değiştirebilirsiniz."
+    ],
+    [
+      "“Geçerli fiyatı görün” ne anlama geliyor?",
+      "Bu, bu kataloğun söz konusu ürün için kullanılabilir bir liste fiyatı olmadığı anlamına gelir. Bu, ürünün ücretsiz olduğu anlamına gelmez. İlgili Joyagoo listesini açın, amaçlanan seçeneği seçin ve görüntülenen ürün fiyatını ve oradaki ek ücretleri kontrol edin."
+    ],
+    [
+      "Sayfaları değiştirmek arama veya sıralama seçimimi kaldırır mı?",
+      "Geçerli tarama oturumunda sayfalandırma, etkin arama metnini, kategoriyi, kayıtlı liste filtresini ve sıralama seçeneğini korur. Aramayı, kategoriyi veya sıralamayı değiştirmek, eşleşen listeyi ilk sayfasından başlatır. Tam sayfanın yeniden yüklenmesi, göz atma filtrelerini sıfırlayabilir; bu nedenle, sonuçlar farklı görünüyorsa kontrolleri kontrol edin."
+    ],
+    [
+      "Bir arama veya kayıtlı liste neden boş olabilir?",
+      "Arama metnini, seçilen kategoriyi ve Kaydedilenler sekmesinin etkin olup olmadığını kontrol edin. Bu koşullar aynı listeyi birlikte daraltabilir. Aramayı temizleyin, Tüm bulgular'ı seçin ve tekrar göz atmak için tam listeye dönün; Yalnızca para birimini değiştirmek, filtrelenen ürünleri geri yüklemez."
+    ],
+    [
+      "Ürün kartındaki fotoğraf sayısı stok durumunu gösterir mi?",
+      "Hayır. Stoktaki veya siparişe dahil edilen öğelerin sayısını değil, bu katalogda bulunan görsel girişlerini açıklar. Bir kaynak görsel birden fazla fotoğraf grubunda görünebilir. Mevcut resimleri incelemek ve Joyagoo'deki canlı stoğu kontrol etmek için ayrıntı sayfasını açın."
+    ],
+    [
+      "Fotoğraflar yüklenemediğinde ne yapmalıyım?",
+      "Galeri bir yükleme sorunu bildirirse Fotoğrafları yeniden yükle seçeneğini kullanın. Belirli bir görselde yeniden deneme mesajı gösteriliyorsa, büyütülmüş görüntüleyici de dahil olmak üzere aynı kaynak fotoğrafı tekrar istemek için o görsele dokunun. Kalıcı olarak kullanılamayan bir kaynak görüntü yine de başarısız olabilir; yeniden deneme, onu başka bir ürünle veya kapak fotoğrafıyla değiştirmez."
+    ],
+    [
+      "Bazı ürünlerde Önceki ve Sonraki neden devre dışı bırakıldı?",
+      "Bu kontroller satıcı karusel fotoğrafları arasında geçiş yapar. Kaynak yalnızca bir dönen resim sağlıyorsa geçiş yapılacak farklı bir dönen fotoğraf yoktur, dolayısıyla her iki kontrol de devre dışı bırakılır. Mevcut stil küçük resimleri ve QC fotoğrafları ayrı kalır ve yine de açılabilir."
+    ],
+    [
+      "Bir bulguyu kaydetmek, önizlediğim rengi veya boyutu hatırlıyor mu?",
+      "Hayır. Kaydedilen bir bulgu, belirli bir renk, boyut veya satın alma miktarını değil, bu tarayıcıdaki ürün listelemesini kaydeder. Bir stili önizlemek veya ürününü kaydetmek bu seçeneği saklı tutmaz. Satın almaya hazır olduğunuzda listeyi açın ve Joyagoo'de seçimlerinizi onaylayın."
+    ],
+    [
+      "Belirli bir ürün sayfasını nasıl paylaşabilirim?",
+      "Bu ürün detay sayfasını açın ve adresin tamamını tarayıcınızdan kopyalayın. Adresin ürün bölümünü saklayın, böylece yalnızca ana sayfa yerine aynı listeyi açar. Özel önizleme alıcısının hâlâ erişim iznine ihtiyacı vardır; bir bağlantıyı paylaşmak kayıtlı listenizi veya Joyagoo hesabınızı paylaşmaz."
+    ],
+    [
+      "Fotoğraf yükleyebilir miyim veya görsel kullanarak arama yapabilir miyim?",
+      "Bu web sitesi şu anda ürün anahtar kelimelerine, kategori terimlerine veya Weidian ürün kimliğine göre metin araması sunmaktadır. Fotoğraf yükleme veya görsel arama özelliği sağlamaz. Listeleri karşılaştırmak için mevcut metin aramasını ve fotoğraf galerilerini kullanın; görsellerin yüklenmesi bu sitenin tarama sürecinin bir parçası değildir."
+    ],
+    [
+      "Neden bazı fotoğrafların etrafında boşluk var?",
+      "Fotoğraflar orijinal oranları korunarak görüntüleme alanına yerleştirilir. Portre veya geniş resimler ve halihazırda kenarlık içeren dosyalar bu nedenle çevredeki alanı gösterebilir. Orijinal görüntüyü incelemek için büyütülmüş görüntüleyiciyi açın; düzen, her kaynak fotoğrafı aynı şekle sokmak için onu kırpmaz."
+    ],
+    [
+      "Dili veya para birimini değiştirmek, görüntülediğim ürünü değiştirir mi?",
+      "Hayır. Kontroller bu sitenin arayüzünü veya görüntülenen fiyatı günceller. Mevcut ürün kimliği, hedef satın alma bağlantısı ve kaydedilen ürünler aynı kalır. Satıcı fotoğrafları ve kaynak başlıkları yeni sipariş seçimleri değildir ve bu kontroller Joyagoo hesabınızdaki ayarları değiştirmez."
+    ]
+  ],
+  "guide": [
+    [
+      "Doğru listeyi bulun",
+      "Kategorilere göz atın veya İngilizce bir ad veya Weidian öğe kimliğini arayın. Ayrıntı sayfasını açın ve mevcut kaynak fotoğrafları karşılaştırın."
+    ],
+    [
+      "Joyagoo hesabınızı oluşturun veya oturum açın",
+      "Kaydı açmak için Joyagoo'ye Katıl'ı kullanın veya resmi web sitesinde oturum açın. Hesap ayrıntılarınızı resmi platformda tutun."
+    ],
+    [
+      "Ürünü Joyagoo'de açın",
+      "Joyagoo'de Satın Al'ı kullanın. Bağlantı, ilgili Weidian ürün kimliğini taşır. Canlı listelemenin amaçladığınız öğeyle eşleşip eşleşmediğini kontrol edin."
+    ],
+    [
+      "Tam varyasyonu seçin",
+      "Beden tablosunu kendi ölçülerinizle karşılaştırın. Rengi, bedeni ve adedi seçin ve seçilen seçeneğin stokta olup olmadığını kontrol edin."
+    ],
+    [
+      "Maliyetleri inceleyin ve siparişinizi verin",
+      "Platform tarafından görüntülenen ürün toplamını, yurt içi teslimatı ve varsa hizmet veya ödeme ücretlerini kontrol edin. Ödemeyi göndermeden önce mevcut şartları okuyun."
+    ],
+    [
+      "Depoya giden siparişi takip edin",
+      "Hesabınızdaki sipariş durumunuzu kontrol edin. Satıcı gönderimi ve depo işlemleri farklılık gösterir; Beklenmedik gecikmeler hakkında resmi destek isteyin."
+    ],
+    [
+      "Siparişiniz için fotoğrafları inceleyin",
+      "Depo fotoğrafları mevcut olduğunda seçilen varyasyonu, görünen durumu ve aksesuarları inceleyin. Bir şeyler yanlış görünüyorsa göndermeden önce açıklama isteyin."
+    ],
+    [
+      "Paketinizi hazırlayın",
+      "Uygun saklanan öğeleri seçin ve hedef ayrıntılarını inceleyin. Belirli ürünler için kısıtlamaları ve mevcut paketleme seçeneklerini kontrol edin."
+    ],
+    [
+      "Gönderim seçeneklerini karşılaştırın",
+      "Ücretlendirilebilir ağırlığı, rota kullanılabilirliğini, tahmini teslimat aralığını, takip ve kapsam koşullarını inceleyin. Yalnızca son teklifi kontrol ettikten sonra ödeme yapın."
+    ],
+    [
+      "Teslimatı takip edin ve paketinizi kontrol edin",
+      "Platform ve taşıyıcı takibini kullanın. Varış noktanıza ilişkin yasal gümrük talimatlarını izleyin ve teslimattan sonra ürünleri kontrol edin."
+    ]
+  ],
+  "ui": {
+    "All finds": "Tüm bulgular",
+    "Shoes & slippers": "Ayakkabı ve terlik",
+    "T-shirts": "Tişörtler",
+    "Clothing": "Giyim",
+    "Hoodies": "Kapüşonlular",
+    "Pants & shorts": "Pantolon ve şort",
+    "Bags": "Çantalar",
+    "Leather belts": "Deri kemerler",
+    "Perfume": "Parfüm",
+    "Electronics": "Elektronik",
+    "Other finds": "Diğer buluntular",
+    "See current price": "Güncel fiyatı görün",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Yalnızca listelenen ürün fiyatları. Para birimi dönüşümleri açıklayıcı tahminlerdir; Joyagoo'deki son teklifi kontrol edin.",
+    "Unsave product": "Ürünün kaydını iptal et",
+    "Save product": "Ürünü kaydet",
+    "photos": "fotoğraflar",
+    "finds": "bulur",
+    "Search products": "Ürün ara",
+    "Search shoes, hoodies, bags…": "Ayakkabı, kapüşonlu üst, çanta arayın…",
+    "Search": "Ara",
+    "THE JOYAGOO SPREADSHEET": "JOYAGOO E-TAblosu",
+    "Your everyday finds, all in one book.": "Günlük bulduklarınızın hepsi tek bir kitapta.",
+    "finds to explore": "keşfedilmeyi bulur",
+    "First time here? Read the guide": "Buraya ilk kez mi geliyorsun? Kılavuzu okuyun",
+    "Product categories": "Ürün kategorileri",
+    "Open the book. Find your next favorite.": "Kitabı aç. Bir sonraki favorinizi bulun.",
+    "A selection from the full source catalog.": "Tam kaynak kataloğundan bir seçim.",
+    "Browse all": "Tümüne göz at",
+    "There’s more in the book.": "Daha fazlası da var kitapta.",
+    "Explore the full spreadsheet": "E-tablonun tamamını keşfedin",
+    "NEW TO JOYAGOO?": "JYAGOO'DA YENİ MİSİNİZ?",
+    "Find it. Check it. Make it yours.": "Bul onu. Kontrol et. Senin olsun.",
+    "Buying guide": "Satın alma rehberi",
+    "HELPFUL NOTES": "FAYDALI NOTLAR",
+    "A few things to know.": "Bilmeniz gereken birkaç şey.",
+    "THE COMPLETE COLLECTION": "TAM KOLEKSİYON",
+    "Spreadsheet": "E-tablo",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Kitaba kategoriye göre göz atın, favorilerinizi kaydedin ve her bulguya daha yakından bakın.",
+    "Saved": "Kaydedildi",
+    "Sort products": "Ürünleri sırala",
+    "Catalog order": "Katalog siparişi",
+    "Price: low to high": "Fiyat: düşükten yükseğe",
+    "Price: high to low": "Fiyat: yüksekten düşüğe",
+    "No finds here yet. Try another keyword or category.": "Burada henüz bir bulgu yok. Başka bir anahtar kelime veya kategori deneyin.",
+    "Previous": "Önceki",
+    "Page": "Sayfa",
+    "Page number": "Sayfa numarası",
+    "Next": "Sonraki",
+    "matching finds": "eşleşen bulgular",
+    "Item not found": "Öğe bulunamadı",
+    "Return to spreadsheet": "E-tabloya dön",
+    "Enlarge product photo": "Ürün fotoğrafını büyüt",
+    "Product photos": "Ürün fotoğrafları",
+    "Product photos, scroll horizontally for more": "Ürün fotoğrafları, daha fazlası için yatay kaydırın",
+    "Product photo": "Ürün fotoğrafı",
+    "Photos could not load.": "Fotoğraflar yüklenemedi.",
+    "Reload photos": "Fotoğrafları yeniden yükle",
+    "Loading photos…": "Fotoğraflar yükleniyor…",
+    "Buy on Joyagoo": "Joyagoo'den satın alın",
+    "Saved to your book": "Kitabınıza kaydedildi",
+    "Save this find": "Bu bulguyu kaydet",
+    "Styles": "Stiller",
+    "Style photos, scroll for more": "Fotoğraflara stil verin, daha fazlası için kaydırın",
+    "View style": "Stili görüntüle",
+    "Style": "Stil",
+    "QC Photos": "QC Fotoğraflar",
+    "Enlarge QC photo": "QC fotoğrafını büyüt",
+    "QC photo": "QC fotoğraf",
+    "Photo unavailable · tap to retry": "Fotoğraf kullanılamıyor · yeniden denemek için dokunun",
+    "THE BUYING COMPANION": "SATIN ALMA ARKADAŞI",
+    "Your first Joyagoo find.": "İlk Joyagoo bulmanız.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "Göz atmadan teslimata kadar olan yolculuk için pratik bir kontrol listesi. Platform ekranları ve mevcut hizmetler değişebilir; referans olarak canlı hesap arayüzünü kullanın.",
+    "STEP": "ADIM",
+    "HELP, ALL IN ONE CHAPTER": "YARDIM, HEPSİ BİR BÖLÜMDE",
+    "Frequently asked questions.": "Sıkça sorulan sorular.",
+    "Page not found": "Sayfa bulunamadı",
+    "Return home": "Eve dön",
+    "Skip to content": "İçeriğe atla",
+    "Product photo viewer": "Ürün fotoğrafı görüntüleyici",
+    "Close image": "Resmi kapat",
+    "FAQ": "SSS",
+    "Buying Guide": "Satın Alma Rehberi",
+    "Open menu": "Menüyü aç",
+    "Saved for this visit. Browser storage is unavailable.": "Bu ziyaret için kaydedildi. Tarayıcı depolama alanı kullanılamıyor.",
+    "Home": "Ana Sayfa",
+    "Language": "Dil",
+    "Currency": "Para birimi",
+    "Opening the book…": "Kitabı açmak…",
+    "The collection could not load. Please try again.": "Koleksiyon yüklenemedi. Lütfen tekrar deneyin.",
+    "Try again": "Tekrar dene",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "Bağımsız bir buluntu kitabı. Burayı keşfedin, Joyagoo'den alışveriş yapın.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Joyagoo'ye bağlı değil. Bazı bağlantılar yönlendirme bağlantılarıdır. Ürün fiyatlarına hizmet ücretleri ve uluslararası nakliye dahil değildir; Joyagoo ile ilgili son ayrıntıları onaylayın.",
+    "THE FINDS BOOK · ONLINE EDITION": "BULGULAR KİTABI · ONLINE BASKI",
+    "Close menu": "Menüyü kapat",
+    "All {count} questions": "Tüm {count} soruları",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} Joyagoo aracılığıyla ürün bulma, sipariş verme ve bu web sitesini kullanma hakkında yararlı yanıtlar.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo Elektronik Tablo"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate"
+}

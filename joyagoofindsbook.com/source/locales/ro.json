@@ -1,0 +1,310 @@
+{
+  "code": "ro",
+  "dir": "ltr",
+  "faq": [
+    [
+      "Ce este Joyagoo Finds Book?",
+      "Joyagoo Finds Book este un site web independent de descoperire a produselor. Puteți să răsfoiți categorii, să vizualizați fotografiile produselor disponibile din catalogul nostru sursă și să urmați un link de produs către Joyagoo. Nu primim comenzi sau plăți."
+    ],
+    [
+      "Cum cumpăr un articol pe care îl găsesc aici?",
+      "Deschideți pagina articolului și alegeți „Cumpărați de pe Joyagoo”. Examinați lista live, selectați dimensiunea și stilul exact și urmați procesul de finalizare a comenzii în contul dvs. Joyagoo. Confirmați disponibilitatea înainte de a plăti."
+    ],
+    [
+      "Prețurile includ transportul internațional?",
+      "Nu. Prețurile afișate sunt prețurile articolelor din catalogul sursă. Livrarea internă, serviciile de agenți, taxele de plată și transportul internațional pot fi adăugate separat. Examinați toate taxele din contul dvs."
+    ],
+    [
+      "Sunteți site-ul web oficial Joyagoo?",
+      "Nu. Acest site este operat independent. Asistența pentru cont, plățile, comenzile, retururile și întrebările privind coletele ar trebui gestionate prin serviciul oficial Joyagoo."
+    ],
+    [
+      "De ce prețul live poate fi diferit?",
+      "Vânzătorii pot modifica prețurile, variațiile și disponibilitatea. Prețurile din catalogul sursă pot fi învechite sau pot afișa prețul de pornire pentru o colecție. Prețul live pentru opțiunea selectată este cel de verificat."
+    ],
+    [
+      "Cum caut un produs?",
+      "Căutați după un nume de produs în limba engleză, un cuvânt cheie sau ID-ul produsului Weidian. De asemenea, puteți alege o categorie. Ștergeți căutarea și selectați toate găsirile pentru a reveni la catalogul complet de previzualizare."
+    ],
+    [
+      "Cum funcționează descoperirile salvate?",
+      "Utilizați butonul de marcaj de pe cardul unui produs. Lista dvs. salvată rămâne în spațiul de stocare local al acestui browser. Nu creează un coș Joyagoo și nu sincronizează între dispozitive."
+    ],
+    [
+      "Ce identifică un ID de produs Weidian?",
+      "Identifică lista sursă. Link-urile produselor noastre inserează acel ID în adresa URL Joyagoo, astfel încât fiecare card să își deschidă elementul sursă corespunzător. Verificați în continuare titlul live și variația selectată."
+    ],
+    [
+      "Pot schimba moneda afișată?",
+      "Da. Utilizați selectorul de monedă în navigare. Conversiile non-USD sunt estimări ilustrative. Cursul de schimb al agentului, moneda de plată și comisioanele pot diferi."
+    ],
+    [
+      "Schimbarea limbii traduce opțiunile vânzătorului?",
+      "Meniul de limbă modifică interfața acestui site și ajutorul editorial. Titlurile originale ale produselor rămân așa cum sunt furnizate de catalogul sursă. Opțiunile vânzătorului și finalizarea achiziției sunt gestionate pe Joyagoo."
+    ],
+    [
+      "Toate fotografiile sunt fotografii QC?",
+      "Nu. Fotografiile produselor și opțiunile de stil provin din lista Weidian potrivită. Secțiunea QC arată fotografii de arhivă din lista de pe site-ul principal care se potrivește, excluzând coperta acesteia. Verificați fotografiile QC ale comenzii dvs. înainte de expediere."
+    ],
+    [
+      "Cum verific fotografiile din depozit QC?",
+      "Când fotografiile devin disponibile pentru propria dvs. comandă, examinați-le în contul dvs. Joyagoo. Verificați eticheta de mărime, culoarea, starea vizibilă și accesoriile înainte de a alege următorul pas."
+    ],
+    [
+      "Mă pot baza doar pe o literă de dimensiune?",
+      "Nu. O mărime precum M sau L poate diferi între vânzători și stiluri. Comparați dimensiunile înregistrării cu un articol de îmbrăcăminte pe care îl dețineți și cereți clarificări agentului când lipsesc detalii."
+    ],
+    [
+      "Ce ar trebui să verific înainte de plată?",
+      "Confirmați articolul sursă, variația, măsurătorile, cantitatea, stocul, costul total al articolului și orice taxă de livrare a vânzătorului. Citiți condițiile actuale de serviciu și returnare pe platformă."
+    ],
+    [
+      "De ce un link de produs arată un articol indisponibil?",
+      "Este posibil ca vânzătorul să fi eliminat sau restricționat înregistrarea sau agentul poate să nu o poată încărca. Nu putem restabili o înregistrare de vânzător. Verificați din nou mai târziu sau contactați Joyagoo cu ID-ul articolului sursă."
+    ],
+    [
+      "Pot comanda direct pe acest site?",
+      "Nu. Checkout are loc pe Joyagoo. Acest site este un catalog de descoperire și nu colectează adresa dvs. de expediere, informațiile de plată sau plata comenzii."
+    ],
+    [
+      "Cum aleg o metodă de expediere internațională?",
+      "Utilizați opțiunile afișate pentru coletul ambalat, destinația, greutatea și restricțiile pentru articole. Comparați urmărirea, intervalele de livrare estimate și termenii de acoperire. Disponibilitatea poate varia în funcție de rută."
+    ],
+    [
+      "Ce este greutatea volumetrică?",
+      "Unele servicii de expediere calculează o greutate taxabilă utilizând dimensiunile coletului, precum și greutatea reală. Solicitați formula rutei specifice și verificați oferta după împachetare."
+    ],
+    [
+      "Datele de livrare sunt garantate aici?",
+      "Nu. Acest site nu citează și nu garantează date de livrare. Expedierea vânzătorului, procesarea în depozit, vama și transportatorul selectat pot afecta timpul. Consultați comanda dvs. și urmărirea transportatorului."
+    ],
+    [
+      "Cum solicit retur sau schimb?",
+      "Contactați Joyagoo de pe pagina de comandă cât mai devreme posibil. Eligibilitatea depinde de condițiile vânzătorului, de stadiul comenzii și de politica actuală a platformei. Nu presupuneți că fiecare articol poate fi returnat."
+    ],
+    [
+      "Cum funcționează linkurile de recomandare?",
+      "Butoanele de înregistrare și de produs pot include parametri de recomandare. Este posibil să primim un beneficiu de recomandare. Examinați termenii actuali ai platformei; acest site nu promite reduceri sau recompense."
+    ],
+    [
+      "De ce lipsesc unele fotografii?",
+      "Este posibil ca o listă sursă să nu furnizeze toate tipurile de fotografii sau este posibil ca o imagine să nu fie disponibilă. Această previzualizare nu înlocuiește QC sau fotografiile de stil lipsă cu imaginea principală a produsului."
+    ],
+    [
+      "Cum deschid și închid o fotografie mărită?",
+      "Faceți clic pe o fotografie a produsului pentru a deschide vizualizatorul. Închideți-l cu butonul de închidere, făcând clic în afara imaginii sau cu tasta Escape de pe o tastatură."
+    ],
+    [
+      "Unde pot găsi ajutor pentru o problemă de plată?",
+      "Contactați asistența oficială a platformei prin contul dvs. conectat. Acest site web nu poate vizualiza tranzacții, nu poate anula taxele sau nu poate rezolva litigiile de plată. Nu postați niciodată acreditările de plată în public."
+    ],
+    [
+      "Cât de des se actualizează acest catalog?",
+      "Acest catalog este un instantaneu sursă-catalog pregătit pe 26 decembrie 2026. Nu sincronizează automat inventarul sau prețurile. Verificați întotdeauna lista live înainte de a cumpăra."
+    ],
+    [
+      "Cum pot verifica dacă fotografiile și linkul de cumpărare aparțin aceluiași articol?",
+      "Utilizați ID-ul articolului Weidian ca referință. Comparați ID-ul articolului din adresa acestei pagini de detalii cu ID-ul din linkul de destinație Joyagoo. Nume sau culori similare pot aparține unor listări diferite, deci comparați, de asemenea, lista live și opțiunea selectată înainte de a comanda."
+    ],
+    [
+      "Făcând clic pe o fotografie de stil, selectează acea variantă pentru comanda mea?",
+      "Nu. O miniatură de stil modifică doar fotografia din cadrul principal de vizualizare de pe acest site web. Nu alege o dimensiune, culoare sau cantitate într-o comandă Joyagoo. După ce ați urmat linkul de cumpărare, selectați și confirmați opțiunea exactă pe Joyagoo."
+    ],
+    [
+      "Cum văd stilurile dincolo de primele două rânduri?",
+      "Zona de stil afișează până la două rânduri simultan. Derulați în acea zonă pentru a ajunge la miniaturile disponibile rămase, apoi alegeți o fotografie pentru a o afișa în cadrul principal. Limita vizibilă pe două rânduri nu înseamnă că lista are doar acele opțiuni."
+    ],
+    [
+      "Unde sunt controalele lingvistice și valutare pe un telefon?",
+      "Ambele selectoare sunt vizibile în navigarea de sus, lângă butonul de meniu. Selectorul de limbă arată un cod compact; deschide-l pentru a alege din toate cele 24 de limbi după numele lor materne. Selectorul de monedă arată un cod precum USD sau EUR. Le puteți schimba direct fără a deschide meniul de navigare."
+    ],
+    [
+      "Ce înseamnă „Vedeți prețul curent”?",
+      "Înseamnă că acest catalog nu are un preț listat utilizabil pentru acel articol. Nu înseamnă că articolul este gratuit. Deschideți lista Joyagoo corespunzătoare, alegeți opțiunea dorită și verificați prețul articolului afișat și eventualele taxe suplimentare acolo."
+    ],
+    [
+      "Schimbarea paginilor va elimina alegerea mea de căutare sau sortare?",
+      "În cadrul sesiunii de navigare curente, paginarea păstrează textul de căutare activ, categoria, filtrul de listă salvată și opțiunea de sortare. Schimbarea căutării, categoriei sau sortării începe lista de potriviri din prima pagină. O reîncărcare completă a paginii poate reseta filtrele de navigare, așa că verificați controalele dacă rezultatele arată diferit."
+    ],
+    [
+      "De ce poate o căutare sau o listă salvată să fie goală?",
+      "Verificați textul de căutare, categoria selectată și dacă fila Salvat este activă. Aceste condiții pot restrânge aceeași listă împreună. Ștergeți căutarea, alegeți Toate găsirile și reveniți la lista completă pentru a naviga din nou; doar schimbarea monedei nu va restabili produsele filtrate."
+    ],
+    [
+      "Fotografia se numără pe cardul unui produs indică stoc?",
+      "Nu. Descrie intrările de imagini disponibile în acest catalog, nu numărul de articole din stoc sau incluse într-o comandă. O imagine sursă poate apărea în mai multe grupuri de fotografii. Deschideți pagina de detalii pentru a inspecta imaginile disponibile și a verifica stocul live pe Joyagoo."
+    ],
+    [
+      "Ce ar trebui să fac când fotografiile nu se încarcă?",
+      "Folosiți Reîncărcați fotografii dacă galeria raportează o problemă de încărcare. Dacă o anumită imagine afișează un mesaj de reîncercare, atingeți acea imagine pentru a solicita din nou aceeași fotografie sursă, inclusiv în vizualizatorul mărit. O imagine sursă indisponibilă permanent poate eșua în continuare; o reîncercare nu îl înlocuiește cu un alt produs sau cu o fotografie de copertă."
+    ],
+    [
+      "De ce sunt dezactivate Previous and Next pentru unele produse?",
+      "Aceste comenzi parcurg fotografiile din caruselul vânzătorului. Dacă sursa oferă o singură imagine carusel, nu există nicio fotografie carusel diferită la care să comutați, așa că ambele comenzi sunt dezactivate. Miniaturile de stil disponibile și fotografiile QC rămân separate și pot fi deschise în continuare."
+    ],
+    [
+      "Salvarea unei descoperiri amintește culoarea sau dimensiunea pe care am previzualizat-o?",
+      "Nu. O căutare salvată înregistrează lista de produse în acest browser, nu o anumită culoare, dimensiune sau cantitate de achiziție. Previzualizarea unui stil sau salvarea produsului acestuia nu rezervă această opțiune. Când sunteți gata să cumpărați, deschideți lista și confirmați alegerile pe Joyagoo."
+    ],
+    [
+      "Cum pot partaja o anumită pagină de produs?",
+      "Deschideți pagina cu detaliile produsului și copiați adresa completă din browser. Păstrați partea de produs a adresei astfel încât să deschidă aceeași listă și nu numai pagina de pornire. Un destinatar de previzualizare privată are nevoie de permisiunea de acces; partajarea unui link nu partajează lista dvs. salvată sau contul Joyagoo."
+    ],
+    [
+      "Pot să încarc o fotografie sau să caut folosind o imagine?",
+      "Acest site web oferă în prezent căutare de text după cuvinte cheie ale produsului, termeni de categorie sau ID-ul articolului Weidian. Nu oferă o funcție de încărcare a fotografiilor sau de căutare a imaginilor. Utilizați căutarea de text și galeriile foto disponibile pentru a compara listele; încărcarea imaginilor nu face parte din procesul de navigare al acestui site."
+    ],
+    [
+      "De ce unele fotografii au spațiu în jurul lor?",
+      "Fotografiile sunt încadrate în zona de vizualizare, păstrându-și proporțiile inițiale. Imaginile portret sau late, precum și fișierele care conțin deja chenare, pot, prin urmare, să arate spațiul înconjurător. Deschideți vizualizatorul mărit pentru a inspecta imaginea originală; aspectul nu o decupează pentru a forța fiecare fotografie sursă în aceeași formă."
+    ],
+    [
+      "Schimbarea limbii sau a monedei va schimba produsul pe care îl vizionez?",
+      "Nu. Comenzile actualizează interfața acestui site sau prețul afișat. ID-ul curent al produsului, linkul de cumpărare la destinație și produsele salvate rămân aceleași. Fotografiile vânzătorului și titlurile surselor nu sunt selecții de comenzi noi, iar aceste comenzi nu modifică setările din contul dvs. Joyagoo."
+    ]
+  ],
+  "guide": [
+    [
+      "Găsiți lista potrivită",
+      "Răsfoiți categorii sau căutați un nume în limba engleză sau un ID de articol Weidian. Deschideți pagina de detalii și comparați fotografiile surse disponibile."
+    ],
+    [
+      "Creați sau conectați-vă la contul dvs. Joyagoo",
+      "Utilizați Join Joyagoo pentru a deschide înregistrarea sau conectați-vă pe site-ul oficial. Păstrați detaliile contului dvs. pe platforma oficială."
+    ],
+    [
+      "Deschideți produsul pe Joyagoo",
+      "Utilizați Cumpărați pe Joyagoo. Link-ul conține ID-ul produsului Weidian corespunzător. Verificați dacă lista live se potrivește cu articolul dorit."
+    ],
+    [
+      "Alegeți varianta exactă",
+      "Comparați tabelul de mărimi cu propriile măsurători. Selectați culoarea, mărimea și cantitatea și verificați dacă opțiunea aleasă este în stoc."
+    ],
+    [
+      "Verificați costurile și plasați comanda",
+      "Verificați totalul produsului, livrarea în țară și orice taxe de serviciu sau de plată afișate de platformă. Citiți termenii actuali înainte de a trimite plata."
+    ],
+    [
+      "Urmați comanda până la depozit",
+      "Verificați starea comenzii în contul dvs. Expedierea vânzătorului și procesarea depozitului variază; solicitați asistență oficială despre întârzieri neașteptate."
+    ],
+    [
+      "Examinați fotografiile pentru comanda dvs",
+      "Când sunt disponibile fotografii din depozit, inspectați varianta selectată, starea vizibilă și accesoriile. Solicitați clarificări înainte de expediere dacă ceva nu arată în regulă."
+    ],
+    [
+      "Pregătește-ți coletul",
+      "Selectați articolele stocate eligibile și examinați detaliile destinației. Verificați restricțiile și opțiunile de ambalare disponibile pentru anumite mărfuri."
+    ],
+    [
+      "Comparați opțiunile de livrare",
+      "Consultați greutatea taxabilă, disponibilitatea rutei, intervalul de livrare estimat, termenii de urmărire și de acoperire. Plătiți numai după verificarea cotației finale."
+    ],
+    [
+      "Urmăriți livrarea și verificați-vă coletul",
+      "Utilizați platforma și urmărirea transportatorului. Urmați instrucțiunile vamale legitime pentru destinația dvs. și verificați articolele după livrare."
+    ]
+  ],
+  "ui": {
+    "All finds": "Toate descoperirile",
+    "Shoes & slippers": "Pantofi și papuci",
+    "T-shirts": "tricouri",
+    "Clothing": "Îmbrăcăminte",
+    "Hoodies": "Hanorace",
+    "Pants & shorts": "Pantaloni și pantaloni scurți",
+    "Bags": "Genți",
+    "Leather belts": "Curele din piele",
+    "Perfume": "Parfum",
+    "Electronics": "Electronice",
+    "Other finds": "Alte descoperiri",
+    "See current price": "Vezi prețul curent",
+    "Listed item prices only. Currency conversions are illustrative estimates; check the final quote on Joyagoo.": "Numai prețurile articolelor listate. Conversiile valutare sunt estimări ilustrative; verificați oferta finală pe Joyagoo.",
+    "Unsave product": "Anulează salvarea produsului",
+    "Save product": "Salvați produsul",
+    "photos": "fotografii",
+    "finds": "găsește",
+    "Search products": "Caută produse",
+    "Search shoes, hoodies, bags…": "Căutați pantofi, hanorace, genți...",
+    "Search": "Caută",
+    "THE JOYAGOO SPREADSHEET": "FOIA DE TABLUR JOYAGOO",
+    "Your everyday finds, all in one book.": "Descoperirile tale zilnice, toate într-o singură carte.",
+    "finds to explore": "găsește de explorat",
+    "First time here? Read the guide": "Prima dată aici? Citiți ghidul",
+    "Product categories": "Categorii de produse",
+    "Open the book. Find your next favorite.": "Deschide cartea. Găsește-ți următorul favorit.",
+    "A selection from the full source catalog.": "O selecție din catalogul complet sursă.",
+    "Browse all": "Răsfoiți pe toate",
+    "There’s more in the book.": "Sunt mai multe în carte.",
+    "Explore the full spreadsheet": "Explorați foaia de calcul completă",
+    "NEW TO JOYAGOO?": "NOI LA JOYAGOO?",
+    "Find it. Check it. Make it yours.": "Găsește-l. Verificați. Fă-l al tău.",
+    "Buying guide": "Ghid de cumpărare",
+    "HELPFUL NOTES": "NOTE UTILE",
+    "A few things to know.": "Câteva lucruri de știut.",
+    "THE COMPLETE COLLECTION": "COLECȚIA COMPLETĂ",
+    "Spreadsheet": "Foaie de calcul",
+    "Browse the book by category, save your favorites and take a closer look at every find.": "Răsfoiți cartea după categorie, salvați-vă favoritele și aruncați o privire mai atentă la fiecare descoperire.",
+    "Saved": "Salvat",
+    "Sort products": "Sortați produsele",
+    "Catalog order": "Comanda de catalog",
+    "Price: low to high": "Preț: mic spre mare",
+    "Price: high to low": "Preț: de la mare la mic",
+    "No finds here yet. Try another keyword or category.": "Nu există încă găsiri aici. Încercați alt cuvânt cheie sau categorie.",
+    "Previous": "Anterior",
+    "Page": "Pagina",
+    "Page number": "Numărul paginii",
+    "Next": "În continuare",
+    "matching finds": "descoperiri potrivite",
+    "Item not found": "Element nu a fost găsit",
+    "Return to spreadsheet": "Reveniți la foaia de calcul",
+    "Enlarge product photo": "Măriți fotografia produsului",
+    "Product photos": "Fotografii produs",
+    "Product photos, scroll horizontally for more": "Fotografii ale produselor, derulați pe orizontală pentru mai multe",
+    "Product photo": "Poza produsului",
+    "Photos could not load.": "Fotografiile nu s-au putut încărca.",
+    "Reload photos": "Reîncărcați fotografiile",
+    "Loading photos…": "Se încarcă fotografii...",
+    "Buy on Joyagoo": "Cumpărați de pe Joyagoo",
+    "Saved to your book": "Salvat în cartea dvs",
+    "Save this find": "Salvați această descoperire",
+    "Styles": "Stiluri",
+    "Style photos, scroll for more": "Stilați fotografiile, derulați pentru mai multe",
+    "View style": "Stilul de vizualizare",
+    "Style": "Stil",
+    "QC Photos": "QC Fotografii",
+    "Enlarge QC photo": "Măriți fotografia QC",
+    "QC photo": "QC fotografie",
+    "Photo unavailable · tap to retry": "Fotografie indisponibilă · atingeți pentru a reîncerca",
+    "THE BUYING COMPANION": "COMPANIERUL DE CUMPĂRARE",
+    "Your first Joyagoo find.": "Prima dvs. găsire Joyagoo.",
+    "A practical checklist for the journey from browsing to delivery. Platform screens and available services can change; use the live account interface as your reference.": "O listă de verificare practică pentru călătoria de la navigare la livrare. Ecranele platformei și serviciile disponibile se pot schimba; utilizați interfața contului live ca referință.",
+    "STEP": "PASUL",
+    "HELP, ALL IN ONE CHAPTER": "AJUTOR, TOTUL ÎNTR-UN CAPITOLUL",
+    "Frequently asked questions.": "Întrebări frecvente.",
+    "Page not found": "Pagina nu a fost găsită",
+    "Return home": "Întoarce-te acasă",
+    "Skip to content": "Treci la conținut",
+    "Product photo viewer": "Vizualizator de fotografii de produs",
+    "Close image": "Închide imaginea",
+    "FAQ": "FAQ",
+    "Buying Guide": "Ghid de cumpărare",
+    "Open menu": "Deschide meniul",
+    "Saved for this visit. Browser storage is unavailable.": "Salvat pentru această vizită. Spațiul de stocare în browser nu este disponibil.",
+    "Home": "Acasă",
+    "Language": "Limba",
+    "Currency": "Moneda",
+    "Opening the book…": "Deschiderea cărții...",
+    "The collection could not load. Please try again.": "Colecția nu s-a putut încărca. Vă rugăm să încercați din nou.",
+    "Try again": "Încercați din nou",
+    "An independent book of finds. Discover here, shop on Joyagoo.": "O carte independentă de descoperiri. Descoperă aici, cumpără pe Joyagoo.",
+    "Not affiliated with Joyagoo. Some links are referral links. Product prices exclude service fees and international shipping; confirm final details on Joyagoo.": "Nu este afiliat cu Joyagoo. Unele link-uri sunt link-uri de referință. Prețurile produselor exclud taxele de servicii și transportul internațional; confirmați detaliile finale despre Joyagoo.",
+    "THE FINDS BOOK · ONLINE EDITION": "CARTEA GĂSEȘTE · EDIȚIA ONLINE",
+    "Close menu": "Închide meniul",
+    "All {count} questions": "Toate întrebările {count}",
+    "{count} useful answers about finding products, ordering through Joyagoo and using this website.": "{count} răspunsuri utile despre găsirea produselor, comandarea prin Joyagoo și utilizarea acestui site.",
+    "Join Joyagoo": "Join Joyagoo",
+    "Joyagoo Spreadsheet": "Joyagoo Foaie de calcul"
+  },
+  "source_hash": "9c59a051fb020cb1380845402bc0941234da4154c680b89dcd048f9a106da74b",
+  "translation_method": "Google Translate"
+}
