@@ -8,6 +8,7 @@ rm site.tar.gz
 test -f public/index.html
 test -f public/sitemap.xml
 python3 orient-sync.py
+python3 localize_products.py
 
 node ../product-layout-build.mjs public
 
