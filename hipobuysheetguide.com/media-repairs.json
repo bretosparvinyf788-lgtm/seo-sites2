@@ -1,0 +1,38 @@
+{
+  "output": "dist",
+  "mode": "files",
+  "gallery": "data/galleries",
+  "records": [
+    {
+      "id": "7936168184",
+      "role": "styles",
+      "sourceHost": "usfansvip.com",
+      "sourceItemURL": "https://weidian.com/item.html?itemID=7936168184",
+      "images": [
+        "https://usfansvip-seller-images.wengxianxian2.workers.dev/image?url=https%3A%2F%2Fsi.geilicdn.com%2Fopen1762039621-252808396-7319000001978dc583530a8133b0_800_800.jpg.webp"
+      ]
+    },
+    {
+      "id": "7935393952",
+      "role": "styles",
+      "sourceHost": "usfansvip.com",
+      "sourceItemURL": "https://weidian.com/item.html?itemID=7935393952",
+      "images": [
+        "https://usfansvip-seller-images.wengxianxian2.workers.dev/image?url=https%3A%2F%2Fsi.geilicdn.com%2Fwdseller1894742567-247b00000192e8377c4e0a81347d_1358_1358.jpg.webp"
+      ]
+    },
+    {
+      "id": "7930960181",
+      "role": "styles",
+      "sourceHost": "usfansvip.com",
+      "sourceItemURL": "https://weidian.com/item.html?itemID=7930960181",
+      "images": [
+        "https://usfansvip-seller-images.wengxianxian2.workers.dev/image?url=https%3A%2F%2Fsi.geilicdn.com%2Fopen1804143371-1234478995-11a2000001a24f0ef2140aa08239_1706_1706.jpg.webp"
+      ]
+    }
+  ],
+  "sourceRepositoryCommits": {
+    "seo-sites": "efee15502680696937f3a29f3b25d577e800d92c",
+    "seo-sites2": "1ed7ece4af848db010fea2a5957a3ac83e6be211"
+  }
+}

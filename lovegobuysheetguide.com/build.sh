@@ -8,3 +8,5 @@ tar -xzf "$bundle"
 test -f dist/index.html
 test -f dist/sitemap.xml
 printf 'LoveGoBuy SheetGuide release verified\n'
+
+python3 apply_media_repairs.py

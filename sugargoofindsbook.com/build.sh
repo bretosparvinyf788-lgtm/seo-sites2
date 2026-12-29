@@ -15,3 +15,5 @@ node ../product-layout-build.mjs dist
 
 printf "%s\n" "Product detail layout revision: 20261222b-qc-title"
 python3 optimize.py
+
+python3 apply_media_repairs.py
