@@ -53,6 +53,18 @@ let lang = Object.hasOwn(languages, requestedLocale) ? requestedLocale : saved('
     app = app.replace("if (lang !== 'en') json('/locales/' + lang + '.json').then(dict => { translations[lang] = dict; translatePage(); }).catch(translatePage);", initial_load)
     app = app.replace("element('h3', '', product.name)", "localized('h3', product.name)")
     (DIST / 'app.js').write_text(app)
+    style = DIST / 'style.css'
+    style.write_text(style.read_text() + '''
+/* Keep the site suffix inside its flex item beside the phone menu. */
+@media(max-width:360px){
+ .header-row>.brand{min-width:0}
+ .header-row>.brand span{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.15;font-size:12px}
+}
+''')
+    for page in DIST.rglob('*.html'):
+        markup = page.read_text()
+        markup = re.sub(r'href="/style\.css(?:\?[^"<>]*)?"', 'href="/style.css?v=20261229-header"', markup)
+        page.write_text(markup)
     (DIST / 'locales').mkdir(exist_ok=True)
     for code in LANGS[1:]:
         dictionary = json.loads((ROOT / 'locales' / (code + '.json')).read_text())
