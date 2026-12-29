@@ -13,3 +13,5 @@ python3 localize_products.py
 node ../product-layout-build.mjs public
 
 printf "%s\n" "Product clean layout revision 20261222b-qc-title"
+
+python3 apply_media_repairs.py
