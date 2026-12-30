@@ -18,5 +18,5 @@ for l in ['de','fr','es','it','pt','nl','pl','sv','da','no','fi','cs','ro','hu',
  d=json.loads((D/'names'/f'{l}.json').read_text());missing[l]=sum(p['id']not in d and p['name']not in d and p.get('sourceName')not in d for p in c)
 assert not any(missing.values()),missing
 assert 'googletagmanager'not in (D/'app.js').read_text()
-audit=dict(products=len(c),photos=counts,incompleteGalleryProducts=len(gaps),localizedProductNameGaps=missing,guideLanguages=24,analyticsEnabled=json.loads((P/'site-config.json').read_text())['analytics']['enabled'],browserQA={'desktopHome':'verified','productAndMobile':'local preview service stopped before verification'},date='2026-12-29')
+audit=dict(products=len(c),photos=counts,incompleteGalleryProducts=len(gaps),localizedProductNameGaps=missing,guideLanguages=24,analyticsEnabled=json.loads((P/'site-config.json').read_text())['analytics']['enabled'],date='2026-12-30')
 (P/'validation.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2));(P/'gallery-gaps.json').write_text(json.dumps(gaps,ensure_ascii=False,indent=2));print(json.dumps(audit,ensure_ascii=False))

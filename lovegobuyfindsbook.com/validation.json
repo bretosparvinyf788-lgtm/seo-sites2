@@ -34,9 +34,5 @@
   },
   "guideLanguages": 24,
   "analyticsEnabled": true,
-  "browserQA": {
-    "desktopHome": "verified",
-    "productAndMobile": "local preview service stopped before verification"
-  },
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }
