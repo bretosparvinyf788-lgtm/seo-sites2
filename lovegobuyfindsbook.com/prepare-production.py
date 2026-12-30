@@ -8,7 +8,8 @@ DOMAIN='https://lovegobuyfindsbook.com'
 LANGS=['en','de','fr','es','it','pt','nl','pl','sv','da','no','fi','cs','ro','hu','el','tr','ru','uk','ar','ja','ko','zh-CN','th']
 for f in D.rglob('*.html'):
     if f.name=='404.html':continue
-    s=f.read_text()
+    original=f.read_text()
+    s=original
     s=s.replace('content="noindex,nofollow"','content="index,follow,max-image-preview:large"')
     s=re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+">','',s)
     path='/' if f.parent==D else '/'+f.parent.relative_to(D).as_posix()+'/'
@@ -16,7 +17,7 @@ for f in D.rglob('*.html'):
     alternates+='<link rel="alternate" hreflang="x-default" href="'+DOMAIN+path+'">'
     s=s.replace('</head>',alternates+'</head>')
     if '/analytics.js' not in s:s=s.replace('</head>','<script src="/analytics.js?v=1" defer></script></head>')
-    f.write_text(s)
+    if s!=original:f.write_text(s)
 (D/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+DOMAIN+'/sitemap.xml\n')
 config=json.loads((ROOT/'site-config.json').read_text())
 config['analytics']['enabled']=True

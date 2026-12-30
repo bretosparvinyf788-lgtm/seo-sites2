@@ -9,3 +9,7 @@ GA4 `G-8R1MQ11LCN` runs only on the custom domain. Open any page with `?qa=1` to
 `dist/guide/verified/sources.json` records verified tutorial image sources. Mobile guide steps 6, 11 and 12 still lack verified matching official screenshots and retain a translated notice rather than a substitute image.
 
 Run `bash build.sh`, `node verify_site_functions.cjs`, and `node verify_catalog_cache.cjs` to validate the production output and core link/search behavior.
+
+The build prerenders the existing page layouts into all 6,681 public HTML pages, including product names, prices, photographs, FAQ content and navigation. Language and currency controls continue to initialize in the browser. This also gives crawlers meaningful content and an H1 before JavaScript runs.
+
+`python3 submit-indexnow.py` validates and counts all 24 language sitemaps without transmitting anything. To notify IndexNow of the new or updated public URLs, run it with `--submit --state /private/path/receipt.json` after deployment. It batches at 8,000 URLs, resumes accepted batches and stops on errors. Keep submission receipts outside this repository. Submission does not guarantee indexing.
