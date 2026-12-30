@@ -1,0 +1,42 @@
+{
+  "products": 6666,
+  "photos": {
+    "carousel": 6666,
+    "styles": 6221,
+    "qc": 6627,
+    "withAnySellerPhotos": 6666
+  },
+  "incompleteGalleryProducts": 482,
+  "localizedProductNameGaps": {
+    "de": 0,
+    "fr": 0,
+    "es": 0,
+    "it": 0,
+    "pt": 0,
+    "nl": 0,
+    "pl": 0,
+    "sv": 0,
+    "da": 0,
+    "no": 0,
+    "fi": 0,
+    "cs": 0,
+    "ro": 0,
+    "hu": 0,
+    "el": 0,
+    "tr": 0,
+    "ru": 0,
+    "uk": 0,
+    "ar": 0,
+    "ja": 0,
+    "ko": 0,
+    "zh-CN": 0,
+    "th": 0
+  },
+  "guideLanguages": 24,
+  "analyticsEnabled": true,
+  "browserQA": {
+    "desktopHome": "verified",
+    "productAndMobile": "local preview service stopped before verification"
+  },
+  "date": "2026-12-29"
+}

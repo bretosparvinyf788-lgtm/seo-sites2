@@ -1,0 +1,37 @@
+{
+  "captured": "2026-12-30",
+  "registration": {
+    "source": "https://lovegobuy.com/login/signup/?invite_code=HR595U",
+    "desktopViewport": [
+      1164,
+      881
+    ],
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "submitted": false
+  },
+  "officialMobileVideo": {
+    "source": "https://www.youtube.com/shorts/0ky7-AtVsxc",
+    "channel": "@lovegobuy.official",
+    "verifiedThroughOfficialHelpCenter": true,
+    "frames": {
+      "mobile-checkout.jpg": 46.815937,
+      "mobile-address.jpg": 50.976584,
+      "mobile-qc.jpg": 75,
+      "mobile-select.jpg": 82.874871
+    },
+    "originalAnnotationsAndBlurringPreserved": true
+  },
+  "newScreens": 6,
+  "remaining": {
+    "desktop": [],
+    "mobile": [
+      6,
+      11,
+      12
+    ]
+  },
+  "remainingReason": "No verified exact mobile screen in the official help center, app store assets or official video. No substitute image inserted."
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "lovegobuyfindsbook.com",
+  "analytics": {
+    "measurementId": "G-8R1MQ11LCN",
+    "enabled": true
+  },
+  "registration": "https://www.lovegobuy.com/?invite_code=HR595U",
+  "purchaseTemplate": "https://www.lovegobuy.com/product?id={id}&shop_type=weidian&invite_code=HR595U",
+  "exampleId": "7939431903",
+  "stage": "production"
+}

@@ -1,0 +1,12 @@
+{
+  "faqQuestions": 45,
+  "homeFAQQuestions": 10,
+  "uiLanguages": 24,
+  "activeTranslationKeysChecked": 66,
+  "missingTranslations": {},
+  "missingGuideImageFiles": [],
+  "guideLanguages": 24,
+  "desktopGuideSteps": 12,
+  "mobileGuideSteps": 12,
+  "analyticsEnabled": true
+}

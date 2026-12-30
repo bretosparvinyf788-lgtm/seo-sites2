@@ -1,0 +1,12 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+/app.js
+  Cache-Control: public, max-age=300, must-revalidate
+/analytics.js
+  Cache-Control: public, max-age=300, must-revalidate
+/robots.txt
+  Cache-Control: no-cache
+/sitemap*.xml
+  Cache-Control: public, max-age=300, must-revalidate

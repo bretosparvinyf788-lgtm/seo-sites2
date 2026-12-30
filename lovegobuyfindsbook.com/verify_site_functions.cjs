@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+(async()=>{
+const s=fs.readFileSync(__dirname+'/dist/app.js','utf8'),catalog=JSON.parse(fs.readFileSync(__dirname+'/dist/catalog.json','utf8'));
+let context={};vm.createContext(context);vm.runInContext(s.slice(s.indexOf('function itemIDFromSearch'),s.indexOf('function finds()')),context);
+const id='7939431903',cases=[[id,id],['https://weidian.com/item.html?itemID='+id,id],['https://www.lovegobuy.com/product?id='+id+'&shop_type=weidian',id],[encodeURIComponent('https://weidian.com/item.html?itemID='+id),id],['https://www.superbuy.com/buy/?url='+encodeURIComponent('https://weidian.com/item.html?itemID='+id),id],['https://example.com/?url='+encodeURIComponent(encodeURIComponent('https://weidian.com/item.html?itemID='+id)),id],['bad%not-a-link',null],['',null],['<script>alert(1)</script>',null]];
+for(const [input,expected]of cases)assert.equal(context.itemIDFromSearch(input),expected,input);
+const setSource=s.slice(s.indexOf('function setPhoto('),s.indexOf('const pic='));let removed=false;context.photoSrc=u=>u;context.img={style:{removeProperty(k){removed=k==='object-fit'}},dataset:{failed:'yes',try:'remote'},src:''};context.url='https://example.com/photo.jpg';vm.runInContext(setSource+';setPhoto(img,url)',context);assert(removed);assert.equal(context.img.src,context.url);assert.equal(context.img.dataset.failed,undefined);
+const buySource=s.match(/const buy=p=>[^;]+;/)[0].replace('const buy','var buy');vm.runInContext(buySource,context);
+for(const p of catalog){const u=new URL(context.buy(p));assert.equal(u.origin,'https://www.lovegobuy.com');assert.equal(u.pathname,'/product');assert.equal(u.searchParams.get('id'),p.id);assert.equal(u.searchParams.get('shop_type'),'weidian');assert.equal(u.searchParams.get('invite_code'),'HR595U')}
+const copyStart=s.indexOf("if($('#copy'))$('#copy').onclick=")+"if($('#copy'))$('#copy').onclick=".length,copyEnd=s.indexOf(";document.querySelectorAll('[data-zoom]')",copyStart),copy=s.slice(copyStart,copyEnd);
+const copyButton={},written=[];Object.assign(context,{p:{id},$:()=>copyButton,t:v=>v,navigator:{clipboard:{writeText:async value=>written.push(value)}}});await vm.runInContext('('+copy+')()',context);assert.equal(written[0],context.buy(context.p));assert.equal(copyButton.textContent,'Purchase link copied.');
+const report={searchRegressionCases:cases.length,failedPhotoRecovery:true,verifiedPurchaseLinks:catalog.length,copyHandlerExactLink:true,analyticsEnabled:JSON.parse(fs.readFileSync(__dirname+'/site-config.json','utf8')).analytics.enabled};fs.writeFileSync(__dirname+'/full-site-function-validation.json',JSON.stringify(report,null,2)+'\n');console.log(report);
+})().catch(e=>{console.error(e);process.exit(1)});
